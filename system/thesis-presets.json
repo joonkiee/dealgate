@@ -1,0 +1,469 @@
+{
+  "_about": "Stage presets for a new thesis. A preset is a starting template, never the person's thesis: evidence_for / evidence_against stay blank, nothing is marked reviewed, and the stage filter starts NOT DECIDED. Each stage changes WHAT is being underwritten, so each preset changes which criteria are columns. `look_for` says what that stage usually shows; it is a hint for the person writing their sides, not evidence. `where` says where the evidence usually lives: public (the web can answer it), founder (only the company can — expect a gap and a question for the meeting), or both. `ko` holds the Korean wording; a thesis created with the Korean screen takes it.",
+  "basis": [
+    "Stage lifecycle (first money, MVP with early data, traction / product-market fit, continued hyper-growth, late-stage and institutional capital) as taught in standard VC curricula.",
+    "Gompers, Gornall, Kaplan & Strebulaev (2020), 'How do venture capitalists make decisions?', Journal of Financial Economics 135(1): the team dominates early-stage decisions; business model and valuation weigh more later.",
+    "The person's own one-pager guidelines: Seed underwrites team + insight, Series A product-market fit, Series B unit economics + an observed moat. No return math; valuation history is shown as a record."
+  ],
+  "presets": [
+    {
+      "id": "pre-seed",
+      "title": {
+        "en": "Pre-seed",
+        "ko": "프리시드"
+      },
+      "bet": {
+        "en": "The founder and the problem",
+        "ko": "창업자와 문제"
+      },
+      "summary": {
+        "en": "First outside money, usually before a product exists. There are almost no numbers, so the columns are the founder, whether the problem is real, why now, and whether a venture-sized outcome is even possible.",
+        "ko": "첫 외부 투자로, 보통 제품이 나오기 전이에요. 숫자가 거의 없으니 창업자, 문제가 진짜인지, 왜 지금인지, 벤처급 성과가 가능한지를 봐요."
+      },
+      "typical_round": {
+        "en": "roughly USD 0.1–1.5m",
+        "ko": "약 10만~150만 달러"
+      },
+      "stage": {
+        "allowed": [
+          "Pre-seed",
+          "Angel",
+          "Friends & family"
+        ],
+        "flag": [
+          "Seed"
+        ]
+      },
+      "criteria": [
+        {
+          "id": "D1",
+          "coordinate": "D1",
+          "label": "Founder-market fit",
+          "where": "public",
+          "look_for": "Why this founder knows something others do not about this problem: lived experience, years inside the industry, access nobody else has, visible obsession. A resume alone does not answer it.",
+          "ko": {
+            "label": "창업자-시장 적합",
+            "look_for": "이 창업자가 이 문제에 대해 남들이 모르는 무엇을 아는가: 직접 겪은 경험, 업계에서 보낸 시간, 남들에게 없는 접근, 눈에 보이는 집착. 이력만으로는 답이 되지 않아요.",
+            "killer_candidate": "왜 이 사람이어야 하는지 이력이 아니라 비대칭 정보나 집착으로 답할 수 있나?"
+          }
+        },
+        {
+          "id": "PROB",
+          "coordinate": "other",
+          "label": "The problem is real and paid for",
+          "where": "both",
+          "look_for": "Who has this problem today and what they do about it: workarounds, budget already spent on alternatives, named buyers the founder has spoken to.",
+          "killer_candidate": "Would any named customer notice if this never got built?",
+          "ko": {
+            "label": "실재하고 돈을 쓰는 문제인가",
+            "look_for": "지금 누가 이 문제를 겪고 어떻게 대응하나: 임시방편, 이미 대안에 쓰는 예산, 창업자가 만나 본 구체적인 구매자.",
+            "killer_candidate": "이게 안 만들어져도 아쉬워할 구체적인 고객이 있나?"
+          }
+        },
+        {
+          "id": "A1",
+          "coordinate": "A1",
+          "label": "Why now",
+          "where": "public",
+          "look_for": "What changed recently that makes this possible or necessary. A1 is a technical change; switch the coordinate to A2 (regulation) or A3 (demand) if that is the inflection.",
+          "ko": {
+            "label": "왜 지금",
+            "look_for": "최근 무엇이 바뀌어서 이게 가능해졌거나 필요해졌나. 기술 변화가 아니라 규제(A2)나 수요(A3) 변화라면 좌표를 바꾸세요.",
+            "killer_candidate": "5년 전엔 왜 안 됐는지 구체적으로 답할 수 있나? 답이 없으면 타이밍이 아니라 아이디어일 뿐이에요."
+          }
+        },
+        {
+          "id": "MKT",
+          "coordinate": "other",
+          "label": "Room for a venture-sized outcome",
+          "where": "public",
+          "look_for": "A top-down sense that the market exists or is forming and could carry a large company. Precise SAM/SOM is not expected here; markets that a better product expands count.",
+          "killer_candidate": "If everything works, is the ceiling still too small to matter to the fund?",
+          "ko": {
+            "label": "벤처급 성과의 여지",
+            "look_for": "시장이 있거나 생기는 중이고, 큰 회사가 나올 만하다는 큰 그림. 정밀한 SAM/SOM은 필요 없어요. 더 나은 제품이 키우는 시장도 포함해요.",
+            "killer_candidate": "다 잘 돼도 펀드에 의미 있기엔 천장이 너무 낮지 않나?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "seed",
+      "title": {
+        "en": "Seed",
+        "ko": "시드"
+      },
+      "bet": {
+        "en": "Team and insight",
+        "ko": "팀과 인사이트"
+      },
+      "summary": {
+        "en": "An MVP with early user or customer data. Still mostly qualitative: the bet is that this team, at this moment, holds a non-obvious insight. Why it wins is still a hypothesis. The moat may be empty, and the thesis should say so.",
+        "ko": "MVP와 초기 사용자나 고객 데이터가 있는 단계예요. 아직 대부분 정성적이에요. 이 팀이 지금 남들이 못 본 인사이트를 가졌다는 데 베팅해요. 이기는 이유는 아직 가설이고, 해자가 비어 있으면 비어 있다고 적어요."
+      },
+      "typical_round": {
+        "en": "roughly USD 0.5–5m",
+        "ko": "약 50만~500만 달러"
+      },
+      "stage": {
+        "allowed": [
+          "Seed"
+        ],
+        "flag": [
+          "Pre-seed",
+          "Pre-Series A"
+        ]
+      },
+      "criteria": [
+        {
+          "id": "D1",
+          "coordinate": "D1",
+          "label": "Founder-market fit",
+          "where": "public",
+          "look_for": "Asymmetric information or obsession that explains why this team. Can they recruit and sell before there is proof?",
+          "ko": {
+            "label": "창업자-시장 적합",
+            "look_for": "왜 이 팀인지 설명해 주는 비대칭 정보나 집착. 증거가 없을 때도 사람을 뽑고 팔 수 있나?",
+            "killer_candidate": "왜 이 사람이어야 하는지 이력이 아니라 비대칭 정보나 집착으로 답할 수 있나?"
+          }
+        },
+        {
+          "id": "D3",
+          "coordinate": "D3",
+          "label": "The non-consensus insight",
+          "where": "founder",
+          "look_for": "The one belief the team holds that a smart outsider would first disagree with, and why the team is right about it.",
+          "ko": {
+            "label": "역발상 인사이트",
+            "look_for": "똑똑한 외부인이라면 처음엔 반대할 만한 팀의 믿음 하나, 그리고 그 믿음이 왜 맞는가.",
+            "killer_candidate": "남들이 안 하는 게 못 봐서인가, 이유가 있어서인가? 이유가 있다면 틀린 건 우리일 수 있어요."
+          }
+        },
+        {
+          "id": "A1",
+          "coordinate": "A1",
+          "label": "Why now",
+          "where": "public",
+          "look_for": "The dated change the product depends on. Switch to A2 or A3 if the inflection is regulatory or in demand.",
+          "ko": {
+            "label": "왜 지금",
+            "look_for": "제품이 기대는 변화와 그 시점. 규제나 수요 변화라면 A2나 A3로 바꾸세요.",
+            "killer_candidate": "5년 전엔 왜 안 됐는지 구체적으로 답할 수 있나? 답이 없으면 타이밍이 아니라 아이디어일 뿐이에요."
+          }
+        },
+        {
+          "id": "SIG",
+          "coordinate": "other",
+          "label": "Early demand signals",
+          "where": "both",
+          "look_for": "Qualitative signals in place of metrics: design partners, LOIs, pilot results, waitlist, prototype or TRL, IP or papers, government R&D validation. Keep MOUs, LOIs and paying customers apart.",
+          "killer_candidate": "Is any of this signal paid for, or is all of it goodwill?",
+          "ko": {
+            "label": "초기 수요 신호",
+            "look_for": "숫자 대신 정성적 신호: 디자인 파트너, LOI, 파일럿 결과, 대기자, 프로토타입이나 TRL, 특허나 논문, 정부 R&D 검증. MOU, LOI, 유료 고객은 구분하세요.",
+            "killer_candidate": "이 신호 중 돈을 낸 게 있나, 전부 호의인가?"
+          }
+        },
+        {
+          "id": "EDGE",
+          "coordinate": "other",
+          "label": "Why it wins",
+          "where": "both",
+          "look_for": "Which edge the team claims: technology (B1), cost structure (B2), distribution (B3), business model (B4) or a new category (B5). Set the coordinate once it is clear.",
+          "killer_candidate": "If a well-funded incumbent copied the product tomorrow, what would still be left?",
+          "ko": {
+            "label": "이기는 이유",
+            "look_for": "팀이 주장하는 우위 (아직 가설): 기술(B1), 비용 구조(B2), 유통(B3), 비즈니스 모델(B4), 새 카테고리(B5). 분명해지면 좌표를 정하세요.",
+            "killer_candidate": "돈 많은 기존 강자가 내일 제품을 베끼면 무엇이 남나?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "series-a",
+      "title": {
+        "en": "Series A",
+        "ko": "시리즈 A"
+      },
+      "bet": {
+        "en": "Product-market fit",
+        "ko": "PMF"
+      },
+      "summary": {
+        "en": "Traction through customer, user or revenue growth. The bet is product-market fit, so why it wins now has to show in the numbers, against named alternatives. Moat signals may be emerging rather than proven.",
+        "ko": "고객, 사용자, 매출 성장으로 트랙션이 보이는 단계예요. PMF에 베팅하니 이기는 이유를 이제 숫자로, 구체적인 대안과 비교해서 보여줘야 해요. 해자는 막 보이기 시작한 신호면 충분해요."
+      },
+      "typical_round": {
+        "en": "roughly USD 5–25m",
+        "ko": "약 500만~2,500만 달러"
+      },
+      "stage": {
+        "allowed": [
+          "Series A",
+          "Pre-Series A"
+        ],
+        "flag": [
+          "Seed"
+        ]
+      },
+      "criteria": [
+        {
+          "id": "PMF",
+          "coordinate": "other",
+          "label": "Product-market fit",
+          "where": "founder",
+          "look_for": "Retention cohorts that flatten, organic or expansion signals, growth that is not bought. Pick the metrics that decide this business model. B2B SaaS: ARR growth, logo retention, early NRR; marketplace: GMV growth, repeat rate, match rate; consumer: D30 retention, organic share; fintech: volume, take rate.",
+          "killer_candidate": "Do the cohorts flatten, or does every cohort decay toward zero?",
+          "ko": {
+            "label": "PMF",
+            "look_for": "평평해지는 리텐션 코호트, 오가닉 성장이나 확장 신호, 돈으로 사지 않은 성장. 사업 모델에 맞는 핵심 지표를 고르세요. B2B SaaS: ARR 성장, 로고 리텐션, 초기 NRR / 마켓플레이스: GMV 성장, 재구매율, 매칭률 / 컨슈머: D30 리텐션, 오가닉 비중 / 핀테크: 거래액, take rate.",
+            "killer_candidate": "코호트가 평평해지나, 모든 코호트가 0으로 줄어드나?"
+          }
+        },
+        {
+          "id": "EDGE",
+          "coordinate": "other",
+          "label": "Why it wins",
+          "where": "both",
+          "look_for": "The edge (B1–B5) visible in the data: win rates, pricing, CAC, sales cycle. Set the coordinate to the B hypothesis it proves.",
+          "killer_candidate": "Is the growth explained by the edge, or by spend?",
+          "ko": {
+            "label": "이기는 이유",
+            "look_for": "우위(B1–B5)가 데이터에 보이는가: 승률, 가격, CAC, 영업 주기. 증명하는 B 가설로 좌표를 정하세요.",
+            "killer_candidate": "성장이 우위로 설명되나, 지출로 설명되나?"
+          }
+        },
+        {
+          "id": "COMP",
+          "coordinate": "other",
+          "label": "Competitive position",
+          "where": "public",
+          "look_for": "What it replaces, the advantage over that today, and the two or three main competitors. The case for a moat only stands once this advantage is established.",
+          "killer_candidate": "What do customers use today, and why would they not simply keep using it?",
+          "ko": {
+            "label": "경쟁 포지션",
+            "look_for": "무엇을 대체하나, 지금 그보다 나은 점, 주요 경쟁자 두세 곳. 이 우위가 서야 해자를 이야기할 수 있어요.",
+            "killer_candidate": "고객은 지금 무엇을 쓰고, 왜 그냥 계속 쓰지 않을까?"
+          }
+        },
+        {
+          "id": "MOAT",
+          "coordinate": "other",
+          "label": "Moat",
+          "where": "founder",
+          "look_for": "Signs the advantage grows with scale: network density, data that compounds, integration depth, cheaper acquisition or retention as the base grows. Set the coordinate to the C hypothesis (C1–C7). A moat needs both a benefit and a barrier.",
+          "killer_candidate": "Does the advantage grow as the company scales, or stay flat?",
+          "ko": {
+            "label": "해자",
+            "look_for": "커질수록 우위가 커지는 신호 (초기 단계): 네트워크 밀도, 쌓이는 데이터, 깊은 연동, 규모가 클수록 싸지는 고객 획득과 유지. C 가설(C1–C7)로 좌표를 정하세요. 해자에는 혜택과 장벽이 둘 다 필요해요.",
+            "killer_candidate": "회사가 커질수록 우위가 커지나, 그대로인가?"
+          }
+        },
+        {
+          "id": "TEAM",
+          "coordinate": "D1",
+          "label": "Team",
+          "where": "public",
+          "look_for": "Whether the founders can build the next layer: first senior hires, a repeatable sales motion that does not depend on them.",
+          "ko": {
+            "label": "팀",
+            "look_for": "창업자 다음 층의 조직을 만들 수 있나: 첫 시니어 채용, 창업자 없이도 반복되는 영업.",
+            "killer_candidate": "왜 이 사람이어야 하는지 이력이 아니라 비대칭 정보나 집착으로 답할 수 있나?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "series-b",
+      "title": {
+        "en": "Series B",
+        "ko": "시리즈 B"
+      },
+      "bet": {
+        "en": "Scalability and durability",
+        "ko": "확장성과 지속성"
+      },
+      "summary": {
+        "en": "Hyper-growth continues. The bet is that unit economics hold while the company scales and that the moat is observable in data, not argued. Competition and moat carry the most weight; exit paths come into view.",
+        "ko": "고성장이 이어지는 단계예요. 확장해도 유닛 이코노믹스가 유지되고, 해자가 주장이 아니라 데이터로 보인다는 데 베팅해요. 경쟁과 해자가 가장 중요하고, 엑싯 경로가 보이기 시작해요."
+      },
+      "typical_round": {
+        "en": "roughly USD 20m and up",
+        "ko": "약 2,000만 달러 이상"
+      },
+      "stage": {
+        "allowed": [
+          "Series B"
+        ],
+        "flag": [
+          "Series A",
+          "Series C"
+        ]
+      },
+      "criteria": [
+        {
+          "id": "UE",
+          "coordinate": "other",
+          "label": "Unit economics hold at scale",
+          "where": "founder",
+          "look_for": "B2B SaaS: NRR, CAC payback, burn multiple, Rule of 40, gross margin, cohort retention. Marketplace: take-rate stability, contribution margin, cohort GMV retention. Consumer: LTV/CAC, contribution margin. Deep tech: production gross margin, yield and cost curves, backlog.",
+          "killer_candidate": "Is growth being bought at the cost of the unit economics?",
+          "ko": {
+            "label": "확장해도 유지되는 유닛 이코노믹스",
+            "look_for": "B2B SaaS: NRR, CAC 회수 기간, 번 멀티플, Rule of 40, 매출총이익률, 코호트 리텐션 / 마켓플레이스: take rate 안정성, 공헌이익률, 코호트 GMV 리텐션 / 컨슈머: LTV/CAC, 공헌이익률 / 딥테크: 양산 매출총이익률, 수율과 원가 곡선, 수주잔고.",
+            "killer_candidate": "유닛 이코노믹스를 희생해서 성장을 사고 있지 않나?"
+          }
+        },
+        {
+          "id": "MOAT",
+          "coordinate": "other",
+          "label": "Moat",
+          "where": "founder",
+          "look_for": "The moat (C1–C7) in the numbers: pricing power, falling churn, cheaper acquisition, density effects. Benefit and barrier both. Set the coordinate.",
+          "killer_candidate": "Does the moat show up in pricing, retention or CAC, or only in the narrative?",
+          "ko": {
+            "label": "해자",
+            "look_for": "해자(C1–C7)가 숫자에 보이는가 (실증 단계): 가격 결정력, 줄어드는 이탈, 싸지는 고객 획득, 밀도 효과. 혜택과 장벽 둘 다. 좌표를 정하세요.",
+            "killer_candidate": "해자가 가격, 리텐션, CAC에 보이나, 이야기 속에만 있나?"
+          }
+        },
+        {
+          "id": "COMP",
+          "coordinate": "other",
+          "label": "Competitive position",
+          "where": "public",
+          "look_for": "Share and win/loss against named competitors, and how incumbents have responded so far.",
+          "killer_candidate": "Has a funded competitor matched the product without losing ground?",
+          "ko": {
+            "label": "경쟁 포지션",
+            "look_for": "구체적인 경쟁자 대비 점유율과 승패, 기존 강자가 지금까지 어떻게 대응했나.",
+            "killer_candidate": "자금이 있는 경쟁자가 제품을 따라잡고도 밀리지 않았나?"
+          }
+        },
+        {
+          "id": "EXIT",
+          "coordinate": "other",
+          "label": "Path to exit",
+          "where": "public",
+          "look_for": "Comparable companies, likely acquirers, the milestones the next round will price on. No return math here.",
+          "killer_candidate": "Who would buy this, and have they bought anything like it?",
+          "ko": {
+            "label": "엑싯 경로",
+            "look_for": "비교 회사, 유력 인수자, 다음 라운드가 가격을 매길 마일스톤. 수익률 계산은 넣지 않아요.",
+            "killer_candidate": "누가 이걸 사고, 비슷한 걸 산 적이 있나?"
+          }
+        },
+        {
+          "id": "TEAM",
+          "coordinate": "D1",
+          "label": "Team",
+          "where": "public",
+          "look_for": "Executives hired for the next stage, board, and how the founders have handled the transition from building to managing.",
+          "ko": {
+            "label": "팀",
+            "look_for": "다음 단계를 위해 뽑은 임원, 이사회, 그리고 창업자가 제품을 만드는 역할에서 회사를 경영하는 역할로 어떻게 넘어가고 있나.",
+            "killer_candidate": "왜 이 사람이어야 하는지 이력이 아니라 비대칭 정보나 집착으로 답할 수 있나?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "series-c-plus",
+      "title": {
+        "en": "Series C and later",
+        "ko": "시리즈 C 이후"
+      },
+      "bet": {
+        "en": "Durable growth at scale and a credible exit",
+        "ko": "커진 뒤에도 이어지는 성장과 현실적인 엑싯"
+      },
+      "summary": {
+        "en": "Late-stage venture, growth equity and institutional capital. The bet is that a proven business keeps growing as it gets large, turns that scale into margins, and reaches an exit. Price history weighs more here than at any earlier stage.",
+        "ko": "후기 VC, 그로스 에쿼티, 기관 자본이 들어오는 단계예요. 검증된 사업이 커진 뒤에도 성장하고, 규모를 마진으로 바꾸고, 엑싯까지 간다는 데 베팅해요. 가격 이력이 이전 어느 단계보다 중요해요."
+      },
+      "typical_round": {
+        "en": "roughly USD 25m to 1bn+",
+        "ko": "약 2,500만~10억 달러 이상"
+      },
+      "stage": {
+        "allowed": [
+          "Series C",
+          "Series D",
+          "Series E+",
+          "Growth",
+          "Pre-IPO"
+        ],
+        "flag": [
+          "Series B"
+        ]
+      },
+      "criteria": [
+        {
+          "id": "DUR",
+          "coordinate": "other",
+          "label": "Durable growth at scale",
+          "where": "both",
+          "look_for": "Growth rate holding as the base grows, share trend, expansion into adjacent markets that a better product creates.",
+          "killer_candidate": "Is growth coming from a market that is still expanding, or from taking the last share of a saturating one?",
+          "ko": {
+            "label": "커진 뒤에도 이어지는 성장",
+            "look_for": "규모가 커져도 유지되는 성장률, 점유율 추세, 더 나은 제품이 여는 인접 시장 확장.",
+            "killer_candidate": "성장이 아직 커지는 시장에서 오나, 포화되어 가는 시장의 남은 점유율에서 오나?"
+          }
+        },
+        {
+          "id": "PROF",
+          "coordinate": "other",
+          "label": "Path to profitability",
+          "where": "founder",
+          "look_for": "Gross and contribution margin trend, operating leverage, burn against growth, a dated breakeven plan.",
+          "killer_candidate": "Does each year of scale lower the cost to serve?",
+          "ko": {
+            "label": "수익성 경로",
+            "look_for": "매출총이익률과 공헌이익률 추세, 영업 레버리지, 성장 대비 소진, 날짜가 있는 손익분기 계획.",
+            "killer_candidate": "규모가 커질수록 서비스 원가가 내려가나?"
+          }
+        },
+        {
+          "id": "MOAT",
+          "coordinate": "other",
+          "label": "Moat",
+          "where": "both",
+          "look_for": "Which moat (C1–C7) is now proven, and whether it is widening. Set the coordinate.",
+          "killer_candidate": "Is the moat widening, or is a challenger closing the gap?",
+          "ko": {
+            "label": "해자",
+            "look_for": "어떤 해자(C1–C7)가 이제 증명됐고, 넓어지고 있나. 좌표를 정하세요.",
+            "killer_candidate": "해자가 넓어지나, 도전자가 격차를 좁히고 있나?"
+          }
+        },
+        {
+          "id": "VAL",
+          "coordinate": "other",
+          "label": "Valuation trajectory",
+          "where": "public",
+          "look_for": "Round history as a record: dates, amounts, valuations, step-ups, any flat or down round, and where public comparables trade. No return math.",
+          "killer_candidate": "Has the last round already priced in growth the company has not yet shown?",
+          "ko": {
+            "label": "밸류에이션 궤적",
+            "look_for": "라운드 이력 기록: 날짜, 금액, 밸류, 상승폭, 플랫이나 다운 라운드 여부, 상장 비교 기업의 거래 수준. 수익률 계산은 넣지 않아요.",
+            "killer_candidate": "마지막 라운드가 아직 보여주지 못한 성장까지 가격에 넣었나?"
+          }
+        },
+        {
+          "id": "EXIT",
+          "coordinate": "other",
+          "label": "Path to exit",
+          "where": "public",
+          "look_for": "IPO readiness (audited financials, governance, reporting), strategic acquirers, comparable exits in the sector.",
+          "killer_candidate": "Is there a buyer or a public market that has valued a company like this at this size?",
+          "ko": {
+            "label": "엑싯 경로",
+            "look_for": "IPO 준비도(감사받은 재무, 거버넌스, 보고 체계), 전략적 인수자, 같은 섹터의 비교 엑싯.",
+            "killer_candidate": "이 정도 규모의 비슷한 회사를 그 값에 사준 인수자나 공개 시장이 있나?"
+          }
+        }
+      ]
+    }
+  ]
+}

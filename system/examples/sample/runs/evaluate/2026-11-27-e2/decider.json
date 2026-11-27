@@ -1,0 +1,18 @@
+{
+  "run": "2026-11-27-e2",
+  "by": "예시 심사역",
+  "history": [],
+  "companies": {},
+  "cells": {
+    "rekam-health::SIG": {
+      "call": "unsure",
+      "note": "덱과 인증 목록 숫자가 너무 다름.",
+      "at": "2026-11-07T10:00:00Z"
+    },
+    "rekam-health::A1": {
+      "call": "fit",
+      "note": "규정은 확인됨. 시한 연기는 감안.",
+      "at": "2026-11-07T10:02:00Z"
+    }
+  }
+}

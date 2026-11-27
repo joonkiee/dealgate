@@ -1,0 +1,33 @@
+{
+  "companies": [
+    {
+      "slug": "tenun-care",
+      "name": "Tenun Care",
+      "one_line": "농촌 지역 방문 간호사 일정·기록 앱",
+      "region": "Indonesia",
+      "what_they_do": "지방 보건소 간호사의 방문 일정과 기록을 오프라인에서도 관리한다.",
+      "why_now": "",
+      "team": "창업자: 전 NGO 공중보건 프로그램 매니저.",
+      "stage": {
+        "last_completed": "Grant only"
+      },
+      "found_via": {
+        "layer": "L3",
+        "detail": "현지 지역 신문 기사"
+      },
+      "traction": [],
+      "links": []
+    }
+  ],
+  "channels": [
+    {
+      "name": "현지 언론 (Katadata, DailySocial)",
+      "layer": "L3",
+      "region": "Indonesia",
+      "status": "swept"
+    }
+  ],
+  "seen": 10,
+  "cuts": [],
+  "notes": ""
+}

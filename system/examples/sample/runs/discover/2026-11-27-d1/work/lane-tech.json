@@ -1,0 +1,59 @@
+{
+  "companies": [
+    {
+      "slug": "sora-diagnostics",
+      "name": "Sora Diagnostics",
+      "one_line": "흉부 X선 판독 우선순위를 정하는 AI 소프트웨어",
+      "region": "Singapore",
+      "what_they_do": "판독 대기열에서 이상 소견 가능성이 높은 영상을 먼저 올려 영상의학과의 판독 시간을 줄인다.",
+      "why_now": "싱가포르 보건과학청(HSA)이 2024년 AI 의료기기 심사 지침을 정비했다.",
+      "team": "창업자: 대학병원 영상의학과 전문의, 국립대 컴퓨터비전 연구실 출신 CTO.",
+      "stage": {
+        "last_completed": "Seed",
+        "date": "2024-11",
+        "raising": "Series A"
+      },
+      "found_via": {
+        "layer": "L4",
+        "detail": "A*STAR 기술이전 공고"
+      },
+      "traction": [],
+      "links": []
+    },
+    {
+      "slug": "lumen-path",
+      "name": "Lumen Pathology",
+      "one_line": "디지털 병리 슬라이드 분석",
+      "region": "Singapore",
+      "what_they_do": "병리 슬라이드 이미지를 분석해 암 조직 영역을 표시한다.",
+      "why_now": "",
+      "team": "창업자: 국립대 의생명공학 박사 2명.",
+      "stage": {
+        "last_completed": "Pre-seed"
+      },
+      "found_via": {
+        "layer": "L4",
+        "detail": "IPOS 특허 출원인 목록"
+      },
+      "traction": [],
+      "links": []
+    }
+  ],
+  "channels": [
+    {
+      "name": "A*STAR 기술이전 공고",
+      "layer": "L4",
+      "region": "Singapore",
+      "status": "swept"
+    },
+    {
+      "name": "IPOS 특허 검색",
+      "layer": "L4",
+      "region": "Singapore",
+      "status": "partial"
+    }
+  ],
+  "seen": 16,
+  "cuts": [],
+  "notes": ""
+}

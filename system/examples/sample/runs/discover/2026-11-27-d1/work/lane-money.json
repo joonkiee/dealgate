@@ -1,0 +1,102 @@
+{
+  "companies": [
+    {
+      "slug": "rekam-health",
+      "name": "Rekam Health",
+      "one_line": "인도네시아 1차 클리닉용 전자의무기록(EMR)과 청구 소프트웨어",
+      "region": "Indonesia",
+      "what_they_do": "종이 차트를 쓰는 소규모 클리닉에 모바일 EMR을 제공하고, 국민건강보험(BPJS) 청구 서류를 자동으로 만든다.",
+      "why_now": "2024년 보건부의 SATUSEHAT 연동 의무화로 클리닉이 전자 기록을 갖춰야 한다.",
+      "team": "공동창업자 2명: 전 대형 병원 체인 IT 책임자, 전 핀테크 엔지니어링 리드.",
+      "stage": {
+        "last_completed": "Pre-seed",
+        "date": "2025-06",
+        "raising": "Seed"
+      },
+      "found_via": {
+        "layer": "L4",
+        "detail": "Komdigi 디지털 헬스 지원 사업 선정 목록"
+      },
+      "traction": [
+        {
+          "claim": "연동 인증을 받은 EMR 공급사 목록에 올라 있음",
+          "kind": "other",
+          "grade": "independent",
+          "source": "https://example.com/sample/satusehat-list"
+        },
+        {
+          "claim": "클리닉 120곳이 사용 중이라고 회사 블로그에 게시",
+          "kind": "paying",
+          "grade": "self-reported",
+          "source": "https://example.com/sample/rekam-blog"
+        }
+      ],
+      "links": [
+        "https://example.com/sample/rekam-site",
+        "https://example.com/sample/rekam-demo-video"
+      ]
+    },
+    {
+      "slug": "sora-diagnostics",
+      "name": "Sora Diagnostics",
+      "one_line": "흉부 X선 판독 우선순위를 정하는 AI 소프트웨어",
+      "region": "Singapore",
+      "what_they_do": "판독 대기열에서 이상 소견 가능성이 높은 영상을 먼저 올려 영상의학과의 판독 시간을 줄인다.",
+      "why_now": "싱가포르 보건과학청(HSA)이 2024년 AI 의료기기 심사 지침을 정비했다.",
+      "team": "창업자: 대학병원 영상의학과 전문의, 국립대 컴퓨터비전 연구실 출신 CTO.",
+      "stage": {
+        "last_completed": "Seed",
+        "date": "2024-11",
+        "raising": "Series A"
+      },
+      "found_via": {
+        "layer": "L4",
+        "detail": "Startup SG Tech 지원금 수혜 목록"
+      },
+      "traction": [],
+      "links": []
+    },
+    {
+      "slug": "klinika",
+      "name": "Klinika",
+      "one_line": "클리닉 예약·대기 관리 앱",
+      "region": "Indonesia",
+      "what_they_do": "환자가 앱으로 대기 순서를 받고, 클리닉은 일정을 관리한다.",
+      "why_now": "",
+      "team": "창업자 1명: 전 차량호출 플랫폼 PM.",
+      "stage": {
+        "last_completed": "Seed"
+      },
+      "found_via": {
+        "layer": "L4",
+        "detail": "Antler Indonesia 기수"
+      },
+      "traction": [],
+      "links": []
+    }
+  ],
+  "channels": [
+    {
+      "name": "Startup SG Tech 지원금 수혜 목록",
+      "layer": "L4",
+      "region": "Singapore",
+      "status": "swept"
+    },
+    {
+      "name": "Komdigi 디지털 헬스 지원 사업",
+      "layer": "L4",
+      "region": "Indonesia",
+      "status": "partial"
+    }
+  ],
+  "seen": 22,
+  "cuts": [
+    {
+      "name": "Halo Klinik",
+      "filter_id": "stage",
+      "reason": "마지막 완료 라운드가 Series C (2025-03)",
+      "source": "https://example.com/sample/halo-round"
+    }
+  ],
+  "notes": ""
+}

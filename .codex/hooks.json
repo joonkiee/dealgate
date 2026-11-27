@@ -1,0 +1,23 @@
+{
+  "_comment": [
+    "Hand-maintained \u2014 sync_runtimes.py does not generate this file.",
+    "",
+    "The Codex counterpart of .claude/settings.json's PreToolUse hook (RULES.md \u00a78): refuses direct",
+    "writes to decider.json, run.json, generated pages and followups/records.json, and evidence.json",
+    "content that sets `decider`. The same rules are enforced in schema.py / render.py, so this is",
+    "defence in depth. Verify against your Codex version's hook schema before relying on it."
+  ],
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Write|Edit|NotebookEdit|Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 system/scripts/guard_hook.py"
+          }
+        ]
+      }
+    ]
+  }
+}

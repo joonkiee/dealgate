@@ -1,0 +1,219 @@
+{
+  "cells": [
+    {
+      "company": "rekam-health",
+      "criterion": "SIG",
+      "for": [
+        {
+          "ref": "SIG-1",
+          "claim": "피치덱 7쪽: 클리닉 210곳 사용, 유료 140곳.",
+          "grade": "self-reported",
+          "source": "input:Rekam_Seed_Deck.pdf p.7"
+        },
+        {
+          "ref": "SIG-2",
+          "claim": "미팅 메모: 월 해지율 2%.",
+          "grade": "self-reported",
+          "source": "input:meeting-notes.md"
+        },
+        {
+          "ref": "SIG-3",
+          "claim": "보건부 연동 인증 목록상 Rekam과 연결된 시설은 48곳.",
+          "grade": "independent",
+          "source": "https://example.com/sample/satusehat-list",
+          "date": "2025-10"
+        },
+        {
+          "ref": "SIG-4",
+          "claim": "두 번째 미팅 메모: 유료 클리닉 30곳 목록과 2025년 10월 청구 내역을 받았다.",
+          "grade": "self-reported",
+          "source": "input:meeting-notes-2.md"
+        }
+      ],
+      "against": [],
+      "gaps": [
+        {
+          "what": "유료 140곳의 독립 확인",
+          "why": "not published",
+          "ask": "유료 클리닉 목록 일부와 청구 내역을 볼 수 있을까요?",
+          "answered_by": "SIG-4"
+        }
+      ],
+      "conflicts": [
+        {
+          "a": "SIG-1",
+          "b": "SIG-3",
+          "what_each_measures": "SIG-1은 피치덱의 사용 클리닉 수(210), SIG-3은 공개 연동 인증 목록의 연결 시설 수(48)"
+        }
+      ],
+      "decider": null
+    },
+    {
+      "company": "rekam-health",
+      "criterion": "D1",
+      "for": [
+        {
+          "ref": "D1-1",
+          "claim": "공동창업자 A의 병원 체인 IT 책임자 경력이 공개 프로필과 일치한다.",
+          "grade": "independent",
+          "source": "https://example.com/sample/rekam-founder-profile"
+        }
+      ],
+      "against": [
+        {
+          "ref": "D1-2",
+          "claim": "피치덱 3쪽: 공동창업자 B가 클리닉을 5년 운영했다. 공개 자료에서는 확인되지 않는다.",
+          "grade": "self-reported",
+          "source": "input:Rekam_Seed_Deck.pdf p.3"
+        }
+      ],
+      "gaps": [],
+      "conflicts": [],
+      "decider": null
+    },
+    {
+      "company": "rekam-health",
+      "criterion": "A1",
+      "for": [
+        {
+          "ref": "A1-1",
+          "claim": "피치덱 5쪽: 모든 의료기관은 SATUSEHAT에 진료 기록을 전송해야 한다.",
+          "grade": "self-reported",
+          "source": "input:Rekam_Seed_Deck.pdf p.5"
+        },
+        {
+          "ref": "A1-2",
+          "claim": "보건부 규정(2024)으로 모든 의료기관의 SATUSEHAT 전송이 의무화됐다.",
+          "grade": "independent",
+          "source": "https://example.com/sample/moh-regulation",
+          "date": "2024-01",
+          "confirms": [
+            "A1-1"
+          ]
+        }
+      ],
+      "against": [
+        {
+          "ref": "A1-3",
+          "claim": "의무화 시한이 두 차례 연기됐고, 소규모 클리닉 제재 규정은 아직 없다.",
+          "grade": "independent",
+          "source": "https://example.com/sample/news-deadline-delay",
+          "date": "2025-08"
+        }
+      ],
+      "gaps": [],
+      "conflicts": [],
+      "decider": null
+    },
+    {
+      "company": "rekam-health",
+      "criterion": "REG",
+      "for": [
+        {
+          "ref": "REG-1",
+          "claim": "피치덱 9쪽: 보건부 전자의무기록 시스템으로 등록돼 있다.",
+          "grade": "self-reported",
+          "source": "input:Rekam_Seed_Deck.pdf p.9"
+        },
+        {
+          "ref": "REG-2",
+          "claim": "보건부 전자의무기록 공급자 등록 목록에 Rekam이 있다(2025-06 등록).",
+          "grade": "independent",
+          "source": "https://example.com/sample/moh-emr-register",
+          "date": "2025-06",
+          "confirms": [
+            "REG-1"
+          ]
+        }
+      ],
+      "against": [],
+      "gaps": [
+        {
+          "what": "개인 의료정보 처리에 필요한 데이터 보호 인증 여부",
+          "why": "not published",
+          "source_hint": "Kominfo PSE 등록부",
+          "ask": "개인 의료정보 처리에 필요한 등록이나 인증을 받았나요? 받았다면 언제, 어떤 범위인가요?"
+        }
+      ],
+      "conflicts": [],
+      "decider": null
+    },
+    {
+      "company": "rekam-health",
+      "criterion": "CAP",
+      "for": [
+        {
+          "ref": "CAP-1",
+          "claim": "피치덱 14쪽: 창업자 지분 82%, 엔젤 투자자 3명.",
+          "grade": "self-reported",
+          "source": "input:Rekam_Seed_Deck.pdf p.14"
+        }
+      ],
+      "against": [],
+      "gaps": [
+        {
+          "what": "최신 캡테이블 원본과 전환사채·SAFE 유무",
+          "why": "not published",
+          "ask": "최신 캡테이블 원본을 공유해 주실 수 있나요? 전환사채나 SAFE가 있다면 조건도 함께요."
+        }
+      ],
+      "conflicts": [],
+      "decider": null
+    },
+    {
+      "company": "rekam-health",
+      "criterion": "LEG",
+      "for": [
+        {
+          "ref": "LEG-1",
+          "claim": "PT Rekam Sehat Indonesia, 2022년 설립, 법무부 법인 등록부에 등재.",
+          "grade": "independent",
+          "source": "https://example.com/sample/ahu-register",
+          "date": "2022"
+        }
+      ],
+      "against": [],
+      "gaps": [
+        {
+          "what": "싱가포르 지주회사 설립 여부",
+          "why": "not published",
+          "ask": "투자를 받을 법인은 인도네시아 법인인가요, 싱가포르 지주회사인가요?"
+        }
+      ],
+      "conflicts": [],
+      "decider": null
+    }
+  ],
+  "filters": [],
+  "upside": [
+    {
+      "company": "rekam-health",
+      "claim": "피치덱 12쪽: 인도네시아 클리닉 6만 곳의 기본 진료·청구 시스템이 되겠다.",
+      "source": "input:Rekam_Seed_Deck.pdf p.12",
+      "grade": "self-reported",
+      "conditions": [
+        {
+          "what": "사용 중인 클리닉의 다수가 유료로 전환한다",
+          "refs": [
+            "SIG-1",
+            "SIG-3"
+          ]
+        },
+        {
+          "what": "연동 의무가 소규모 클리닉에도 실제로 적용된다",
+          "refs": [
+            "A1-1",
+            "A1-3"
+          ]
+        },
+        {
+          "what": "창업팀이 클리닉 영업을 해낼 경험을 갖췄다",
+          "refs": [
+            "D1-1",
+            "D1-2"
+          ]
+        }
+      ]
+    }
+  ]
+}

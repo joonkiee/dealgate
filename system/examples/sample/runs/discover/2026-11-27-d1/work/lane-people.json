@@ -1,0 +1,41 @@
+{
+  "companies": [
+    {
+      "slug": "sora-diagnostics",
+      "name": "Sora Diagnostics",
+      "one_line": "흉부 X선 판독 우선순위를 정하는 AI 소프트웨어",
+      "region": "Singapore",
+      "what_they_do": "판독 대기열에서 이상 소견 가능성이 높은 영상을 먼저 올려 영상의학과의 판독 시간을 줄인다.",
+      "why_now": "싱가포르 보건과학청(HSA)이 2024년 AI 의료기기 심사 지침을 정비했다.",
+      "team": "창업자: 대학병원 영상의학과 전문의, 국립대 컴퓨터비전 연구실 출신 CTO.",
+      "stage": {
+        "last_completed": "Seed",
+        "date": "2024-11",
+        "raising": "Series A"
+      },
+      "found_via": {
+        "layer": "L2",
+        "detail": "MyCareersFuture 의료영상 엔지니어 채용 급증"
+      },
+      "traction": [],
+      "links": []
+    }
+  ],
+  "channels": [
+    {
+      "name": "MyCareersFuture",
+      "layer": "L2",
+      "region": "Singapore",
+      "status": "swept"
+    },
+    {
+      "name": "LinkedIn 창업자 이동",
+      "layer": "L2",
+      "region": "Indonesia",
+      "status": "partial"
+    }
+  ],
+  "seen": 10,
+  "cuts": [],
+  "notes": ""
+}

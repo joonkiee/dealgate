@@ -1,0 +1,76 @@
+{
+  "_comment": [
+    "Hand-maintained (sync_runtimes.py audits it, never edits it).",
+    "Person's acts are deliberately NOT here, so each asks every time: evaluate.py decide, thesis.py review|filter, setup.py writers, followup.py record. See .claude/README.md."
+  ],
+  "permissions": {
+    "allow": [
+      "Bash(python3 system/scripts/sourcing.py:*)",
+      "Bash(python3 system/scripts/themes.py:*)",
+      "Bash(python3 system/scripts/render.py:*)",
+      "Bash(python3 system/scripts/ingest.py:*)",
+      "Bash(python3 system/scripts/sync_runtimes.py:*)",
+      "Bash(python3 system/scripts/thesis.py list:*)",
+      "Bash(python3 system/scripts/thesis.py show:*)",
+      "Bash(python3 system/scripts/thesis.py presets:*)",
+      "Bash(python3 system/scripts/thesis.py stage:*)",
+      "Bash(python3 system/scripts/thesis.py from-calls:*)",
+      "Bash(python3 system/scripts/thesis.py new:*)",
+      "Bash(python3 system/scripts/thesis.py validate:*)",
+      "Bash(python3 system/scripts/discover.py new:*)",
+      "Bash(python3 system/scripts/discover.py paths:*)",
+      "Bash(python3 system/scripts/discover.py check:*)",
+      "Bash(python3 system/scripts/discover.py merge:*)",
+      "Bash(python3 system/scripts/discover.py close:*)",
+      "Bash(python3 system/scripts/discover.py send:*)",
+      "Bash(python3 system/scripts/discover.py list:*)",
+      "Bash(python3 system/scripts/evaluate.py new:*)",
+      "Bash(python3 system/scripts/evaluate.py paths:*)",
+      "Bash(python3 system/scripts/evaluate.py check:*)",
+      "Bash(python3 system/scripts/evaluate.py close:*)",
+      "Bash(python3 system/scripts/evaluate.py list:*)",
+      "Bash(python3 system/scripts/evaluate.py personas:*)",
+      "Bash(python3 system/scripts/followup.py due:*)",
+      "Bash(python3 system/scripts/followup.py table:*)",
+      "Bash(python3 system/scripts/setup.py status:*)",
+      "Bash(python3 system/tests/test_core.py:*)",
+      "Bash(python3 -m py_compile:*)",
+      "Bash(ls:*)",
+      "Bash(find:*)",
+      "Bash(grep:*)",
+      "Bash(rg:*)",
+      "Bash(wc:*)",
+      "Bash(head:*)",
+      "Bash(tail:*)",
+      "Bash(cat:*)",
+      "Bash(du:*)",
+      "Bash(file:*)",
+      "Bash(which:*)",
+      "Bash(pwd)",
+      "Bash(mkdir:*)",
+      "Bash(git status:*)",
+      "Bash(git log:*)",
+      "Bash(git diff:*)",
+      "Bash(git show:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(git mv:*)",
+      "Bash(git ls-files:*)",
+      "Bash(git restore:*)"
+    ],
+    "deny": []
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Write|Edit|NotebookEdit|Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/system/scripts/guard_hook.py\""
+          }
+        ]
+      }
+    ]
+  }
+}

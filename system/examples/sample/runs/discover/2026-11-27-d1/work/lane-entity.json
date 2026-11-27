@@ -1,0 +1,39 @@
+{
+  "companies": [
+    {
+      "slug": "carebridge",
+      "name": "CareBridge Asia",
+      "one_line": "의료 데이터 국가 간 이전 동의 관리",
+      "region": "Singapore",
+      "what_they_do": "환자 동의를 기록하고, 국가별 개인정보 규정에 맞춰 의료 데이터 이전을 관리한다.",
+      "why_now": "",
+      "team": "창업자: 전 MAS 규제 담당 변호사.",
+      "stage": {
+        "last_completed": "Pre-seed"
+      },
+      "found_via": {
+        "layer": "L4",
+        "detail": "ACRA 신규 법인 등록 (2025년 9월)"
+      },
+      "traction": [],
+      "links": []
+    }
+  ],
+  "channels": [
+    {
+      "name": "ACRA BizFile+",
+      "layer": "L4",
+      "region": "Singapore",
+      "status": "unreachable"
+    },
+    {
+      "name": "AHU Online",
+      "layer": "L4",
+      "region": "Indonesia",
+      "status": "unreachable"
+    }
+  ],
+  "seen": 10,
+  "cuts": [],
+  "notes": "ACRA·AHU 상세는 로그인이 필요해 사람이 확인해야 함"
+}

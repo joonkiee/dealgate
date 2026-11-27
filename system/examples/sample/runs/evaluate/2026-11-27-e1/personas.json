@@ -1,0 +1,48 @@
+{
+  "personas": [
+    {
+      "id": "skeptic",
+      "name": "Devil's advocate",
+      "lens": "the strongest case against, and what would have to be true"
+    },
+    {
+      "id": "gurley",
+      "name": "B. Gurly",
+      "lens": "unit economics, market structure, price, downside"
+    }
+  ],
+  "cells": [
+    {
+      "company": "rekam-health",
+      "criterion": "SIG",
+      "lean": "no-fit",
+      "refs": [
+        "SIG-1"
+      ],
+      "why": "근거가 회사 블로그 하나뿐이고, 인증 목록상 연결 시설은 48곳이다. 이 반론이 깨지려면 유료 클리닉 수와 해지율이 회사 밖 자료로 확인돼야 한다.",
+      "persona": "skeptic"
+    },
+    {
+      "company": "sora-diagnostics",
+      "criterion": "PMF",
+      "lean": "unsure",
+      "refs": [
+        "PMF-1",
+        "PMF-2"
+      ],
+      "why": "공개 기록으로 보이는 건 파일럿 1건이다. 상용 계약 3건이 사실이면 이 반론은 약해진다.",
+      "persona": "skeptic"
+    },
+    {
+      "company": "rekam-health",
+      "criterion": "SIG",
+      "lean": "unsure",
+      "refs": [
+        "SIG-1"
+      ],
+      "why": "월 22달러 구독이면 고객 획득 비용을 얼마나 써야 하는지가 핵심이다. 해지율 없이 판단하기 어렵다.",
+      "persona": "gurley"
+    }
+  ],
+  "note": "AI-simulated lenses inspired by each investor's public thinking. Not their views."
+}

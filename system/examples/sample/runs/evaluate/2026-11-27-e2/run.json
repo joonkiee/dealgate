@@ -1,0 +1,84 @@
+{
+  "mode": "evaluate",
+  "id": "2026-11-27-e2",
+  "status": "closed",
+  "thesis": "seed-series-a",
+  "thesis_version": "605c7f9172",
+  "origin": "typed",
+  "basis": "materials",
+  "created_at": "2026-11-27T08:52:31Z",
+  "language": "ko",
+  "deal": {
+    "round": "Seed",
+    "valuation": "프리머니 USD 10M",
+    "by": "the person"
+  },
+  "history": [
+    {
+      "at": "2026-11-27T08:52:31Z",
+      "event": "created",
+      "companies": [
+        "rekam-health"
+      ]
+    },
+    {
+      "at": "2026-11-27T08:52:31Z",
+      "event": "rendered"
+    },
+    {
+      "at": "2026-11-27T08:52:31Z",
+      "event": "material_added",
+      "files": [
+        "meeting-notes-2.md"
+      ]
+    },
+    {
+      "at": "2026-11-27T08:52:31Z",
+      "event": "rendered"
+    }
+  ],
+  "updated_at": "2026-11-27T08:52:31Z",
+  "title": "261127 평가 · Rekam Health (미팅 후)",
+  "updates": [
+    {
+      "at": "2026-11-27T08:52:31Z",
+      "files": [
+        "meeting-notes-2.md"
+      ],
+      "refs_before": {
+        "rekam-health": [
+          "SIG-1",
+          "SIG-2",
+          "SIG-3",
+          "D1-1",
+          "D1-2",
+          "A1-1",
+          "A1-2",
+          "A1-3",
+          "REG-1",
+          "REG-2",
+          "CAP-1",
+          "LEG-1"
+        ]
+      },
+      "merged_at": "2026-11-27T08:52:31Z",
+      "refs_after": {
+        "rekam-health": [
+          "SIG-1",
+          "SIG-2",
+          "SIG-3",
+          "SIG-4",
+          "D1-1",
+          "D1-2",
+          "A1-1",
+          "A1-2",
+          "A1-3",
+          "REG-1",
+          "REG-2",
+          "CAP-1",
+          "LEG-1"
+        ]
+      }
+    }
+  ]
+}

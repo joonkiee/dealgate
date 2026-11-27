@@ -1,0 +1,13 @@
+{
+  "cells": [
+    {
+      "company": "rekam-health",
+      "criterion": "SIG",
+      "lean": "unsure",
+      "refs": [
+        "SIG-1"
+      ],
+      "why": "월 22달러 구독이면 고객 획득 비용을 얼마나 써야 하는지가 핵심이다. 해지율 없이 판단하기 어렵다."
+    }
+  ]
+}

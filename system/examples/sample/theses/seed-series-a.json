@@ -1,0 +1,197 @@
+{
+  "name": "seed-series-a",
+  "description": "투자 라운드: 시드, 시리즈 A.",
+  "rounds": [
+    "seed",
+    "series-a"
+  ],
+  "regions": {
+    "SG": true,
+    "ID": true
+  },
+  "hard_filters": [
+    {
+      "id": "stage",
+      "kind": "stage",
+      "label": "Stage — Seed, Series A",
+      "enabled": true,
+      "allowed": [
+        "Seed",
+        "Series A",
+        "Pre-Series A"
+      ],
+      "flag": [
+        "Pre-seed"
+      ],
+      "from_presets": true,
+      "rule": "Judged on the round the company is raising now, or would raise next if it is not raising. Where that is unclear, the last completed round and when it closed decide, and a cut names both. Flagged stages are kept and marked for the person."
+    },
+    {
+      "id": "pre-cn",
+      "kind": "precondition",
+      "region": "China",
+      "label": "Offshore USD-fund structure",
+      "enabled": true,
+      "rule": "Offshore structures funded by USD funds only. A pure RMB / onshore structure is not a candidate.",
+      "check": "If the USD structure is not confirmed, the company does not go on the candidate list — STEP 1 of the China screening procedure is a gate.",
+      "decide": "Can your LPs accept China exposure, and in what structure? [JUDGMENT — a person decides]"
+    },
+    {
+      "id": "pre-id",
+      "kind": "precondition",
+      "region": "Indonesia",
+      "label": "Positive Investment List headroom",
+      "enabled": true,
+      "rule": "Indonesia's default is open to 100% foreign ownership. A smaller set of business lines is restricted (a partner, a cap, or reserved for co-operatives and MSMEs) or closed outright, under the Positive Investment List introduced by Presidential Regulation 10/2021, which replaced the old Negative Investment List (DNI).",
+      "check": "Where enabled: a company whose business line is restricted or closed, with no workable structure for a foreign fund, is not a candidate.",
+      "decide": "Which restricted business lines and structures will your fund hold in Indonesia? [JUDGMENT -- a person decides]",
+      "caution": "Do NOT screen on the retired DNI. Doing so cuts companies that have been investable since 2021."
+    },
+    {
+      "id": "pre-vn",
+      "kind": "precondition",
+      "region": "Vietnam",
+      "label": "Offshore holdco (SG/HK) for the raise",
+      "enabled": null,
+      "rule": "The common pattern for an institutionally-funded Vietnamese startup is a Singapore (sometimes Hong Kong) holding company over the Vietnamese operating company. Confirm which entity the round would land in.",
+      "check": "Where enabled: an onshore-only structure with no offshore holdco is not a candidate.",
+      "decide": "Will your fund invest onshore in Vietnam, or only via an offshore holdco? [JUDGMENT — a person decides]"
+    },
+    {
+      "id": "pre-th",
+      "kind": "precondition",
+      "region": "Thailand",
+      "label": "Foreign Business Act position",
+      "enabled": null,
+      "rule": "Thailand's Foreign Business Act caps foreign ownership at 49% in restricted activities, which include most services -- where software sits. The routes to majority or full ownership are BOI promotion, a Foreign Business Licence (case by case), an activity outside the restricted lists, or the Treaty of Amity (US nationals only).",
+      "check": "Where enabled: a restricted-activity company with no BOI promotion, no FBL and no other route is not a candidate at the ownership level you intend.",
+      "decide": "At what ownership level will your fund invest in Thailand, and is a 49% position acceptable? [JUDGMENT -- a person decides]"
+    },
+    {
+      "id": "pre-ph",
+      "kind": "precondition",
+      "region": "Philippines",
+      "label": "60/40 rule vs. the startup carve-out",
+      "enabled": null,
+      "rule": "The constitutional 60/40 rule and the Foreign Investment Negative List cap foreign ownership in many activities. The 2022 amendment to the Foreign Investments Act (RA 11647) permits 100% foreign ownership of a startup or startup enabler endorsed under the Innovative Startup Act (RA 11337), subject to employing at least 15 Filipinos.",
+      "check": "Where enabled: an activity bound by the FINL with no startup endorsement and no carve-out route is not a candidate at full ownership.",
+      "decide": "Will your fund take a 40% position, or only companies that qualify for the carve-out? [JUDGMENT -- a person decides]",
+      "caution": "The FINL is reviewed roughly every two years. Do not screen on a remembered version."
+    }
+  ],
+  "hunt": [],
+  "criteria": [
+    {
+      "id": "D1",
+      "coordinate": "D1",
+      "label": "창업자-시장 적합",
+      "where": "public",
+      "look_for": "이 창업자가 이 문제에 대해 남들이 모르는 무엇을 아는가: 직접 겪은 경험, 업계에서 보낸 시간, 남들에게 없는 접근, 눈에 보이는 집착. 이력만으로는 답이 되지 않아요.",
+      "evidence_for": "창업자가 병원·클리닉 운영이나 의료 IT 현장에서 3년 이상 일했고, 그때 본 문제를 구체적으로 설명한다.",
+      "evidence_against": "이 창업자여야 하는 이유가 남들이 모르는 지식이나 접근이 아니라 이력이나 직함에 기대고 있다.",
+      "killer_candidate": "",
+      "from_checkpoint": "D1"
+    },
+    {
+      "id": "D3",
+      "coordinate": "D3",
+      "label": "역발상 인사이트",
+      "where": "founder",
+      "look_for": "똑똑한 외부인이라면 처음엔 반대할 만한 팀의 믿음 하나, 그리고 그 믿음이 왜 맞는가.",
+      "evidence_for": "똑똑한 외부인이라면 처음엔 반대할 구체적인 믿음이 팀에 있고, 그게 왜 맞는지 보여줄 수 있다.",
+      "evidence_against": "남들이 안 하는 이유가 못 봐서가 아니라 그럴 만한 이유가 있어서다.",
+      "killer_candidate": "",
+      "from_checkpoint": "D3"
+    },
+    {
+      "id": "TEAM",
+      "coordinate": "other",
+      "label": "팀",
+      "where": "public",
+      "look_for": "창업자 다음 층의 조직을 만들 수 있나: 첫 시니어 채용, 창업자 없이도 반복되는 영업.",
+      "evidence_for": "창업자 외 시니어 인재가 있고, 창업자가 없어도 돌아가는 영업 방식이 있다.",
+      "evidence_against": "모든 게 여전히 창업자를 거치고, 다음 단계의 핵심 자리가 비어 있다.",
+      "killer_candidate": "",
+      "from_checkpoint": "TEAM"
+    },
+    {
+      "id": "A1",
+      "coordinate": "A1",
+      "label": "왜 지금",
+      "where": "public",
+      "look_for": "최근 무엇이 바뀌어서 이게 가능해졌거나 필요해졌나.",
+      "evidence_for": "최근 몇 년 사이 시점을 댈 수 있는 변화(기술, 규제, 수요)가 있고, 제품이 그 변화에 기대고 있다.",
+      "evidence_against": "5년 전에도 가능했지만 안 됐던 제품이고, 그 사이 구체적으로 바뀐 게 없다.",
+      "killer_candidate": "",
+      "from_checkpoint": "A1"
+    },
+    {
+      "id": "SIG",
+      "coordinate": "other",
+      "label": "초기 수요 신호",
+      "where": "both",
+      "look_for": "숫자 대신 정성적 신호: 디자인 파트너, LOI, 파일럿 결과, 대기자, 프로토타입이나 TRL, 특허나 논문, 정부 R&D 검증. MOU, LOI, 유료 고객은 구분하세요.",
+      "evidence_for": "유료 파일럿, 구체적인 고객과 맺은 LOI, 제품을 실제로 쓰는 디자인 파트너가 있다. MOU나 호의는 따로 본다.",
+      "evidence_against": "파일럿이 모두 무상이고, 유료 전환 조건이 정해진 곳이 없다.",
+      "killer_candidate": "",
+      "from_checkpoint": "SIG"
+    },
+    {
+      "id": "EDGE",
+      "coordinate": "other",
+      "label": "이기는 이유",
+      "where": "both",
+      "look_for": "팀이 주장하는 우위가 무엇인가: 기술, 비용 구조, 유통, 비즈니스 모델, 새 카테고리.",
+      "evidence_for": "기술, 비용 구조, 유통, 비즈니스 모델 중 하나에서 구체적인 우위가 있고, 승률이나 가격, 고객 획득에 드러난다.",
+      "evidence_against": "돈 많은 기존 강자가 1년 안에 베끼면 남는 게 없다.",
+      "killer_candidate": "",
+      "from_checkpoint": "EDGE"
+    },
+    {
+      "id": "PMF",
+      "coordinate": "other",
+      "label": "PMF",
+      "where": "founder",
+      "look_for": "평평해지는 리텐션 코호트, 오가닉 성장이나 확장 신호, 돈으로 사지 않은 성장. 사업 모델에 맞는 핵심 지표를 고르세요. B2B SaaS: ARR 성장, 로고 리텐션, 초기 NRR / 마켓플레이스: GMV 성장, 재구매율, 매칭률 / 컨슈머: D30 리텐션, 오가닉 비중 / 핀테크: 거래액, take rate.",
+      "evidence_for": "리텐션 코호트가 0으로 줄지 않고 평평해지며, 성장이 유료 획득보다 오가닉 유입과 기존 고객 확장에서 나온다.",
+      "evidence_against": "모든 코호트가 0으로 줄어들거나, 지출을 멈추면 성장도 멈춘다.",
+      "killer_candidate": "",
+      "from_checkpoint": "PMF"
+    },
+    {
+      "id": "COMP",
+      "coordinate": "other",
+      "label": "경쟁 포지션",
+      "where": "public",
+      "look_for": "무엇을 대체하나, 지금 그보다 나은 점, 주요 경쟁자 두세 곳. 이 우위가 서야 해자를 이야기할 수 있어요.",
+      "evidence_for": "고객이 기존에 쓰던 것에서 왜 바꿨는지 말하고, 구체적인 경쟁자를 상대로 이기고 있다.",
+      "evidence_against": "고객이 지금의 대안을 큰 비용 없이 계속 쓸 수 있거나, 자금 있는 경쟁자가 제품을 따라잡았다.",
+      "killer_candidate": "",
+      "from_checkpoint": "COMP"
+    },
+    {
+      "id": "MOAT",
+      "coordinate": "other",
+      "label": "해자",
+      "where": "founder",
+      "look_for": "커질수록 우위가 커지는 신호: 네트워크 밀도, 쌓이는 데이터, 깊은 연동, 규모가 클수록 싸지는 고객 획득과 유지. 해자에는 혜택과 장벽이 둘 다 필요해요.",
+      "evidence_for": "규모가 커질수록 커지는 우위(네트워크 효과, 쌓이는 데이터, 전환 비용)가 있고, 리텐션이나 가격, 획득 비용에 보인다.",
+      "evidence_against": "회사가 커져도 우위가 그대로거나, 이야기 속에만 있다.",
+      "killer_candidate": "",
+      "from_checkpoint": "MOAT"
+    }
+  ],
+  "_provenance": {
+    "reviewed": [
+      "hard_filters",
+      "hunt",
+      "criteria"
+    ],
+    "created_at": "2026-11-27T08:52:31Z",
+    "rounds": [
+      "seed",
+      "series-a"
+    ],
+    "_note": "Picked from the catalog with its default wording. Nothing here is the person's until they confirm it."
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "name": "default",
+  "description": "Migrated from sourcing/investor-profile.json (v1). Hard filters are the shipped fund's bar; criteria are empty until you write them with /thesis.",
+  "hard_filters": [
+    {
+      "id": "stage",
+      "kind": "stage",
+      "label": "Stage — most recently completed round",
+      "enabled": true,
+      "allowed": [
+        "Seed",
+        "Pre-Series A",
+        "Series A"
+      ],
+      "flag": [
+        "Series B"
+      ],
+      "rule": "Judged on the most recently completed round, never on the round being raised. Seed, Pre-Series A and Series A pass. Series B is kept but flagged: the person writes one line on why it is not already too late. Idea stage and growth are out.",
+      "open_question": "Pre-seed: exclude by round name, or by substance? A founder-funded company with patents and a near-launch product is not idea stage — and digging L4 properly surfaces exactly those. Decide which test this filter uses.",
+      "shipped_by": "the fund that published this repository — not yet yours"
+    },
+    {
+      "id": "pre-cn",
+      "kind": "precondition",
+      "region": "China",
+      "label": "Offshore USD-fund structure",
+      "enabled": true,
+      "rule": "Offshore structures funded by USD funds only. A pure RMB / onshore structure is not a candidate.",
+      "check": "If the USD structure is not confirmed, the company does not go on the candidate list — STEP 1 of the China screening procedure is a gate.",
+      "decide": "Can your LPs accept China exposure, and in what structure? [JUDGMENT — a person decides]"
+    },
+    {
+      "id": "pre-id",
+      "kind": "precondition",
+      "region": "Indonesia",
+      "label": "Positive Investment List headroom",
+      "enabled": null,
+      "rule": "Indonesia's default is open to 100% foreign ownership. A smaller set of business lines is restricted (a partner, a cap, or reserved for co-operatives and MSMEs) or closed outright, under the Positive Investment List introduced by Presidential Regulation 10/2021, which replaced the old Negative Investment List (DNI).",
+      "check": "Where enabled: a company whose business line is restricted or closed, with no workable structure for a foreign fund, is not a candidate.",
+      "decide": "Which restricted business lines and structures will your fund hold in Indonesia? [JUDGMENT -- a person decides]",
+      "caution": "Do NOT screen on the retired DNI. Doing so cuts companies that have been investable since 2021."
+    },
+    {
+      "id": "pre-vn",
+      "kind": "precondition",
+      "region": "Vietnam",
+      "label": "Offshore holdco (SG/HK) for the raise",
+      "enabled": null,
+      "rule": "The common pattern for an institutionally-funded Vietnamese startup is a Singapore (sometimes Hong Kong) holding company over the Vietnamese operating company. Confirm which entity the round would land in.",
+      "check": "Where enabled: an onshore-only structure with no offshore holdco is not a candidate.",
+      "decide": "Will your fund invest onshore in Vietnam, or only via an offshore holdco? [JUDGMENT — a person decides]"
+    },
+    {
+      "id": "pre-th",
+      "kind": "precondition",
+      "region": "Thailand",
+      "label": "Foreign Business Act position",
+      "enabled": null,
+      "rule": "Thailand's Foreign Business Act caps foreign ownership at 49% in restricted activities, which include most services -- where software sits. The routes to majority or full ownership are BOI promotion, a Foreign Business Licence (case by case), an activity outside the restricted lists, or the Treaty of Amity (US nationals only).",
+      "check": "Where enabled: a restricted-activity company with no BOI promotion, no FBL and no other route is not a candidate at the ownership level you intend.",
+      "decide": "At what ownership level will your fund invest in Thailand, and is a 49% position acceptable? [JUDGMENT -- a person decides]"
+    },
+    {
+      "id": "pre-ph",
+      "kind": "precondition",
+      "region": "Philippines",
+      "label": "60/40 rule vs. the startup carve-out",
+      "enabled": null,
+      "rule": "The constitutional 60/40 rule and the Foreign Investment Negative List cap foreign ownership in many activities. The 2022 amendment to the Foreign Investments Act (RA 11647) permits 100% foreign ownership of a startup or startup enabler endorsed under the Innovative Startup Act (RA 11337), subject to employing at least 15 Filipinos.",
+      "check": "Where enabled: an activity bound by the FINL with no startup endorsement and no carve-out route is not a candidate at full ownership.",
+      "decide": "Will your fund take a 40% position, or only companies that qualify for the carve-out? [JUDGMENT -- a person decides]",
+      "caution": "The FINL is reviewed roughly every two years. Do not screen on a remembered version."
+    }
+  ],
+  "hunt": [],
+  "criteria": [],
+  "_provenance": {
+    "reviewed": [],
+    "migrated_from": "sourcing/investor-profile.json",
+    "migrated_at": "2026-11-05",
+    "_note": "`reviewed` lists what a person has ruled on: hard_filters, hunt, criteria. In v1 a person had ruled only on the region preconditions (China ON). The stage filter was the shipped fund's bar, applied with a warning; it stays ON here with the same warning until someone rules on it."
+  }
+}

@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>dealgate</title>
+<link rel="stylesheet" href="/static/view.css">
+<link rel="stylesheet" href="/static/home.css">
+</head>
+<body data-kind="home">
+<div class="shell">
+  <aside class="side" id="side">
+    <div class="brand">dealgate</div>
+    <nav id="tabs" aria-label="Main"></nav>
+  </aside>
+  <div class="side-scrim" id="sidescrim" hidden></div>
+  <div class="main">
+    <header class="topbar">
+      <button class="iconbtn menubtn" id="menubtn" type="button" aria-label="Menu" aria-controls="side" aria-expanded="false"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+      <div class="ctx" id="ctx"></div>
+      <div class="topact" id="topact"></div>
+      <div id="langslot"></div>
+    </header>
+    <div id="app"></div>
+    <footer class="foot" id="foot"></footer>
+  </div>
+</div>
+<div id="toast" hidden></div>
+<script>window.DEALGATE_LOCAL={token:"%%TOKEN%%",ui:"%%UI%%"};</script>
+<script src="/static/i18n.js"></script>
+<script src="/static/home-i18n.js"></script>
+<script src="/static/home.js"></script>
+<script src="/static/chat.js"></script>
+</body>
+</html>

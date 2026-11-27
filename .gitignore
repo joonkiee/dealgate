@@ -1,0 +1,47 @@
+# ─────────────────────────────────────────────────────────────
+# Default policy: run content is not committed.
+#
+# This repository is the **tool**. What you produce with it is **yours**.
+# If these rules were off by default, sooner or later someone pushes
+# confidential diligence or private decks to a public repo — the most common and the most
+# expensive accident this project can cause.
+#
+# If you want to version your runs inside your own fund's private
+# repository, delete this block. Just never flip that repo to public.
+# ─────────────────────────────────────────────────────────────
+
+# Runs — company records, evidence, your calls, private input material, pages
+/runs/
+
+# Look-back records — what happened to companies you saw, and your notes
+/followups/
+
+# Scratch preview folders
+.preview-tmp/
+
+# Config and theses you adapted can be kept or excluded.
+# The default is "kept". Uncomment below if you do not want your own thesis committed.
+# config.json
+# theses/
+
+# Your API keys for free source APIs (Settings → API keys). Never committed.
+keys.json
+
+# The private key behind the phone link (python3 app.py --phone). Never committed.
+.phone-key
+
+# ─── Third-party material ───
+# Licensed third-party material (course content, research reports) never
+# goes in the repository.
+reference/
+system/reference/
+
+# ─── Byproducts ───
+.DS_Store
+~$*
+*.tmp
+__pycache__/
+*.pyc
+.venv/
+venv/
+.xfer/

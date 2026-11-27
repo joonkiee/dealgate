@@ -1,0 +1,76 @@
+{
+  "companies": [
+    {
+      "slug": "rekam-health",
+      "name": "Rekam Health",
+      "one_line": "인도네시아 1차 클리닉용 전자의무기록(EMR)과 청구 소프트웨어",
+      "region": "Indonesia",
+      "what_they_do": "종이 차트를 쓰는 소규모 클리닉에 모바일 EMR을 제공하고, 국민건강보험(BPJS) 청구 서류를 자동으로 만든다.",
+      "why_now": "2024년 보건부의 SATUSEHAT 연동 의무화로 클리닉이 전자 기록을 갖춰야 한다.",
+      "team": "공동창업자 2명: 전 대형 병원 체인 IT 책임자, 전 핀테크 엔지니어링 리드.",
+      "stage": {
+        "last_completed": "Pre-seed",
+        "date": "2025-06",
+        "raising": "Seed"
+      },
+      "found_via": {
+        "layer": "L4",
+        "detail": "BPJS 청구 연동 공급사 공고"
+      },
+      "traction": [
+        {
+          "claim": "연동 인증을 받은 EMR 공급사 목록에 올라 있음",
+          "kind": "other",
+          "grade": "independent",
+          "source": "https://example.com/sample/satusehat-list"
+        },
+        {
+          "claim": "클리닉 120곳이 사용 중이라고 회사 블로그에 게시",
+          "kind": "paying",
+          "grade": "self-reported",
+          "source": "https://example.com/sample/rekam-blog"
+        }
+      ],
+      "links": [
+        "https://example.com/sample/rekam-site",
+        "https://example.com/sample/rekam-demo-video"
+      ]
+    },
+    {
+      "slug": "medsupply",
+      "name": "MedSupply ID",
+      "one_line": "클리닉 의약품 공동구매 플랫폼",
+      "region": "Indonesia",
+      "what_they_do": "클리닉 여러 곳의 의약품 주문을 묶어 유통사와 단가를 협상한다.",
+      "why_now": "",
+      "team": "창업자: 전 제약 유통 영업 총괄.",
+      "stage": {
+        "last_completed": "Seed",
+        "raising": "Series A"
+      },
+      "found_via": {
+        "layer": "L2",
+        "detail": "구글플레이 의료 카테고리 순위"
+      },
+      "traction": [],
+      "links": []
+    }
+  ],
+  "channels": [
+    {
+      "name": "BPJS 연동 공급사 공고",
+      "layer": "L4",
+      "region": "Indonesia",
+      "status": "swept"
+    },
+    {
+      "name": "앱 순위 (의료 카테고리)",
+      "layer": "L2",
+      "region": "Indonesia",
+      "status": "swept"
+    }
+  ],
+  "seen": 16,
+  "cuts": [],
+  "notes": ""
+}

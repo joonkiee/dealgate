@@ -1,0 +1,257 @@
+{
+  "cells": [
+    {
+      "company": "rekam-health",
+      "criterion": "D1",
+      "for": [
+        {
+          "ref": "D1-1",
+          "claim": "공동창업자 A는 2019–2023년 자카르타의 병원 체인(병원 14곳)에서 IT 책임자로 일했다.",
+          "grade": "independent",
+          "source": "https://example.com/sample/rekam-founder-profile",
+          "date": "2023"
+        }
+      ],
+      "against": [
+        {
+          "ref": "D1-2",
+          "claim": "두 창업자 모두 클리닉(1차 의료) 운영 경험은 확인되지 않는다. 병원 체인과 소규모 클리닉은 구매 방식이 다르다.",
+          "grade": "independent",
+          "source": "https://example.com/sample/rekam-team-page"
+        }
+      ],
+      "gaps": [],
+      "conflicts": [],
+      "decider": null
+    },
+    {
+      "company": "rekam-health",
+      "criterion": "A1",
+      "for": [
+        {
+          "ref": "A1-1",
+          "claim": "보건부 규정(2024)으로 모든 의료기관이 SATUSEHAT 플랫폼에 진료 기록을 전송해야 한다.",
+          "grade": "independent",
+          "source": "https://example.com/sample/moh-regulation",
+          "date": "2024-01"
+        }
+      ],
+      "against": [
+        {
+          "ref": "A1-2",
+          "claim": "의무화 시한이 두 차례 연기됐고, 현재 소규모 클리닉에 대한 제재 규정은 없다.",
+          "grade": "independent",
+          "source": "https://example.com/sample/news-deadline-delay",
+          "date": "2025-08"
+        }
+      ],
+      "gaps": [],
+      "conflicts": [],
+      "decider": null
+    },
+    {
+      "company": "rekam-health",
+      "criterion": "SIG",
+      "for": [
+        {
+          "ref": "SIG-1",
+          "claim": "회사 블로그: 클리닉 120곳이 사용 중이며 월 구독료는 IDR 350,000(약 USD 22).",
+          "grade": "self-reported",
+          "source": "https://example.com/sample/rekam-blog",
+          "date": "2025-10"
+        }
+      ],
+      "against": [
+        {
+          "ref": "SIG-2",
+          "claim": "보건부 연동 인증 목록상 Rekam과 연결된 시설은 48곳이다.",
+          "grade": "independent",
+          "source": "https://example.com/sample/satusehat-list",
+          "date": "2025-10"
+        }
+      ],
+      "gaps": [
+        {
+          "what": "120곳 중 유료 고객 수와 해지율",
+          "why": "not published",
+          "ask": "120곳 중 지금 돈을 내는 곳은 몇 곳이고, 최근 6개월 해지율은 얼마인가요?"
+        }
+      ],
+      "conflicts": [
+        {
+          "a": "SIG-1",
+          "b": "SIG-2",
+          "what_each_measures": "SIG-1은 회사가 말한 사용 클리닉 수, SIG-2는 연동 인증 목록에 있는 연결 시설 수(48곳)"
+        }
+      ],
+      "decider": null
+    },
+    {
+      "company": "rekam-health",
+      "criterion": "COMP",
+      "for": [
+        {
+          "ref": "COMP-1",
+          "claim": "경쟁 EMR 3곳은 병원용이며 월 USD 150 이상 요금제만 있다.",
+          "grade": "independent",
+          "source": "https://example.com/sample/competitor-pricing",
+          "date": "2025"
+        }
+      ],
+      "against": [
+        {
+          "ref": "COMP-2",
+          "claim": "정부가 무료 기본 EMR 앱을 2025년 말 배포할 계획이라고 발표했다.",
+          "grade": "independent",
+          "source": "https://example.com/sample/gov-free-emr",
+          "date": "2025-09"
+        },
+        {
+          "ref": "COMP-3",
+          "claim": "대형 플랫폼 기업이 클리닉 EMR을 무료로 제공하고 있다는 보도.",
+          "grade": "unverified",
+          "source": "https://example.com/sample/rumor-article",
+          "verifier": {
+            "status": "blocker",
+            "note": "기사 원문에서 해당 내용을 찾을 수 없음"
+          }
+        }
+      ],
+      "gaps": [],
+      "conflicts": [],
+      "decider": null
+    },
+    {
+      "company": "rekam-health",
+      "criterion": "D3",
+      "for": [],
+      "against": [],
+      "gaps": [
+        {
+          "what": "팀이 남들과 다르게 보는 점",
+          "why": "not published",
+          "ask": "다른 EMR 회사들이 클리닉 시장을 놓치고 있는 이유를 어떻게 보시나요?"
+        }
+      ],
+      "conflicts": [],
+      "decider": null
+    },
+    {
+      "company": "sora-diagnostics",
+      "criterion": "D1",
+      "for": [
+        {
+          "ref": "D1-1",
+          "claim": "CEO는 대학병원 영상의학과 전문의로 10년 근무했다.",
+          "grade": "independent",
+          "source": "https://example.com/sample/sora-ceo-profile"
+        }
+      ],
+      "against": [],
+      "gaps": [],
+      "conflicts": [],
+      "decider": null
+    },
+    {
+      "company": "sora-diagnostics",
+      "criterion": "PMF",
+      "for": [
+        {
+          "ref": "PMF-1",
+          "claim": "보도자료: 병원 3곳과 상용 계약, 연간 반복 매출 USD 1.2M.",
+          "grade": "self-reported",
+          "source": "https://example.com/sample/sora-press",
+          "date": "2025-07"
+        }
+      ],
+      "against": [
+        {
+          "ref": "PMF-2",
+          "claim": "공공 조달 기록에서 확인되는 계약은 1건(파일럿, USD 80,000)뿐이다.",
+          "grade": "independent",
+          "source": "https://example.com/sample/gebiz-record",
+          "date": "2025-03"
+        }
+      ],
+      "gaps": [
+        {
+          "what": "계약별 갱신 여부",
+          "why": "human-only: login",
+          "ask": "첫 계약 병원은 갱신했나요? 갱신 조건이 바뀌었나요?"
+        }
+      ],
+      "conflicts": [],
+      "decider": null
+    },
+    {
+      "company": "sora-diagnostics",
+      "criterion": "MOAT",
+      "for": [
+        {
+          "ref": "MOAT-1",
+          "claim": "병원별 판독 데이터로 모델을 재학습하는 계약 조항이 있다고 회사가 설명.",
+          "grade": "self-reported",
+          "source": "https://example.com/sample/sora-blog"
+        }
+      ],
+      "against": [
+        {
+          "ref": "MOAT-2",
+          "claim": "같은 기능의 상용 제품이 이미 HSA 등록을 마쳤다 (경쟁사 2곳).",
+          "grade": "independent",
+          "source": "https://example.com/sample/hsa-register"
+        }
+      ],
+      "gaps": [],
+      "conflicts": [],
+      "decider": null
+    },
+    {
+      "company": "sora-diagnostics",
+      "criterion": "EDGE",
+      "for": [
+        {
+          "ref": "EDGE-2",
+          "claim": "회사 소개 페이지: 판독 대기시간을 30% 이상 줄인다.",
+          "grade": "self-reported",
+          "source": "https://example.com/sample/sora-site",
+          "date": "2025"
+        },
+        {
+          "ref": "EDGE-1",
+          "claim": "독립 연구(2025)에서 판독 대기시간 31% 단축 결과.",
+          "grade": "independent",
+          "source": "https://example.com/sample/journal-study",
+          "date": "2025",
+          "confirms": [
+            "EDGE-2"
+          ]
+        }
+      ],
+      "against": [],
+      "gaps": [],
+      "conflicts": [],
+      "decider": null
+    }
+  ],
+  "filters": [
+    {
+      "company": "rekam-health",
+      "filter_id": "stage",
+      "status": "met",
+      "note": "지금 받는 라운드: Seed"
+    },
+    {
+      "company": "sora-diagnostics",
+      "filter_id": "stage",
+      "status": "met",
+      "note": "지금 받는 라운드: Series A"
+    },
+    {
+      "company": "rekam-health",
+      "filter_id": "pre-id",
+      "status": "unknown",
+      "note": "업종이 외국인 투자 제한 목록에 있는지 확인 필요"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "_comment": [
+    "dealgate configuration. Edit with `setup.py` or by hand; everything else reads from it.",
+    "The thesis lives in theses/<name>.json — `default_thesis` names the one used when none is given."
+  ],
+  "_provenance": {
+    "_note": [
+      "`reviewed` lists what a person has ruled on: \"decider\", \"language\".",
+      "`setup.py status` names whatever is missing; nothing is blocked. Keeping a value after looking at it counts (`setup.py keep`)."
+    ],
+    "reviewed": []
+  },
+  "decider": {
+    "name": "",
+    "role": "Partner",
+    "_note": [
+      "THE DECIDER is the person who owns judgement: writes the thesis and makes every call.",
+      "`name`: how the agent addresses them. Empty = addressed by `role`."
+    ]
+  },
+  "language": {
+    "conversation": "en",
+    "artifacts": "en",
+    "briefs": "en",
+    "_note": [
+      "BCP-47-ish codes; any language the model handles. Three separate knobs",
+      "because they serve different readers:",
+      "",
+      "`conversation` — how the agent talks to the decider.",
+      "`artifacts`    — body language of deal outputs (integrated research, memo,",
+      "                 web view, one-pager). This is what an IC reads.",
+      "`briefs`       — sourcing briefs and agent-to-agent notes. Keep 'en' unless",
+      "                 you have a reason: these are working documents, and English",
+      "                 keeps them diffable across a multilingual team.",
+      "",
+      "Source language is NOT set here. Research reads sources in whatever language",
+      "they are published in — that is the point of a regional playbook, and the",
+      "edge you lose by translating first."
+    ]
+  },
+  "default_thesis": "default"
+}

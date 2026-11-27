@@ -1,0 +1,50 @@
+{
+  "mode": "discover",
+  "id": "2026-11-27-d1",
+  "status": "closed",
+  "thesis": "seed-series-a",
+  "thesis_version": "605c7f9172",
+  "scope": {
+    "industry": [
+      "Biotech & healthcare"
+    ],
+    "geography": [
+      "Singapore",
+      "Indonesia"
+    ],
+    "stage": [
+      "Seed",
+      "Series A",
+      "Pre-Series A",
+      "Pre-seed"
+    ],
+    "note": "",
+    "problem": "동남아 1·2차 의료기관의 진료 기록이 아직 종이와 엑셀에 있다"
+  },
+  "hunt": [],
+  "depth": "wide",
+  "lanes": [
+    "money",
+    "tech",
+    "demand",
+    "entity",
+    "people",
+    "offframe"
+  ],
+  "created_at": "2026-11-27T08:52:31Z",
+  "language": "ko",
+  "history": [
+    {
+      "at": "2026-11-27T08:52:31Z",
+      "event": "created"
+    },
+    {
+      "at": "2026-11-27T08:52:31Z",
+      "event": "closed",
+      "kept": 7,
+      "cut": 1
+    }
+  ],
+  "updated_at": "2026-11-27T08:52:31Z",
+  "title": "261127 발굴 · 바이오·헬스케어 · 싱가포르 외 1"
+}

@@ -1,0 +1,258 @@
+{
+  "_comment": [
+    "A hypothesis is not one pick - it is a set of coordinates across four axes.",
+    "A when it wins (timing) / B why it wins (the early edge) / C why it keeps winning (the moat) / D who and how (meta).",
+    "A deal usually holds several at once - e.g. A1 - B1 - C5 - D1.",
+    "Each hypothesis carries a `killer`: the falsifying question that, left unanswered, means the hypothesis does not stand.",
+    "It is a disconfirming condition, not a checklist item, which is why it points straight at what research has to dig into.",
+    "Edit this file freely. If nothing in the menu fits, write your own as 'other'."
+  ],
+  "axes": [
+    {
+      "id": "A",
+      "name": "Why now — when it wins",
+      "subtitle": "timing",
+      "trap": "'Why now' is the claim most often invented after the fact. A real inflection has **a date you can name** — at the resolution of \"GPT-4 shipped in 2023 and cut the cost of X by 90%\". No date, no A.",
+      "hypotheses": [
+        {
+          "id": "A1",
+          "name": "Technical inflection",
+          "bet": "It just became possible. Something crossed a threshold.",
+          "killer": "If \"why was this impossible five years ago?\" has no concrete answer, this is not timing - it is just an idea.",
+          "edge_type": "contrarian",
+          "probe": [
+            "product",
+            "market"
+          ],
+          "ko": "기술 변곡점"
+        },
+        {
+          "id": "A2",
+          "name": "Regulatory inflection",
+          "bet": "The law or the rules just changed and opened a market.",
+          "killer": "Did the rule change favour this company, or open the field to everyone? The latter is not an advantage.",
+          "edge_type": "contrarian",
+          "probe": [
+            "market"
+          ],
+          "ko": "규제 변곡점"
+        },
+        {
+          "id": "A3",
+          "name": "Demand inflection",
+          "bet": "Customers only just started wanting this.",
+          "killer": "Is this a pandemic-style spike, or a structural shift?",
+          "edge_type": "contrarian",
+          "probe": [
+            "market"
+          ],
+          "ko": "수요 변곡점"
+        }
+      ],
+      "ko": "왜 지금"
+    },
+    {
+      "id": "B",
+      "name": "Why it wins — the edge that takes the early fight",
+      "subtitle": "edge",
+      "trap": "Every B is about winning **now**, not about **keeping** the win. An edge with no moat (C) gets copied the moment it works. Good deals hold both B and C.",
+      "hypotheses": [
+        {
+          "id": "B1",
+          "name": "Technical superiority",
+          "bet": "Not everyone can build it. Few teams know how.",
+          "killer": "Does this lead survive twelve months, or does an incumbent close it?",
+          "edge_type": "barrier-to-entry",
+          "probe": [
+            "product"
+          ],
+          "ko": "기술 우위"
+        },
+        {
+          "id": "B2",
+          "name": "Broken cost structure",
+          "bet": "Same result, fundamentally cheaper.",
+          "killer": "Is cheap structural (a different architecture) or temporary (subsidy, land-grab pricing)?",
+          "edge_type": "execution-advantage",
+          "probe": [
+            "deal",
+            "product"
+          ],
+          "ko": "원가 구조 파괴"
+        },
+        {
+          "id": "B3",
+          "name": "Distribution advantage",
+          "bet": "What differs is not the product but the way in.",
+          "killer": "Is this channel exclusive, or will competitors have it shortly?",
+          "edge_type": "execution-advantage",
+          "probe": [
+            "deal"
+          ],
+          "ko": "유통·판매 채널 우위"
+        },
+        {
+          "id": "B4",
+          "name": "Business-model innovation",
+          "bet": "Selling works differently (sale to subscription, ownership to use).",
+          "killer": "Are the new unit economics genuinely better, or did it just defer revenue?",
+          "edge_type": "execution-advantage",
+          "probe": [
+            "deal"
+          ],
+          "ko": "비즈니스 모델 혁신"
+        },
+        {
+          "id": "B5",
+          "name": "New category",
+          "bet": "Creating a market that does not exist yet.",
+          "killer": "Is the market absent, or absent because nobody wanted it?",
+          "edge_type": "contrarian",
+          "probe": [
+            "market",
+            "product"
+          ],
+          "ko": "새 카테고리 창출"
+        }
+      ],
+      "ko": "왜 이기나 (초기 우위)"
+    },
+    {
+      "id": "C",
+      "name": "Why it keeps winning — the moat",
+      "subtitle": "moat - after 7 Powers",
+      "trap": "Every moat needs **both** a benefit (cost down or price up) **and** a barrier (why nobody follows). One without the other is not a moat.",
+      "hypotheses": [
+        {
+          "id": "C1",
+          "name": "Network effects",
+          "bet": "It gets stronger with use. Users bring users.",
+          "killer": "Is the network one global pool, or does it fragment by city (Uber-style)? Fragmented is weak.",
+          "edge_type": "barrier-to-entry",
+          "probe": [
+            "product",
+            "deal"
+          ],
+          "ko": "네트워크 효과"
+        },
+        {
+          "id": "C2",
+          "name": "Data compounding",
+          "bet": "Data accumulates, the product improves, which accumulates more data.",
+          "killer": "Is the data exclusive, or can a competitor get it too? If they can, it is not a moat.",
+          "edge_type": "barrier-to-entry",
+          "probe": [
+            "product"
+          ],
+          "ko": "쌓일수록 강해지는 데이터"
+        },
+        {
+          "id": "C3",
+          "name": "Switching costs",
+          "bet": "Once they are in, leaving hurts.",
+          "killer": "Does leaving genuinely hurt, or is it merely inconvenient? Inconvenient does not hold anyone.",
+          "edge_type": "barrier-to-entry",
+          "probe": [
+            "deal",
+            "product"
+          ],
+          "ko": "전환 비용"
+        },
+        {
+          "id": "C4",
+          "name": "Scale economies",
+          "bet": "Unit cost falls with size until nobody can follow.",
+          "killer": "Does the scale advantage persist, or does it vanish once number two clears critical mass?",
+          "edge_type": "barrier-to-entry",
+          "probe": [
+            "deal"
+          ],
+          "ko": "규모의 경제"
+        },
+        {
+          "id": "C5",
+          "name": "Regulatory / certification barrier",
+          "bet": "Passing is itself the wall, and this company passes first.",
+          "killer": "Does certification have to be renewed (durable), or does one pass open everything (one-off)?",
+          "edge_type": "barrier-to-entry",
+          "probe": [
+            "product",
+            "deal"
+          ],
+          "ko": "규제·인증 장벽"
+        },
+        {
+          "id": "C6",
+          "name": "Counter-positioning",
+          "bet": "The incumbent would lose money copying it, so it does not.",
+          "killer": "Is the incumbent genuinely trapped by its own model, or has it simply not moved yet?",
+          "note": "The one moat that points from startup to incumbent. Different from 'the consensus is wrong' (D3) — this is the claim that the strong player structurally cannot follow (Netflix vs Blockbuster).",
+          "edge_type": "barrier-to-entry",
+          "probe": [
+            "market",
+            "deal"
+          ],
+          "ko": "기존 강자가 따라 하기 어려운 포지션"
+        },
+        {
+          "id": "C7",
+          "name": "Brand",
+          "bet": "The same object sells for more under this name.",
+          "killer": "Does the premium show up in price, or is it only awareness?",
+          "edge_type": "barrier-to-entry",
+          "probe": [
+            "market",
+            "deal"
+          ],
+          "ko": "브랜드"
+        }
+      ],
+      "ko": "왜 계속 이기나 (해자)"
+    },
+    {
+      "id": "D",
+      "name": "Who bets, and how",
+      "subtitle": "meta",
+      "trap": "",
+      "hypotheses": [
+        {
+          "id": "D1",
+          "name": "Founder-market fit",
+          "bet": "Nobody understands this problem better than this team.",
+          "killer": "Does \"why this person\" answer with asymmetric information or obsession - not with a resume?",
+          "edge_type": "execution-advantage",
+          "probe": [
+            "team"
+          ],
+          "ko": "창업자-시장 적합성"
+        },
+        {
+          "id": "D2",
+          "name": "Picks and shovels",
+          "bet": "You cannot pick the winner, so you bet on what every winner buys.",
+          "killer": "Is the gold rush real? No miners, no shovels sold.",
+          "edge_type": "execution-advantage",
+          "probe": [
+            "market",
+            "deal"
+          ],
+          "ko": "곡괭이와 삽 (인프라 공급자)"
+        },
+        {
+          "id": "D3",
+          "name": "Contrarian (against consensus)",
+          "bet": "The market consensus is wrong. Betting on what others do not see.",
+          "killer": "Do others not do this because they have not seen it, or because they have a reason? If the latter, you are the one who is wrong.",
+          "note": "Not a theme of its own but **the meta-condition of every good VC bet** (Thiel: \"what is true that nobody agrees with?\"). A good deal everyone agrees on is already expensive. So it is not a separate axis: D3 switches on when any of the hypotheses above happens to be non-consensus.",
+          "meta": true,
+          "edge_type": "contrarian",
+          "probe": [
+            "market"
+          ],
+          "ko": "역발상 (통념과 반대)"
+        }
+      ],
+      "ko": "누가, 어떻게"
+    }
+  ]
+}

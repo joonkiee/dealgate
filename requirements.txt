@@ -1,0 +1,6 @@
+# Everything runs on the Python standard library (3.8+). Nothing to install.
+#
+# Optional: used by ingest.py to check whether a PDF in an evaluate run's input/
+# has extractable text. Without it, an unreadable file is recorded as "could not
+# be read" and the screener is told to look at it directly.
+# PyMuPDF>=1.24.0

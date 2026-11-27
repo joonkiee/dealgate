@@ -1,0 +1,600 @@
+{
+  "_about": "The simple Thesis screen's catalog. Checkpoints are picked like multiple choice; picking one fills both sides with the default wording below, which the person edits. `recommended_for` only pre-ticks boxes for the rounds chosen — any checkpoint can be used at any round. Regions are every region the sourcing menu has a playbook for; `precondition` names the hard filter that applies to companies there.",
+  "checkpoints": [
+    {
+      "id": "D1",
+      "coordinate": "D1",
+      "where": "public",
+      "label": {
+        "en": "Founder-market fit",
+        "ko": "창업자-시장 적합"
+      },
+      "hint": {
+        "en": "Why this founder knows something others do not about this problem: lived experience, years inside the industry, access nobody else has, visible obsession. A resume alone does not answer it.",
+        "ko": "이 창업자가 이 문제에 대해 남들이 모르는 무엇을 아는가: 직접 겪은 경험, 업계에서 보낸 시간, 남들에게 없는 접근, 눈에 보이는 집착. 이력만으로는 답이 되지 않아요."
+      },
+      "good": {
+        "en": "The founder has worked inside this problem for years or has access others lack (customers, data, a network), and can say what they know that outsiders do not.",
+        "ko": "창업자가 이 문제 안에서 수년간 일했거나 남들에게 없는 접근(고객, 데이터, 네트워크)이 있고, 외부인이 모르는 것을 말할 수 있다."
+      },
+      "worry": {
+        "en": "The case for this founder rests on a resume or a title rather than on something they know or can reach that others cannot.",
+        "ko": "이 창업자여야 하는 이유가 남들이 모르는 지식이나 접근이 아니라 이력이나 직함에 기대고 있다."
+      },
+      "recommended_for": [
+        "pre-seed",
+        "seed"
+      ],
+      "short": {
+        "en": "Why this founder",
+        "ko": "왜 이 사람인가"
+      }
+    },
+    {
+      "id": "D3",
+      "coordinate": "D3",
+      "where": "founder",
+      "label": {
+        "en": "The non-consensus insight",
+        "ko": "역발상 인사이트"
+      },
+      "hint": {
+        "en": "The one belief the team holds that a smart outsider would first disagree with, and why the team is right about it.",
+        "ko": "똑똑한 외부인이라면 처음엔 반대할 만한 팀의 믿음 하나, 그리고 그 믿음이 왜 맞는가."
+      },
+      "good": {
+        "en": "The team holds a specific belief a smart outsider would first disagree with, and can show why they are right.",
+        "ko": "똑똑한 외부인이라면 처음엔 반대할 구체적인 믿음이 팀에 있고, 그게 왜 맞는지 보여줄 수 있다."
+      },
+      "worry": {
+        "en": "Others are not doing this because they have a good reason, not because they have not seen it.",
+        "ko": "남들이 안 하는 이유가 못 봐서가 아니라 그럴 만한 이유가 있어서다."
+      },
+      "recommended_for": [
+        "seed"
+      ],
+      "short": {
+        "en": "A belief others don't share yet",
+        "ko": "남들이 아직 동의하지 않는 믿음"
+      }
+    },
+    {
+      "id": "TEAM",
+      "coordinate": "other",
+      "where": "public",
+      "label": {
+        "en": "Team",
+        "ko": "팀"
+      },
+      "hint": {
+        "en": "Whether the founders can build the next layer: first senior hires, a repeatable sales motion that does not depend on them.",
+        "ko": "창업자 다음 층의 조직을 만들 수 있나: 첫 시니어 채용, 창업자 없이도 반복되는 영업."
+      },
+      "good": {
+        "en": "Senior hires beyond the founders, and a sales motion that works without the founders in the room.",
+        "ko": "창업자 외 시니어 인재가 있고, 창업자가 없어도 돌아가는 영업 방식이 있다."
+      },
+      "worry": {
+        "en": "Everything still runs through the founders, and key roles for the next stage are empty.",
+        "ko": "모든 게 여전히 창업자를 거치고, 다음 단계의 핵심 자리가 비어 있다."
+      },
+      "recommended_for": [
+        "series-a",
+        "series-b"
+      ],
+      "short": {
+        "en": "The team beyond the founders",
+        "ko": "창업자 너머의 팀"
+      }
+    },
+    {
+      "id": "PROB",
+      "coordinate": "other",
+      "where": "both",
+      "label": {
+        "en": "The problem is real and paid for",
+        "ko": "실재하고 돈을 쓰는 문제인가"
+      },
+      "hint": {
+        "en": "Who has this problem today and what they do about it: workarounds, budget already spent on alternatives, named buyers the founder has spoken to.",
+        "ko": "지금 누가 이 문제를 겪고 어떻게 대응하나: 임시방편, 이미 대안에 쓰는 예산, 창업자가 만나 본 구체적인 구매자."
+      },
+      "good": {
+        "en": "Named buyers already spend time or money on workarounds or alternatives for this problem.",
+        "ko": "구체적인 구매자들이 이미 이 문제의 임시방편이나 대안에 시간이나 돈을 쓰고 있다."
+      },
+      "worry": {
+        "en": "No buyer can be named who has this problem badly enough to change what they do today.",
+        "ko": "지금 하던 방식을 바꿀 만큼 이 문제가 절실한 구매자를 한 명도 특정할 수 없다."
+      },
+      "recommended_for": [
+        "pre-seed"
+      ],
+      "short": {
+        "en": "Who pays to solve this today",
+        "ko": "누가 이 문제에 돈을 쓰나"
+      }
+    },
+    {
+      "id": "MKT",
+      "coordinate": "other",
+      "where": "public",
+      "label": {
+        "en": "Room for a venture-sized outcome",
+        "ko": "벤처급 성과의 여지"
+      },
+      "hint": {
+        "en": "A top-down sense that the market exists or is forming and could carry a large company. Precise SAM/SOM is not expected here; markets that a better product expands count.",
+        "ko": "시장이 있거나 생기는 중이고, 큰 회사가 나올 만하다는 큰 그림. 정밀한 SAM/SOM은 필요 없어요. 더 나은 제품이 키우는 시장도 포함해요."
+      },
+      "good": {
+        "en": "A credible path to a market large enough for a fund-returning outcome, including a market the product itself could expand.",
+        "ko": "펀드 전체를 돌려줄 성과가 나올 만큼 큰 시장으로 가는 현실적인 경로가 있다. 제품이 시장을 키우는 경우도 포함한다."
+      },
+      "worry": {
+        "en": "Even if everything works, the ceiling is too low to matter to the fund.",
+        "ko": "다 잘 돼도 펀드에 의미 있기엔 천장이 너무 낮다."
+      },
+      "recommended_for": [
+        "pre-seed"
+      ],
+      "short": {
+        "en": "Big enough to matter to the fund",
+        "ko": "펀드에 의미 있을 만큼 큰가"
+      }
+    },
+    {
+      "id": "A1",
+      "coordinate": "A1",
+      "where": "public",
+      "label": {
+        "en": "Why now",
+        "ko": "왜 지금"
+      },
+      "hint": {
+        "en": "What changed recently that makes this possible or necessary.",
+        "ko": "최근 무엇이 바뀌어서 이게 가능해졌거나 필요해졌나."
+      },
+      "good": {
+        "en": "A dated change in the last few years (technology, regulation or demand) that this product depends on and that was not there before.",
+        "ko": "최근 몇 년 사이 시점을 댈 수 있는 변화(기술, 규제, 수요)가 있고, 제품이 그 변화에 기대고 있다."
+      },
+      "worry": {
+        "en": "The same product was possible five years ago and did not take off. Nothing concrete has changed since.",
+        "ko": "5년 전에도 가능했지만 안 됐던 제품이고, 그 사이 구체적으로 바뀐 게 없다."
+      },
+      "recommended_for": [
+        "pre-seed",
+        "seed"
+      ],
+      "short": {
+        "en": "Why now, not five years ago",
+        "ko": "왜 하필 지금인가"
+      }
+    },
+    {
+      "id": "SIG",
+      "coordinate": "other",
+      "where": "both",
+      "label": {
+        "en": "Early demand signals",
+        "ko": "초기 수요 신호"
+      },
+      "hint": {
+        "en": "Qualitative signals in place of metrics: design partners, LOIs, pilot results, waitlist, prototype or TRL, IP or papers, government R&D validation. Keep MOUs, LOIs and paying customers apart.",
+        "ko": "숫자 대신 정성적 신호: 디자인 파트너, LOI, 파일럿 결과, 대기자, 프로토타입이나 TRL, 특허나 논문, 정부 R&D 검증. MOU, LOI, 유료 고객은 구분하세요."
+      },
+      "good": {
+        "en": "Paid pilots, signed LOIs with named customers, or design partners who use the product. MOUs and goodwill are kept apart.",
+        "ko": "유료 파일럿, 구체적인 고객과 맺은 LOI, 제품을 실제로 쓰는 디자인 파트너가 있다. MOU나 호의는 따로 본다."
+      },
+      "worry": {
+        "en": "All demand signals are unpaid: MOUs, waitlists or interest with no commitment.",
+        "ko": "수요 신호가 모두 돈이 오가지 않은 것이다: MOU, 대기자, 약속 없는 관심."
+      },
+      "recommended_for": [
+        "seed"
+      ],
+      "short": {
+        "en": "Early demand someone paid for",
+        "ko": "돈이 오간 초기 수요"
+      }
+    },
+    {
+      "id": "EDGE",
+      "coordinate": "other",
+      "where": "both",
+      "label": {
+        "en": "Why it wins",
+        "ko": "이기는 이유"
+      },
+      "hint": {
+        "en": "Which edge the team claims: technology, cost structure, distribution, business model or a new category.",
+        "ko": "팀이 주장하는 우위가 무엇인가: 기술, 비용 구조, 유통, 비즈니스 모델, 새 카테고리."
+      },
+      "good": {
+        "en": "A specific advantage in technology, cost structure, distribution or business model that shows up in win rates, pricing or customer acquisition.",
+        "ko": "기술, 비용 구조, 유통, 비즈니스 모델 중 하나에서 구체적인 우위가 있고, 승률이나 가격, 고객 획득에 드러난다."
+      },
+      "worry": {
+        "en": "A well-funded incumbent could copy the product within a year and nothing would be left.",
+        "ko": "돈 많은 기존 강자가 1년 안에 베끼면 남는 게 없다."
+      },
+      "recommended_for": [
+        "seed",
+        "series-a"
+      ],
+      "short": {
+        "en": "The advantage that wins deals",
+        "ko": "딜을 따내는 구체적 우위"
+      }
+    },
+    {
+      "id": "PMF",
+      "coordinate": "other",
+      "where": "founder",
+      "label": {
+        "en": "Product-market fit",
+        "ko": "PMF"
+      },
+      "hint": {
+        "en": "Retention cohorts that flatten, organic or expansion signals, growth that is not bought. Pick the metrics that decide this business model. B2B SaaS: ARR growth, logo retention, early NRR; marketplace: GMV growth, repeat rate, match rate; consumer: D30 retention, organic share; fintech: volume, take rate.",
+        "ko": "평평해지는 리텐션 코호트, 오가닉 성장이나 확장 신호, 돈으로 사지 않은 성장. 사업 모델에 맞는 핵심 지표를 고르세요. B2B SaaS: ARR 성장, 로고 리텐션, 초기 NRR / 마켓플레이스: GMV 성장, 재구매율, 매칭률 / 컨슈머: D30 리텐션, 오가닉 비중 / 핀테크: 거래액, take rate."
+      },
+      "good": {
+        "en": "Retention cohorts flatten rather than decay, and growth comes largely from organic pull or expansion, not paid acquisition.",
+        "ko": "리텐션 코호트가 0으로 줄지 않고 평평해지며, 성장이 유료 획득보다 오가닉 유입과 기존 고객 확장에서 나온다."
+      },
+      "worry": {
+        "en": "Every cohort decays toward zero, or growth stops when spending stops.",
+        "ko": "모든 코호트가 0으로 줄어들거나, 지출을 멈추면 성장도 멈춘다."
+      },
+      "recommended_for": [
+        "series-a"
+      ],
+      "short": {
+        "en": "Customers stay, growth comes on its own",
+        "ko": "고객이 남고 저절로 늘어나는가"
+      }
+    },
+    {
+      "id": "COMP",
+      "coordinate": "other",
+      "where": "public",
+      "label": {
+        "en": "Competitive position",
+        "ko": "경쟁 포지션"
+      },
+      "hint": {
+        "en": "What it replaces, the advantage over that today, and the two or three main competitors. The case for a moat only stands once this advantage is established.",
+        "ko": "무엇을 대체하나, 지금 그보다 나은 점, 주요 경쟁자 두세 곳. 이 우위가 서야 해자를 이야기할 수 있어요."
+      },
+      "good": {
+        "en": "Customers say why they switched from what they used before, and the company wins against named competitors.",
+        "ko": "고객이 기존에 쓰던 것에서 왜 바꿨는지 말하고, 구체적인 경쟁자를 상대로 이기고 있다."
+      },
+      "worry": {
+        "en": "Customers could keep using today's alternative at little cost, or a funded competitor has matched the product.",
+        "ko": "고객이 지금의 대안을 큰 비용 없이 계속 쓸 수 있거나, 자금 있는 경쟁자가 제품을 따라잡았다."
+      },
+      "recommended_for": [
+        "series-a",
+        "series-b"
+      ],
+      "short": {
+        "en": "Position against alternatives",
+        "ko": "대안과 경쟁자 대비 위치"
+      }
+    },
+    {
+      "id": "MOAT",
+      "coordinate": "other",
+      "where": "founder",
+      "label": {
+        "en": "Moat",
+        "ko": "해자"
+      },
+      "hint": {
+        "en": "Signs the advantage grows with scale: network density, data that compounds, integration depth, cheaper acquisition or retention as the base grows. A moat needs both a benefit and a barrier.",
+        "ko": "커질수록 우위가 커지는 신호: 네트워크 밀도, 쌓이는 데이터, 깊은 연동, 규모가 클수록 싸지는 고객 획득과 유지. 해자에는 혜택과 장벽이 둘 다 필요해요."
+      },
+      "good": {
+        "en": "An advantage that grows with scale (network effects, compounding data, switching costs), visible in retention, pricing or acquisition cost.",
+        "ko": "규모가 커질수록 커지는 우위(네트워크 효과, 쌓이는 데이터, 전환 비용)가 있고, 리텐션이나 가격, 획득 비용에 보인다."
+      },
+      "worry": {
+        "en": "The advantage stays flat as the company grows, or exists only in the narrative.",
+        "ko": "회사가 커져도 우위가 그대로거나, 이야기 속에만 있다."
+      },
+      "recommended_for": [
+        "series-a",
+        "series-b",
+        "series-c-plus"
+      ],
+      "short": {
+        "en": "An edge that grows with scale",
+        "ko": "커질수록 강해지는 우위"
+      }
+    },
+    {
+      "id": "UE",
+      "coordinate": "other",
+      "where": "founder",
+      "label": {
+        "en": "Unit economics hold at scale",
+        "ko": "확장해도 유지되는 유닛 이코노믹스"
+      },
+      "hint": {
+        "en": "B2B SaaS: NRR, CAC payback, burn multiple, Rule of 40, gross margin, cohort retention. Marketplace: take-rate stability, contribution margin, cohort GMV retention. Consumer: LTV/CAC, contribution margin. Deep tech: production gross margin, yield and cost curves, backlog.",
+        "ko": "B2B SaaS: NRR, CAC 회수 기간, 번 멀티플, Rule of 40, 매출총이익률, 코호트 리텐션 / 마켓플레이스: take rate 안정성, 공헌이익률, 코호트 GMV 리텐션 / 컨슈머: LTV/CAC, 공헌이익률 / 딥테크: 양산 매출총이익률, 수율과 원가 곡선, 수주잔고."
+      },
+      "good": {
+        "en": "Unit economics hold or improve as the company grows (e.g. payback, margins, net retention).",
+        "ko": "회사가 커져도 유닛 이코노믹스(회수 기간, 마진, 순유지율 등)가 유지되거나 좋아진다."
+      },
+      "worry": {
+        "en": "Growth is being bought at the cost of unit economics.",
+        "ko": "유닛 이코노믹스를 희생해서 성장을 사고 있다."
+      },
+      "recommended_for": [
+        "series-b"
+      ],
+      "short": {
+        "en": "Unit economics that hold at scale",
+        "ko": "커져도 남는 장사인가"
+      }
+    },
+    {
+      "id": "DUR",
+      "coordinate": "other",
+      "where": "both",
+      "label": {
+        "en": "Durable growth at scale",
+        "ko": "커진 뒤에도 이어지는 성장"
+      },
+      "hint": {
+        "en": "Growth rate holding as the base grows, share trend, expansion into adjacent markets that a better product creates.",
+        "ko": "규모가 커져도 유지되는 성장률, 점유율 추세, 더 나은 제품이 여는 인접 시장 확장."
+      },
+      "good": {
+        "en": "Growth holds as the base gets larger, in a market that is still expanding.",
+        "ko": "규모가 커져도 성장률이 유지되고, 시장도 아직 커지고 있다."
+      },
+      "worry": {
+        "en": "Growth comes from taking the last share of a saturating market.",
+        "ko": "포화되어 가는 시장에서 남은 점유율을 가져오는 성장이다."
+      },
+      "recommended_for": [
+        "series-c-plus"
+      ],
+      "short": {
+        "en": "Growth that lasts at size",
+        "ko": "커진 뒤에도 성장하나"
+      }
+    },
+    {
+      "id": "PROF",
+      "coordinate": "other",
+      "where": "founder",
+      "label": {
+        "en": "Path to profitability",
+        "ko": "수익성 경로"
+      },
+      "hint": {
+        "en": "Gross and contribution margin trend, operating leverage, burn against growth, a dated breakeven plan.",
+        "ko": "매출총이익률과 공헌이익률 추세, 영업 레버리지, 성장 대비 소진, 날짜가 있는 손익분기 계획."
+      },
+      "good": {
+        "en": "Margins improve with scale and there is a dated path to breakeven.",
+        "ko": "규모가 커질수록 마진이 좋아지고, 날짜가 있는 손익분기 경로가 있다."
+      },
+      "worry": {
+        "en": "Cost to serve does not fall as the company grows.",
+        "ko": "회사가 커져도 서비스 원가가 내려가지 않는다."
+      },
+      "recommended_for": [
+        "series-c-plus"
+      ],
+      "short": {
+        "en": "A path to profit",
+        "ko": "흑자로 가는 길"
+      }
+    },
+    {
+      "id": "VAL",
+      "coordinate": "other",
+      "where": "public",
+      "label": {
+        "en": "Valuation trajectory",
+        "ko": "밸류에이션 궤적"
+      },
+      "hint": {
+        "en": "Round history as a record: dates, amounts, valuations, step-ups, any flat or down round, and where public comparables trade. No return math.",
+        "ko": "라운드 이력 기록: 날짜, 금액, 밸류, 상승폭, 플랫이나 다운 라운드 여부, 상장 비교 기업의 거래 수준. 수익률 계산은 넣지 않아요."
+      },
+      "good": {
+        "en": "The round history shows steady step-ups backed by growth already shown.",
+        "ko": "이미 보여준 성장을 바탕으로 라운드마다 밸류가 꾸준히 올랐다."
+      },
+      "worry": {
+        "en": "The last round priced in growth the company has not yet shown, or there was a flat or down round.",
+        "ko": "마지막 라운드가 아직 보여주지 못한 성장까지 가격에 넣었거나, 플랫 또는 다운 라운드가 있었다."
+      },
+      "recommended_for": [
+        "series-c-plus"
+      ],
+      "short": {
+        "en": "Round-by-round valuation record",
+        "ko": "라운드별 밸류 이력"
+      }
+    },
+    {
+      "id": "EXIT",
+      "coordinate": "other",
+      "where": "public",
+      "label": {
+        "en": "Path to exit",
+        "ko": "엑싯 경로"
+      },
+      "hint": {
+        "en": "Comparable companies, likely acquirers, the milestones the next round will price on. No return math here.",
+        "ko": "비교 회사, 유력 인수자, 다음 라운드가 가격을 매길 마일스톤. 수익률 계산은 넣지 않아요."
+      },
+      "good": {
+        "en": "Named likely acquirers or a public-market path, with comparable exits in the sector.",
+        "ko": "유력한 인수자나 상장 경로가 구체적이고, 같은 섹터에 비교할 엑싯이 있다."
+      },
+      "worry": {
+        "en": "No buyer has bought anything like this, and no public comparable exists at this size.",
+        "ko": "이런 회사를 사준 인수자가 없고, 이 규모의 상장 비교 기업도 없다."
+      },
+      "recommended_for": [
+        "series-b",
+        "series-c-plus"
+      ],
+      "short": {
+        "en": "Who could buy it, or an IPO path",
+        "ko": "누가 사거나 상장할 수 있나"
+      }
+    }
+  ],
+  "regions": [
+    {
+      "id": "KR",
+      "menu": "South Korea",
+      "name": {
+        "en": "South Korea",
+        "ko": "한국"
+      },
+      "precondition": null
+    },
+    {
+      "id": "SG",
+      "menu": "Singapore",
+      "name": {
+        "en": "Singapore",
+        "ko": "싱가포르"
+      },
+      "precondition": null
+    },
+    {
+      "id": "ID",
+      "menu": "Indonesia",
+      "name": {
+        "en": "Indonesia",
+        "ko": "인도네시아"
+      },
+      "precondition": "pre-id",
+      "question": {
+        "en": "Set aside companies in business lines closed or restricted to foreign investors (Positive Investment List)?",
+        "ko": "외국인 투자가 막히거나 제한된 업종(Positive Investment List)의 회사는 거를까요?"
+      }
+    },
+    {
+      "id": "VN",
+      "menu": "Vietnam",
+      "name": {
+        "en": "Vietnam",
+        "ko": "베트남"
+      },
+      "precondition": "pre-vn",
+      "question": {
+        "en": "Only companies with an offshore holding company in Singapore or Hong Kong?",
+        "ko": "싱가포르나 홍콩에 역외 지주회사가 있는 회사만 볼까요?"
+      }
+    },
+    {
+      "id": "TH",
+      "menu": "Thailand",
+      "name": {
+        "en": "Thailand",
+        "ko": "태국"
+      },
+      "precondition": "pre-th",
+      "question": {
+        "en": "Set aside companies capped at 49% foreign ownership with no way around it (BOI, licence)?",
+        "ko": "외국인 지분 49% 제한에 걸리고 BOI 같은 예외 경로도 없는 회사는 거를까요?"
+      }
+    },
+    {
+      "id": "MY",
+      "menu": "Malaysia",
+      "name": {
+        "en": "Malaysia",
+        "ko": "말레이시아"
+      },
+      "precondition": null
+    },
+    {
+      "id": "PH",
+      "menu": "Philippines",
+      "name": {
+        "en": "Philippines",
+        "ko": "필리핀"
+      },
+      "precondition": "pre-ph",
+      "question": {
+        "en": "Set aside companies under the 60/40 foreign-ownership cap with no startup carve-out?",
+        "ko": "외국인 지분 60/40 제한에 걸리고 스타트업 예외도 없는 회사는 거를까요?"
+      }
+    },
+    {
+      "id": "CN",
+      "menu": "China (confirmed USD structures only)",
+      "name": {
+        "en": "China",
+        "ko": "중국 (USD 구조 확인된 곳만)"
+      },
+      "precondition": "pre-cn",
+      "question": {
+        "en": "Only companies raising through an offshore USD structure?",
+        "ko": "USD 역외 구조로 투자받는 회사만 볼까요?"
+      }
+    },
+    {
+      "id": "US",
+      "menu": "United States",
+      "name": {
+        "en": "United States",
+        "ko": "미국"
+      },
+      "precondition": null
+    },
+    {
+      "id": "IL",
+      "menu": "Israel",
+      "name": {
+        "en": "Israel",
+        "ko": "이스라엘"
+      },
+      "precondition": null
+    },
+    {
+      "id": "EU",
+      "menu": "Europe",
+      "name": {
+        "en": "Europe",
+        "ko": "유럽"
+      },
+      "precondition": null
+    },
+    {
+      "id": "JP",
+      "menu": "Japan",
+      "name": {
+        "en": "Japan",
+        "ko": "일본"
+      },
+      "precondition": null
+    },
+    {
+      "id": "IN",
+      "menu": "India",
+      "name": {
+        "en": "India",
+        "ko": "인도"
+      },
+      "precondition": null
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "decider": {
+    "name": "예시 심사역",
+    "role": "Partner"
+  },
+  "language": {
+    "conversation": "ko",
+    "artifacts": "ko",
+    "briefs": "en",
+    "ui": "ko"
+  },
+  "default_thesis": "seed-series-a",
+  "_provenance": {
+    "reviewed": [
+      "decider",
+      "language"
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "mode": "evaluate",
+  "id": "2026-11-27-e1",
+  "status": "closed",
+  "thesis": "seed-series-a",
+  "thesis_version": "605c7f9172",
+  "origin": "2026-11-27-d1",
+  "basis": "public",
+  "created_at": "2026-11-27T08:52:31Z",
+  "language": "ko",
+  "history": [
+    {
+      "at": "2026-11-27T08:52:31Z",
+      "event": "created",
+      "companies": [
+        "rekam-health",
+        "sora-diagnostics"
+      ]
+    },
+    {
+      "at": "2026-11-27T08:52:31Z",
+      "event": "rendered"
+    }
+  ],
+  "updated_at": "2026-11-27T08:52:31Z",
+  "title": "261127 평가 · Rekam Health 외 1"
+}

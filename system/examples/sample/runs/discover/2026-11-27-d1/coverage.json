@@ -1,0 +1,475 @@
+{
+  "channels": [
+    {
+      "name": "Startup SG Tech 지원금 수혜 목록",
+      "layer": "L4",
+      "region": "Singapore",
+      "status": "swept",
+      "lane": "money"
+    },
+    {
+      "name": "Komdigi 디지털 헬스 지원 사업",
+      "layer": "L4",
+      "region": "Indonesia",
+      "status": "partial",
+      "lane": "money"
+    },
+    {
+      "name": "A*STAR 기술이전 공고",
+      "layer": "L4",
+      "region": "Singapore",
+      "status": "swept",
+      "lane": "tech"
+    },
+    {
+      "name": "IPOS 특허 검색",
+      "layer": "L4",
+      "region": "Singapore",
+      "status": "partial",
+      "lane": "tech"
+    },
+    {
+      "name": "BPJS 연동 공급사 공고",
+      "layer": "L4",
+      "region": "Indonesia",
+      "status": "swept",
+      "lane": "demand"
+    },
+    {
+      "name": "앱 순위 (의료 카테고리)",
+      "layer": "L2",
+      "region": "Indonesia",
+      "status": "swept",
+      "lane": "demand"
+    },
+    {
+      "name": "ACRA BizFile+",
+      "layer": "L4",
+      "region": "Singapore",
+      "status": "unreachable",
+      "lane": "entity"
+    },
+    {
+      "name": "AHU Online",
+      "layer": "L4",
+      "region": "Indonesia",
+      "status": "unreachable",
+      "lane": "entity"
+    },
+    {
+      "name": "MyCareersFuture",
+      "layer": "L2",
+      "region": "Singapore",
+      "status": "swept",
+      "lane": "people"
+    },
+    {
+      "name": "LinkedIn 창업자 이동",
+      "layer": "L2",
+      "region": "Indonesia",
+      "status": "partial",
+      "lane": "people"
+    },
+    {
+      "name": "현지 언론 (Katadata, DailySocial)",
+      "layer": "L3",
+      "region": "Indonesia",
+      "status": "swept",
+      "lane": "offframe"
+    }
+  ],
+  "seen": 84,
+  "cuts": [
+    {
+      "name": "Halo Klinik",
+      "filter_id": "stage",
+      "reason": "마지막 완료 라운드가 Series C (2025-03)",
+      "source": "https://example.com/sample/halo-round",
+      "lane": "money"
+    }
+  ],
+  "notes": "[entity] ACRA·AHU 상세는 로그인이 필요해 사람이 확인해야 함",
+  "lanes": [
+    {
+      "lane": "money",
+      "status": "run",
+      "found": 3,
+      "only": 1
+    },
+    {
+      "lane": "tech",
+      "status": "run",
+      "found": 2,
+      "only": 1
+    },
+    {
+      "lane": "demand",
+      "status": "run",
+      "found": 2,
+      "only": 1
+    },
+    {
+      "lane": "entity",
+      "status": "run",
+      "found": 1,
+      "only": 1
+    },
+    {
+      "lane": "people",
+      "status": "run",
+      "found": 1,
+      "only": 0
+    },
+    {
+      "lane": "offframe",
+      "status": "run",
+      "found": 1,
+      "only": 1
+    }
+  ],
+  "human_only": [
+    {
+      "region": "Always-on",
+      "name": "Technical conferences (NeurIPS, ICML, ISSCC and others)",
+      "access": "partial",
+      "url": "",
+      "use": "Presenters and award winners at NeurIPS, ICML, ISSCC, CVPR, ISCA, VLSI and IEDM, typically 6-18 months ahead of commercialisation. NOTE: official paper lists are often not in a publicly searchable form, so the real access path may be nothing but local press coverage of who presented. One round got a major find from this channel and the next round could not reproduce it; **treat a single hit as possibly a one-off.**",
+      "layer": "always-on",
+      "why": {
+        "en": "Paper lists live on JavaScript-heavy sites or appear late; ISSCC, VLSI and IEDM programmes are PDFs or behind IEEE Xplore.",
+        "ko": "논문 목록이 자바스크립트 위주 사이트에 있거나 늦게 공개되며, ISSCC·VLSI·IEDM 프로그램은 PDF이거나 IEEE Xplore 유료 영역에 있음"
+      },
+      "agent_route": {
+        "en": "For AI venues, use papers.nips.cc for NeurIPS and the OpenReview API for ICLR and other OpenReview venues; OpenAlex covers ICML and CVPR authors with institutions. For chip venues, no full agent route found: the advance programme PDF is readable but the papers sit in IEEE Xplore.",
+        "ko": "AI 학회는 NeurIPS는 papers.nips.cc, ICLR 등은 OpenReview API를 쓰고, ICML·CVPR 저자와 소속은 OpenAlex로 확인. 반도체 학회는 완전한 경로 없음: 사전 프로그램 PDF는 읽을 수 있으나 논문은 IEEE Xplore에 있음",
+        "url": "https://papers.nips.cc/"
+      }
+    },
+    {
+      "region": "Always-on",
+      "name": "Founder moves (LinkedIn and personal sites)",
+      "access": "partial",
+      "url": "",
+      "use": "People who recently changed title to founder, co-founder or 'stealth', especially out of research institutes, big tech and incumbents in the scope. Public profile pages and personal sites only; never scrape behind a login.",
+      "layer": "always-on",
+      "why": {
+        "en": "LinkedIn shows profiles only behind a login wall and blocks automated access; scraping behind login is off-limits.",
+        "ko": "LinkedIn 프로필은 로그인 벽 뒤에 있고 자동 접근을 차단하며, 로그인 뒤 스크래핑은 금지됨"
+      },
+      "agent_route": {
+        "en": "Partial only: search-engine snippets for site:linkedin.com/in plus stealth or founder and a former employer name return title lines. Corroborate with GitHub profile bios, OpenAlex author institution changes and new company registrations. A full agent route does not exist.",
+        "ko": "부분 경로만 있음: site:linkedin.com/in 과 stealth·founder, 이전 직장명을 함께 검색하면 직함 스니펫을 얻음. GitHub 프로필 소개, OpenAlex 저자 소속 변화, 신규 법인 등기로 교차 확인. 완전한 에이전트 경로는 없음",
+        "url": ""
+      }
+    },
+    {
+      "region": "Always-on",
+      "name": "OpenReview",
+      "access": "partial",
+      "url": "https://openreview.net/",
+      "use": "Use the API (api2.openreview.net/notes with content.venueid, for example ICLR.cc/2026/Conference) or the openreview-py client. Documentation says an account is needed; public venue notes may also read without one.",
+      "layer": "always-on",
+      "why": {},
+      "agent_route": {}
+    },
+    {
+      "region": "Always-on",
+      "name": "OpenCorporates API",
+      "access": "partial",
+      "url": "https://api.opencorporates.com/documentation/API-Reference",
+      "use": "Use to confirm incorporation date and officers across jurisdictions. A token is required; free accounts are only for open-data projects and are capped at 200 calls a month, so treat it as a lookup tool.",
+      "layer": "always-on",
+      "why": {},
+      "agent_route": {}
+    },
+    {
+      "region": "Singapore",
+      "name": "ACRA BizFile+ (company registry)",
+      "access": "partial",
+      "url": "https://www.bizfile.gov.sg/",
+      "use": "THE instrument of the region. A company profile (shareholders, directors, share capital, annual filings) costs a few Singapore dollars. This is how you establish whether a flip completed, who actually holds the shares, and whether there is real substance behind a holdco. Buying a profile needs an account and a card, so an agent cannot complete it; the free name-and-UEN search narrows the target first.",
+      "layer": "L4",
+      "confidence": "",
+      "why": {
+        "en": "BizFile+ is a JavaScript-only app, and a business profile needs a Singpass or account login plus card payment.",
+        "ko": "BizFile+는 자바스크립트 전용 앱이고 프로필 구매에 로그인과 카드 결제가 필요함"
+      },
+      "agent_route": {
+        "en": "The ACRA Information on Corporate Entities collection on data.gov.sg gives UEN, name, status, entity type, SSIC codes, registration date, address and officer count for 1.5M+ entities, monthly, by CSV or API. Shareholders and share capital are not in it, so a person still buys the profile for the cap table.",
+        "ko": "data.gov.sg의 ACRA 법인 정보 컬렉션이 UEN·명칭·상태·업종코드·등록일·주소·임원 수를 월별 CSV·API로 제공. 주주와 자본금은 없어 지분 구조는 여전히 사람이 구매",
+        "url": "https://data.gov.sg/collections/2/view"
+      }
+    },
+    {
+      "region": "Singapore",
+      "name": "NRF Central Gap Fund",
+      "access": "partial",
+      "url": "https://www.nrf.gov.sg/grants/cgf/",
+      "use": "Use the linked list of awarded projects to see which university and A*STAR teams received gap funding, then search the ACRA dataset for a spin-out under the PI's name. The awarded list sits on a separate page that this pass did not open.",
+      "layer": "L4",
+      "confidence": "",
+      "why": {},
+      "agent_route": {}
+    },
+    {
+      "region": "Singapore",
+      "name": "GovTech Open Innovation Platform",
+      "access": "partial",
+      "url": "https://www.open-innovation.gov.sg/",
+      "use": "Look for challenge winners, which are early public buyers of a startup's product. The site blocks automated fetching, so an agent uses search snippets for 'open-innovation.gov.sg winner' and a person opens the challenge page.",
+      "layer": "L4",
+      "confidence": "unverified – robots.txt blocks fetching; existence confirmed through search results only",
+      "why": {},
+      "agent_route": {}
+    },
+    {
+      "region": "Singapore",
+      "name": "SimilarWeb and data.ai",
+      "access": "partial",
+      "url": "",
+      "use": "Traffic and app ranks. Useful mostly for a company whose market is elsewhere in SEA.",
+      "layer": "L2",
+      "confidence": "",
+      "why": {
+        "en": "SimilarWeb blocks bots and gates numbers behind login, and data.ai is now part of paid Sensor Tower.",
+        "ko": "SimilarWeb은 봇 차단과 로그인 요구, data.ai는 유료 Sensor Tower로 흡수됨"
+      },
+      "agent_route": {
+        "en": "Apple's free Marketing Tools RSS returns the top 100 free and paid iOS apps per country as JSON with no key; poll it daily and store ranks. For web, the Tranco top-1M list is a free daily download. Neither gives traffic or download volumes.",
+        "ko": "애플 Marketing Tools RSS가 국가별 iOS 상위 100개 앱을 키 없이 JSON으로 제공하므로 매일 수집. 웹은 Tranco 상위 100만 목록을 매일 내려받기. 트래픽·다운로드 수치는 없음",
+        "url": "https://rss.marketingtools.apple.com/api/v2/sg/apps/top-free/100/apps.json"
+      }
+    },
+    {
+      "region": "Singapore",
+      "name": "DealStreetAsia (Data Vantage)",
+      "access": "partial",
+      "url": "https://www.dealstreetasia.com/",
+      "use": "Built on regulatory filings; the most reliable round record in the region. Much of it is behind a subscription.",
+      "layer": "L1",
+      "confidence": "",
+      "why": {
+        "en": "Articles and the Data Vantage database sit behind a subscription, and the site's robots rules block its RSS feed.",
+        "ko": "기사와 데이터 밴티지가 유료 구독이고 RSS도 로봇 규칙으로 막혀 있음"
+      },
+      "agent_route": {
+        "en": "Search-engine operator site:dealstreetasia.com \"<company>\" returns the headline and first line, which usually carries round size and lead investor. No free API or open feed was found.",
+        "ko": "검색엔진에서 site:dealstreetasia.com \"<회사명>\" 으로 제목과 첫 줄(라운드 규모·리드 투자자)을 확인. 무료 API나 공개 피드는 없음",
+        "url": ""
+      }
+    },
+    {
+      "region": "Singapore",
+      "name": "Regional tech press (e27, Tech in Asia, The Business Times)",
+      "access": "partial",
+      "url": "https://e27.co/",
+      "use": "Regional and local press. Cross-check only; press lands after the round.",
+      "layer": "L3",
+      "confidence": "",
+      "why": {
+        "en": "e27 and Tech in Asia blocked our fetcher outright, and Tech in Asia and The Business Times are partly paywalled.",
+        "ko": "e27·Tech in Asia가 수집기를 차단하고 일부 기사가 유료임"
+      },
+      "agent_route": {
+        "en": "Use search snippets with site:e27.co or site:techinasia.com plus the company name. No open feed for these outlets was reachable in this pass.",
+        "ko": "site:e27.co 또는 site:techinasia.com 과 회사명으로 검색 스니펫을 확인. 접근 가능한 공개 피드는 없음",
+        "url": ""
+      }
+    },
+    {
+      "region": "Singapore",
+      "name": "Singapore FinTech Association FinTech Registry",
+      "access": "partial",
+      "url": "https://directory.singaporefintech.org",
+      "use": "Use it as an association-side map of fintechs that are not yet in round databases. The page says the directory is being replaced by a registry on a membership subdomain, so check whether profiles need a login before relying on it.",
+      "layer": "L3",
+      "confidence": "",
+      "why": {},
+      "agent_route": {}
+    },
+    {
+      "region": "Singapore",
+      "name": "Lianhe Zaobao (Chinese-language business news)",
+      "access": "partial",
+      "url": "https://www.zaobao.com.sg/finance/singapore",
+      "use": "Search for 起步公司 (startup) with a sector term to find Chinese-founded and family-business spin-offs that English press misses. The site blocked our fetcher, so an agent works from search snippets and a person reads the article.",
+      "layer": "L3",
+      "confidence": "unverified – site blocked the fetcher in this pass",
+      "why": {},
+      "agent_route": {}
+    },
+    {
+      "region": "Indonesia",
+      "name": "AHU Online (Ministry of Law legal entity registry)",
+      "access": "human",
+      "url": "https://ahu.go.id/",
+      "use": "The company's legal existence, shareholders and amendments. A company profile document (Daftar Profil) is purchasable for a small fee. Registration and payment put it out of an agent's reach, and records lag the event because changes are notarised.",
+      "layer": "L4",
+      "confidence": "",
+      "why": {
+        "en": "Our request to the AHU profile search was answered with a security access-denied page, and profiles are paid.",
+        "ko": "AHU 프로필 검색 요청이 보안 접근 거부 페이지로 막혔고 프로필은 유료임"
+      },
+      "agent_route": {
+        "en": "The GLEIF LEI API filtered to country ID returns 1,600+ Indonesian entities with legal name, address and registration date, newest first, but only firms that hold an LEI. Shareholders still need a person and AHU.",
+        "ko": "GLEIF LEI API를 국가 ID로 걸러 1,600여 개 법인의 법적 명칭·주소·등록일을 조회. LEI 보유 법인만 해당하며 주주 정보는 여전히 사람이 AHU에서 확인",
+        "url": "https://api.gleif.org/api/v1/lei-records?filter[entity.legalAddress.country]=ID&sort=-registration.initialRegistrationDate"
+      }
+    },
+    {
+      "region": "Indonesia",
+      "name": "Online Single Submission (OSS)",
+      "access": "partial",
+      "url": "https://oss.go.id/",
+      "use": "The NIB (business identification number) and the sector licences a company actually holds. For a regulated thesis, the licence is the fact; the pitch deck is not.",
+      "layer": "L4",
+      "confidence": "",
+      "why": {
+        "en": "NIB and licence lookups sit inside a logged-in, JavaScript-heavy portal.",
+        "ko": "NIB와 인허가 조회가 로그인된 자바스크립트 포털 안에 있음"
+      },
+      "agent_route": {
+        "en": "None found for per-company licences. For regulated sectors use the sector registers instead: OJK sandbox PDFs, Bank Indonesia licence lists and the Komdigi PSE search.",
+        "ko": "기업별 인허가 경로는 없음. 규제 업종은 OJK 샌드박스 PDF, 중앙은행 인가 목록, Komdigi PSE 검색으로 대체",
+        "url": ""
+      }
+    },
+    {
+      "region": "Indonesia",
+      "name": "Research funding and university tech transfer (LPDP, BRIN)",
+      "access": "partial",
+      "url": "",
+      "use": "Where a deep-tech thesis would originate. Thin compared with Singapore or Korea, and that thinness is itself a finding: an Indonesian deep-tech claim usually rests on a foreign-trained founder, not a local research base.",
+      "layer": "L4",
+      "confidence": "",
+      "why": {
+        "en": "There is no single public list of funded projects, and university pages are fragmented.",
+        "ko": "지원 과제 통합 공개 목록이 없고 대학 페이지가 흩어져 있음"
+      },
+      "agent_route": {
+        "en": "OpenAlex's free API filtered by institutions.country_code:ID lists recent papers and author affiliations; SINTA adds researcher and IPR profiles. Neither shows funding amounts.",
+        "ko": "OpenAlex 무료 API를 institutions.country_code:ID로 걸러 최근 논문과 소속을 확인하고 SINTA로 연구자·지식재산 보완. 지원 금액은 없음",
+        "url": "https://api.openalex.org/works?filter=institutions.country_code:ID"
+      }
+    },
+    {
+      "region": "Indonesia",
+      "name": "Bank Indonesia licensed institutions (Daftar Lembaga Berizin)",
+      "access": "partial",
+      "url": "https://www.bi.go.id/id/layanan/informasi-perizinan/default.aspx",
+      "use": "Use the payment-system register to see which payment service providers (PJP) recently got a licence or a category upgrade. The page links to the lists; their format was not confirmed in this pass.",
+      "layer": "L4",
+      "confidence": "",
+      "why": {},
+      "agent_route": {}
+    },
+    {
+      "region": "Indonesia",
+      "name": "PSE Lingkup Privat registry (Komdigi)",
+      "access": "partial",
+      "url": "https://pse.komdigi.go.id/",
+      "use": "Use the 'Cari PSE' search to confirm that a digital product is registered and under which legal entity. Registration happens through OSS, so a new PSE entry is an early sign that a product is about to launch.",
+      "layer": "L4",
+      "confidence": "",
+      "why": {},
+      "agent_route": {}
+    },
+    {
+      "region": "Indonesia",
+      "name": "SPSE INAPROC national e-procurement (LPSE)",
+      "access": "partial",
+      "url": "https://spse.inaproc.id/",
+      "use": "Search tender winners for a company name or a product category to find young suppliers with public revenue. The open-source pyproc library (pypi.org/project/pyproc) wraps the public SPSE data for agents.",
+      "layer": "L4",
+      "confidence": "unverified – the portal returned a client error to our fetcher; public access inferred from the pyproc project",
+      "why": {},
+      "agent_route": {}
+    },
+    {
+      "region": "Indonesia",
+      "name": "SINTA (Science and Technology Index)",
+      "access": "partial",
+      "url": "https://sinta.kemdiktisaintek.go.id/",
+      "use": "Look up top researchers by field and institution, then check their IPR section and the AHU or OSS record for a company in their name. Subpages refused our fetcher, so treat it as partial.",
+      "layer": "L4",
+      "confidence": "",
+      "why": {},
+      "agent_route": {}
+    },
+    {
+      "region": "Indonesia",
+      "name": "Kedaireka (university-industry matching platform)",
+      "access": "partial",
+      "url": "https://kedaireka.id/",
+      "use": "Use it to find university teams that already have an industry co-funder, the closest Indonesian equivalent to a tech-transfer pipeline. The site renders only with JavaScript, so a person or a browser-capable agent reads it.",
+      "layer": "L4",
+      "confidence": "",
+      "why": {},
+      "agent_route": {}
+    },
+    {
+      "region": "Indonesia",
+      "name": "BPOM Cek Produk (registered food, drug and cosmetic products)",
+      "access": "partial",
+      "url": "https://cekbpom.pom.go.id/",
+      "use": "Search a consumer-health or beauty brand to confirm it has BPOM registration and which entity holds it. A burst of new registrations by one registrant is a product-launch signal.",
+      "layer": "L4",
+      "confidence": "",
+      "why": {},
+      "agent_route": {}
+    },
+    {
+      "region": "Indonesia",
+      "name": "App and web rankings (data.ai, SimilarWeb, Google Play)",
+      "access": "partial",
+      "url": "",
+      "use": "Indonesia is mobile-first to an unusual degree, so app-rank and install signals are the strongest L2 evidence in the region. A rank spike leads a round by 3-6 months.",
+      "layer": "L2",
+      "confidence": "",
+      "why": {
+        "en": "data.ai and SimilarWeb are paid or bot-blocked, and Google Play charts render with JavaScript.",
+        "ko": "data.ai·SimilarWeb은 유료이거나 봇 차단, 구글 플레이 차트는 자바스크립트 렌더링"
+      },
+      "agent_route": {
+        "en": "Apple Marketing Tools RSS gives Indonesia's top 100 iOS apps as JSON with no key (verified: GoPay in the top 3). Poll daily and record rank changes; Android ranks still need a person.",
+        "ko": "애플 Marketing Tools RSS가 인도네시아 iOS 상위 100개를 키 없이 JSON으로 제공(GoPay 상위 확인). 매일 순위 변화를 기록. 안드로이드 순위는 여전히 사람 필요",
+        "url": "https://rss.marketingtools.apple.com/api/v2/id/apps/top-free/100/apps.json"
+      }
+    },
+    {
+      "region": "Indonesia",
+      "name": "Deal databases (DealStreetAsia, Tracxn, Dealroom)",
+      "access": "partial",
+      "url": "https://www.dealstreetasia.com/",
+      "use": "Round records. Late by definition, so a map of which sectors are active, not a discovery channel.",
+      "layer": "L1",
+      "confidence": "",
+      "why": {
+        "en": "All three gate round records behind paid accounts, and DealStreetAsia blocks robots.",
+        "ko": "세 곳 모두 라운드 기록이 유료 계정 뒤에 있고 DealStreetAsia는 로봇 차단"
+      },
+      "agent_route": {
+        "en": "Only search snippets (site:dealstreetasia.com or site:tracxn.com plus company name) are reachable; no open API was found.",
+        "ko": "검색 스니펫(site:dealstreetasia.com, site:tracxn.com + 회사명)만 가능. 공개 API 없음",
+        "url": ""
+      }
+    }
+  ],
+  "undecided_filters": [
+    {
+      "id": "pre-vn",
+      "label": "Offshore holdco (SG/HK) for the raise",
+      "region": "Vietnam"
+    },
+    {
+      "id": "pre-th",
+      "label": "Foreign Business Act position",
+      "region": "Thailand"
+    },
+    {
+      "id": "pre-ph",
+      "label": "60/40 rule vs. the startup carve-out",
+      "region": "Philippines"
+    }
+  ]
+}
