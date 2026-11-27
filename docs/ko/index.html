@@ -30,7 +30,7 @@
 <div class="hero" id="top">
   <div class="w">
     <nav>
-      <a class="brand" href="#top"><svg viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="23" fill="#00684b"/><path d="M30 72V36a20 20 0 0 1 40 0v36" fill="none" stroke="#b5ecd3" stroke-width="9" stroke-linecap="round"/><path d="M50 72V50" stroke="#b5ecd3" stroke-width="9" stroke-linecap="round"/></svg>dealgate</a>
+      <a class="brand" href="#top" aria-label="dealgate 홈">deal<b>gate</b></a>
       <div class="links"><a href="#features">기능</a><a href="#principles">원칙</a><a href="#install">설치</a><a href="#faq">FAQ</a></div>
       <div class="navr">
         <details class="lang"><summary aria-label="언어" title="언어"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></summary><div class="langmenu"><a href="../" lang="en" hreflang="en">English</a><a href="./" lang="ko" aria-current="page">한국어</a></div></details>
@@ -39,12 +39,7 @@
     </nav>
 
     <div class="htop">
-      <div class="bubbles" aria-hidden="true">
-        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/></svg></span>
-        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 19V10a5 5 0 0 1 10 0v9M12 19v-5"/></svg></span>
-        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h9l4 4v14H6z"/><path d="M15 3v4h4M9 13h6M9 17h4"/></svg></span>
-      </div>
-      <h1>근거는 AI가 <span class="chip b" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M5 8h14M5 12h10M5 16h12"/></svg></span><br>판단은 내가 <span class="chip g" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg></span></h1>
+      <h1><span class="split-u">근거</span>는 AI가<br>판단은 내가</h1>
       <p class="hsub">초기 투자자를 위한 스타트업 심사 앱이에요. AI 에이전트가 내 투자 논지에 대한 찬반 근거를 모으고 등급을 매겨요. 판정은 모두 내가 하고, 투자 메모는 내 판정을 글로 옮겨요.</p>
       <div class="hcta">
         <a class="btn dark" href="https://github.com/joonkiee/dealgate">GitHub에서 받기<span class="arr"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12L12 4M6 4h6v6"/></svg></span></a>
@@ -53,11 +48,17 @@
       <div class="fine"><span>무료 오픈소스</span><span>내 Mac에서 실행</span><span>Claude Code로 조사</span></div>
     </div>
 
-    <div class="panel">
-      <picture>
-        <source srcset="../site/judge-ko-dark.webp" media="(prefers-color-scheme: dark)">
-        <img src="../site/judge-ko-light.webp" alt="기준 하나를 판정하는 화면: 투자 논지의 정의, 등급과 출처가 달린 찬반 근거, 적합·불확실·부적합 버튼" width="1600" height="1000">
-      </picture>
+    <div class="cell" id="demo">
+      <div class="cell-h"><div><small>Rekam Health · 지어낸 예시</small><h3>초기 수요 신호</h3></div></div>
+      <div class="def"><b>내 정의</b> · 투자 포인트로 볼 것: 유료 파일럿, 구체적인 고객과 맺은 LOI, 제품을 실제로 쓰는 디자인 파트너. MOU나 호의는 따로 봐요.</div>
+      <div class="sides">
+        <div class="side f"><h4>투자 포인트<span>1</span></h4><div class="ev"><div class="meta"><span class="grade">회사 주장</span><span>회사 블로그</span><span class="ref">SIG-1</span></div>클리닉 120곳이 사용 중이며 월 구독료는 IDR 350,000(약 USD 22).</div></div>
+        <div class="side a"><h4>리스크<span>1</span></h4><div class="ev"><div class="meta"><span class="grade ind">독립 확인</span><span>보건부 등록 목록</span><span class="ref">SIG-2</span></div>보건부 연동 인증 목록상 Rekam과 연결된 시설은 48곳.</div></div>
+      </div>
+      <div class="gap"><b>물어볼 것:</b> 120곳 중 지금 돈을 내는 곳은 몇 곳이고, 최근 6개월 해지율은 얼마인가요?</div>
+      <div class="judge" role="group" aria-label="내 판정:"><span class="q">내 판정:</span><button type="button" aria-pressed="false" data-say="적합. 이 판정은 내 거예요. dealgate에서 AI는 판정을 고르지 않아요.">적합</button><button type="button" aria-pressed="false" data-say="불확실. 앱에서는 이걸 가를 확인 사항 하나를 표시해요.">불확실</button><button type="button" aria-pressed="false" data-say="부적합. 앱에서는 결정적인 걸림돌인지도 표시할 수 있어요.">부적합</button></div>
+      <p class="said" aria-live="polite"></p>
+      <p class="cell-note">앱의 모든 칸이 이렇게 생겼어요. 찬반은 같은 무게로, 주장마다 등급과 출처가 붙고, 미리 골라둔 답은 없어요.</p>
     </div>
   </div>
 </div>
@@ -71,6 +72,21 @@
       <div class="whyc">
         <span class="tag" style="align-self:flex-start">왜 dealgate인가요</span>
         <h2 style="margin-top:16px">AI 심사 도구는 아무도 내린 적 없는 결론을 자신 있게 써요. dealgate는 <mark>사실을 정리하고</mark> 판단은 사람에게 남겨요.</h2>
+      </div>
+    </div>
+  </section>
+
+  <section id="disagree">
+    <div class="w">
+      <div class="split">
+        <div><span class="tag">출처가 엇갈릴 때</span><h2>숫자가 둘.<br>둘 다 남겨요.</h2></div>
+        <p class="aside">출처마다 숫자가 다르면 dealgate는 둘 다 남기고 각각 무엇을 센 숫자인지 적어요. 맞는 쪽을 골라 매끄럽게 만들지 않아요.</p>
+      </div>
+      <div class="conflict">
+        <div class="cf"><div class="n">210</div><div class="what">곳이 사용 중</div><div class="src"><span class="grade">회사 주장</span>피치덱 7쪽</div></div>
+        <div class="vs">각각 무엇을 셌나</div>
+        <div class="cf"><div class="n">48</div><div class="what">곳이 연결됨</div><div class="src"><span class="grade ind">독립 확인</span>보건부 연동 인증 목록</div></div>
+        <div class="cf-foot"><b>둘 다 맞는 경우가 많아요.</b> 두 숫자의 차이가 실행에서 가장 값진 발견인 경우가 많고, 결과 페이지 맨 위 <i>먼저 볼 것</i>에 올라가요.</div>
       </div>
     </div>
   </section>
@@ -112,7 +128,7 @@
         <figure><picture><source srcset="../site/table-ko-dark.webp" media="(prefers-color-scheme: dark)"><img src="../site/table-ko-light.webp" alt="한 회사의 근거 매트릭스: 기준별 투자 포인트, 리스크, 확인 필요, 내 판정" loading="lazy" width="1600" height="1000"></picture><figcaption><b>회사 하나를 한눈에.</b> 기준마다 근거가 얼마나 있는지 보여줄 뿐, 어느 쪽으로 기우는지는 보여주지 않아요.</figcaption></figure>
         <figure><picture><source srcset="../site/landscape-ko-dark.webp" media="(prefers-color-scheme: dark)"><img src="../site/landscape-ko-light.webp" alt="발굴 결과: 찾은 회사, 회사를 찾은 경로, 사람이 직접 확인할 곳" loading="lazy" width="1600" height="1000"></picture><figcaption><b>조사 범위가 먼저.</b> 어디를 훑었고 어디는 못 봤는지가 회사 목록보다 앞에 나와요.</figcaption></figure>
         <figure><picture><source srcset="../site/report-ko-dark.webp" media="(prefers-color-scheme: dark)"><img src="../site/report-ko-light.webp" alt="투자 메모 표지: 시장, 내 결정, 판정 진행, 펀드 조건" loading="lazy" width="1600" height="1000"></picture><figcaption><b>IC 메모 형식의 보고서.</b> 결정과 다음 단계는 내가 정해요.</figcaption></figure>
-        <figure><picture><source srcset="../site/home-ko-dark.webp" media="(prefers-color-scheme: dark)"><img src="../site/home-ko-light.webp" alt="발굴·평가 실행이 모인 앱 첫 화면" loading="lazy" width="1600" height="1000"></picture><figcaption><b>로컬 앱 하나로.</b> 투자 논지를 쓰고, 실행을 시작하고, 진행을 보고, 결과를 열어요.</figcaption></figure>
+        <figure><picture><source srcset="../site/judge-ko-dark.webp" media="(prefers-color-scheme: dark)"><img src="../site/judge-ko-light.webp" alt="앱에서 기준 하나를 판정하는 화면, 아래에 판정 버튼" loading="lazy" width="1600" height="1000"></picture><figcaption><b>기준 하나씩.</b> 양쪽 근거를 읽고, 판정을 이끈 근거를 표시하고, 1·2·3을 눌러요.</figcaption></figure>
       </div>
 
       <div class="phone">
@@ -193,5 +209,13 @@ bash trial.command            <span class="c"># 휴대폰으로 쓰려면: bash 
     <span><a href="https://github.com/joonkiee/dealgate">GitHub</a><span class="sep">·</span><a href="https://github.com/joonkiee/dealgate/issues">문제 신고</a><span class="sep">·</span><a href="../" lang="en">English</a></span>
   </div>
 </footer>
+<script>
+document.querySelectorAll('.judge button').forEach(function(b){b.addEventListener('click',function(){
+  var on=b.getAttribute('aria-pressed')==='true';
+  document.querySelectorAll('.judge button').forEach(function(x){x.setAttribute('aria-pressed','false');});
+  b.setAttribute('aria-pressed',on?'false':'true');
+  document.querySelector('.said').textContent=on?'':b.getAttribute('data-say');
+});});
+</script>
 </body>
 </html>
