@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>dealgate · 판단은 내가 하는 스타트업 심사 앱</title>
-<meta name="description" content="dealgate는 초기 투자자를 위한 무료 오픈소스 심사 앱이에요. AI 에이전트가 투자 논지에 대한 찬반 근거를 모아 등급을 매기고, 판단은 사람이 해요. 투자 메모는 내 판단을 글로 옮겨요.">
+<title>dealgate · 내 투자 논지로 스타트업을 심사하는 앱</title>
+<meta name="description" content="dealgate는 초기 투자자를 위한 무료 오픈소스 심사 앱이에요. 회사를 찾고, 내 기준마다 찬반 근거를 정리하고, 내 판정을 IC 메모 초안으로 만들어요.">
 <link rel="canonical" href="https://joonkiee.github.io/dealgate/ko/">
 <link rel="alternate" hreflang="en" href="https://joonkiee.github.io/dealgate/">
 <link rel="alternate" hreflang="ko" href="https://joonkiee.github.io/dealgate/ko/">
@@ -13,10 +13,9 @@
 <meta name="theme-color" content="#0d0f0e" media="(prefers-color-scheme: dark)">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="dealgate">
-<meta property="og:locale" content="ko_KR">
 <meta property="og:url" content="https://joonkiee.github.io/dealgate/ko/">
-<meta property="og:title" content="dealgate · 판단은 내가 하는 스타트업 심사 앱">
-<meta property="og:description" content="근거는 AI가 모으고, 판단은 내가 해요. 무료 오픈소스, 내 컴퓨터에서 돌아가요.">
+<meta property="og:title" content="dealgate · 내 투자 논지로 스타트업을 심사하는 앱">
+<meta property="og:description" content="회사를 찾고, 내 투자 논지 기준으로 근거를 정리하고, 판정하면 IC 메모 초안이 나와요. 무료 오픈소스, 내 Mac에서 돌아가요.">
 <meta property="og:image" content="https://joonkiee.github.io/dealgate/og-ko.png">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
@@ -29,124 +28,49 @@
 <div class="hero" id="top">
   <div class="w">
     <nav>
-      <a class="brand" href="#top" aria-label="dealgate 홈">deal<b>gate</b></a>
-      <div class="links"><a href="#sample">예시 보기</a><a href="#principles">원칙</a><a href="#features">기능</a><a href="#install">설치</a><a href="#faq">FAQ</a></div>
+      <a class="brand" href="#top" aria-label="dealgate">deal<b>gate</b></a>
+      <div class="links"><a href="#how">사용 순서</a><a href="#install">설치</a><a href="#faq">FAQ</a></div>
       <div class="navr">
-        <details class="lang"><summary aria-label="언어" title="언어"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></summary><div class="langmenu"><a href="../" lang="en" hreflang="en">English</a><a href="./" lang="ko" aria-current="page">한국어</a></div></details>
+        <details class="lang"><summary aria-label="Language" title="Language"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></summary><div class="langmenu"><a href="../" lang="en" hreflang="en">English</a><a href="./" lang="ko" aria-current="page">한국어</a></div></details>
         <a class="btn plain" href="https://github.com/joonkiee/dealgate">GitHub</a>
       </div>
     </nav>
-
     <div class="htop">
-      <h1><span class="split-u">근거</span>는 AI가<br>판단은 내가</h1>
-      <p class="hsub">초기 투자자를 위한 스타트업 심사 앱이에요. AI 에이전트가 내 투자 논지에 대한 찬반 근거를 모으고 등급을 매겨요. 판정은 모두 내가 하고, 투자 메모는 내 판정을 글로 옮겨요.</p>
+      <h1>내 <span class="split-u">투자 논지</span>로<br>스타트업을 심사해요</h1>
+      <p class="hsub">회사를 찾고, 내 기준마다 찬반 근거를 정리하고, 내 판정을 IC 메모 초안으로 만들어요. 조사는 AI가 하고, 판정은 내가 해요.</p>
       <div class="hcta">
-        <a class="btn dark" href="https://github.com/joonkiee/dealgate">GitHub에서 받기<span class="arr"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12L12 4M6 4h6v6"/></svg></span></a>
-        <a class="btn plain" href="../sample/ko/runs/evaluate/2026-11-27-e1/matrix.html">예시 페이지 열기</a>
+        <a class="btn dark" href="#install">Mac용 내려받기<span class="arr"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3v10M4 9l4 4 4-4"/></svg></span></a>
+        <a class="btn plain" href="../sample/ko/runs/evaluate/2026-11-27-e1/matrix.html">예시 보기</a>
       </div>
       <div class="fine"><span>무료 오픈소스</span><span>Mac</span><span>Claude 요금제의 Claude Code 필요</span></div>
+      <div class="stepbar"><a href="#thesis"><b>1</b>투자 논지</a><span class="arrow">→</span><a href="#discover"><b>2</b>발굴</a><span class="arrow">→</span><a href="#evaluate" class="hl"><b>3</b>평가</a><span class="arrow">→</span><a href="#memo"><b>4</b>IC 메모</a></div>
     </div>
-
-    <div class="cell" id="demo">
-      <div class="cell-h"><div><small>Rekam Health · 지어낸 예시</small><h3>초기 수요 신호</h3></div></div>
-      <div class="def"><b>내 정의</b> · 투자 포인트로 볼 것: 유료 파일럿, 구체적인 고객과 맺은 LOI, 제품을 실제로 쓰는 디자인 파트너. MOU나 호의는 따로 봐요.</div>
-      <div class="sides">
-        <div class="side f"><h4>투자 포인트<span>1</span></h4><div class="ev"><div class="meta"><span class="grade">회사 주장</span><span>회사 블로그</span><span class="ref">SIG-1</span></div>클리닉 120곳이 사용 중이며 월 구독료는 IDR 350,000(약 USD 22).</div></div>
-        <div class="side a"><h4>리스크<span>1</span></h4><div class="ev"><div class="meta"><span class="grade ind">독립 확인</span><span>보건부 등록 목록</span><span class="ref">SIG-2</span></div>보건부 연동 인증 목록상 Rekam과 연결된 시설은 48곳.</div></div>
-      </div>
-      <div class="gap"><b>물어볼 것:</b> 120곳 중 지금 돈을 내는 곳은 몇 곳이고, 최근 6개월 해지율은 얼마인가요?</div>
-      <div class="judge" role="group" aria-label="내 판정:"><span class="q">내 판정:</span><button type="button" aria-pressed="false" data-call="0">적합</button><button type="button" aria-pressed="false" data-call="1">불확실</button><button type="button" aria-pressed="false" data-call="2">부적합</button></div>
-      <div class="memo" aria-live="polite"><div class="memo-h"><span>투자 메모에 들어갈 문장</span><span class="ref">dealgate</span></div><div class="memo-b"></div><div class="memo-f">앱에서는 내 판정과 내가 표시한 근거로 이 문장을 쓰고, 숫자와 근거 번호를 코드가 확인한 뒤에 보여줘요. 언제든 직접 고쳐 쓸 수 있어요.</div></div>
-      <p class="cell-note">앱의 모든 칸이 이렇게 생겼어요. 찬반은 같은 무게로, 주장마다 등급과 출처가 붙고, 미리 골라둔 답은 없어요. 판정을 누르면 그 판정으로 메모에 들어갈 문장이 보여요.</p>
-    </div>
+    <div class="shot"><picture><source srcset="../site/matrix-ko-dark.webp" media="(prefers-color-scheme: dark)"><img src="../site/matrix-ko-light.webp" alt="한 회사의 근거 매트릭스: 먼저 볼 것과 기준별 찬반 근거" width="1600" height="1000"></picture></div>
   </div>
 </div>
 
 <main>
-
-  <section id="disagree">
+  <section id="how">
     <div class="w">
       <div class="split">
-        <div><span class="tag">출처가 엇갈릴 때</span><h2>숫자가 안 맞으면,<br>둘 다 보여줘요</h2></div>
-        <p class="aside">다른 도구는 숫자 하나를 조용히 골라요. dealgate는 둘 다 남기고, 각 숫자가 무엇을 센 건지 알려줘요.</p>
+        <div><span class="tag">사용 순서</span><h2>이미 아는<br>네 단계 그대로</h2></div>
+        <p class="aside">평소 딜 검토 순서와 같아요. 단계마다 결정은 내가 하고, AI는 결정에 필요한 걸 모아서 정리해요.</p>
       </div>
-      <div class="conflict">
-        <div class="cf"><div class="n">120</div><div class="what">곳이 제품을 쓴다</div><div class="src"><span class="grade">회사 주장</span>회사 블로그</div></div>
-        <div class="vs"><span class="ne">≠</span><span class="vsl">센 대상이 달라요</span></div>
-        <div class="cf"><div class="n">48</div><div class="what">곳이 정부 의료 시스템에 연동돼 있다</div><div class="src"><span class="grade ind">독립 확인</span>보건부 공개 목록</div></div>
-        <div class="cf-foot"><b>둘 다 맞을 수 있어요.</b> 가입만 하고 정부 시스템에는 아직 연동하지 않은 클리닉도 있으니까요. dealgate는 어느 숫자가 맞는지 정하지 않아요. 차이를 결과 맨 위에 보여주고, 다음 미팅에서 물어볼 질문으로 남겨요.<blockquote class="ask">“120곳 중 연동된 곳은 왜 48곳뿐이고, 그중 돈을 내는 곳은 몇 곳인가요?”</blockquote><small>위와 같은 가상 예시예요.</small></div>
+      <div class="step" id="thesis">
+        <div class="stxt"><span class="snum"><b>1</b>투자 논지</span><h3>투자 논지 쓰기</h3><p>투자하는 라운드, 그 단계에서 볼 체크포인트, 지역을 골라요. 체크포인트마다 무엇이 찬성 근거이고 무엇이 반대 근거인지 적어요.</p><div class="rule1">기준은 내 말로 적어요. 앱은 문구를 제안할 뿐, 대신 정하지 않아요.</div></div>
+        <figure class="sfig"><picture><source srcset="../site/thesis-ko-dark.webp" media="(prefers-color-scheme: dark)"><img src="../site/thesis-ko-light.webp" alt="투자 논지 쓰기" width="1600" height="1000" loading="lazy"></picture></figure>
       </div>
-    </div>
-  </section>
-
-  <section id="sample">
-    <div class="w">
-      <div class="split">
-        <div><span class="tag">예시 보기</span><h2>결과 페이지를 직접 열어보세요</h2></div>
-        <p class="aside">앱에서 내보낸 가상 실행이에요. 탭을 바꾸고, 판정을 눌러보고, 메모를 열어보세요. 누른 내용은 어디에도 전송되지 않아요.</p>
+      <div class="step flip" id="discover">
+        <div class="stxt"><span class="snum"><b>2</b>발굴</span><h3>회사 발굴</h3><p>산업이나 문제, 지역을 정하면 에이전트들이 투자 기록, 연구 성과, 구매처, 등기부, 사람을 각자 찾아요. 결과는 누가 무엇을 하는지 보여주는 회사 지도로 나와요.</p><div class="rule1">내가 켠 조건으로만 회사를 걸러요. 닿지 못한 출처도 페이지에 적어줘요.</div><a class="slink" href="../sample/ko/runs/discover/2026-11-27-d1/landscape.html">예시에서 열어보기 →</a></div>
+        <figure class="sfig"><picture><source srcset="../site/landscape-ko-dark.webp" media="(prefers-color-scheme: dark)"><img src="../site/landscape-ko-light.webp" alt="회사 발굴" width="1600" height="1000" loading="lazy"></picture></figure>
       </div>
-      <div class="viewer"><div class="vtabs" role="tablist"><button role="tab" type="button" data-v="matrix" aria-selected="true">매트릭스</button><button role="tab" type="button" data-v="judge" aria-selected="false">하나씩 판정</button><button role="tab" type="button" data-v="memo" aria-selected="false">투자 메모</button><button role="tab" type="button" data-v="land" aria-selected="false">발굴 결과</button></div><div class="vpane" data-v="matrix"><picture><source srcset="../site/table-ko-dark.webp" media="(prefers-color-scheme: dark)"><img src="../site/table-ko-light.webp" alt="" loading="lazy" width="1600" height="1000"></picture><div class="vfoot"><span><b>회사 하나를 한눈에.</b> 기준마다 근거가 얼마나 있는지 보여줄 뿐, 어느 쪽으로 기우는지는 보여주지 않아요.</span><a class="open" href="../sample/ko/runs/evaluate/2026-11-27-e1/matrix.html">이 페이지 열기 →</a></div></div><div class="vpane" data-v="judge" hidden><picture><source srcset="../site/judge-ko-dark.webp" media="(prefers-color-scheme: dark)"><img src="../site/judge-ko-light.webp" alt="" loading="lazy" width="1600" height="1000"></picture><div class="vfoot"><span><b>기준 하나씩.</b> 양쪽 근거를 읽고, 판정을 이끈 근거를 표시하고, 1·2·3을 눌러요.</span><a class="open" href="../sample/ko/runs/evaluate/2026-11-27-e1/matrix.html">이 페이지 열기 →</a></div></div><div class="vpane" data-v="memo" hidden><picture><source srcset="../site/report-ko-dark.webp" media="(prefers-color-scheme: dark)"><img src="../site/report-ko-light.webp" alt="" loading="lazy" width="1600" height="1000"></picture><div class="vfoot"><span><b>IC 메모 형식의 보고서.</b> 결정과 다음 단계는 내가 정해요.</span><a class="open" href="../sample/ko/runs/evaluate/2026-11-27-e1/report.html">이 페이지 열기 →</a></div></div><div class="vpane" data-v="land" hidden><picture><source srcset="../site/landscape-ko-dark.webp" media="(prefers-color-scheme: dark)"><img src="../site/landscape-ko-light.webp" alt="" loading="lazy" width="1600" height="1000"></picture><div class="vfoot"><span><b>조사 범위가 먼저.</b> 어디를 훑었고 어디는 못 봤는지가 회사 목록보다 앞에 나와요.</span><a class="open" href="../sample/ko/runs/discover/2026-11-27-d1/landscape.html">이 페이지 열기 →</a></div></div></div>
-    </div>
-  </section>
-
-  <section id="principles">
-    <div class="w">
-      <div class="split">
-        <div><span class="tag">원칙</span><h2>AI의 습관을<br>거슬러 만들었어요</h2></div>
-        <p class="aside">언어 모델은 결론을 내고, 매끄럽게 다듬고, 빈칸을 채우려 해요. dealgate는 하지 말라고 부탁만 하지 않고 코드로 막아요.</p>
+      <div class="step big" id="evaluate">
+        <div class="stxt"><div><span class="snum"><b>3</b>평가</span><h3>내 투자 논지로 평가</h3><p>발굴 결과에서 회사를 넘기거나 직접 이름을 넣어요. 기준마다 찬반 근거를 나란히 보고, 적합·불확실·부적합으로 판정해요.</p></div><div><ul><li>주장마다 등급이 붙어요: 독립 확인, 회사 주장, 미확인</li><li>빈칸은 다음 창업자 미팅에서 물어볼 질문이 돼요</li><li>첫 미팅 뒤에는 피치덱과 메모를 넣으면, 주장 하나하나를 공개 자료와 대조해요</li></ul><div class="rule1">AI는 점수를 매기거나 추천하지 않아요. 출처끼리 숫자가 다르면 둘 다 남기고, 각각 무엇을 센 건지 적어요.</div><a class="slink" href="../sample/ko/runs/evaluate/2026-11-27-e1/matrix.html">예시에서 열어보기 →</a></div></div>
+        <div class="figs2"><figure class="sfig"><picture><source srcset="../site/judge-ko-dark.webp" media="(prefers-color-scheme: dark)"><img src="../site/judge-ko-light.webp" alt="기준 하나씩 판정해요. 양쪽 근거를 보고 내가 고르면 돼요." width="1600" height="1000" loading="lazy"></picture><figcaption>기준 하나씩 판정해요. 양쪽 근거를 보고 내가 고르면 돼요.</figcaption></figure><figure class="sfig"><picture><source srcset="../site/table-ko-dark.webp" media="(prefers-color-scheme: dark)"><img src="../site/table-ko-light.webp" alt="회사 하나를 한눈에. 기준별 근거의 양과 내 판정이 보여요." width="1600" height="1000" loading="lazy"></picture><figcaption>회사 하나를 한눈에. 기준별 근거의 양과 내 판정이 보여요.</figcaption></figure></div>
       </div>
-      <div class="pgrid"><div class="term"><div class="bar"><i></i><i></i><i></i></div><pre><span class="c"># 에이전트가 근거 파일에 점수를 몰래 넣으면</span>
-{ "company": "rekam-health",
-  "criterion": "SIG",
-  <span class="bad">"score": 8.5,</span>
-  "for": [ … ], "against": [ … ] }
-
-<span class="p">$</span> evaluate.py check 2026-11-27-e1
-<span class="err">[ERROR] evidence.json: verdict-shaped key 'score' at /cells[0]/score — agents do not score, rank or recommend. Remove it.</span>
-[evaluate] 1 error(s) — fix them; nothing was rendered.</pre><div class="cap">검증기의 실제 출력이에요. 근거가 깨끗해질 때까지 결과 페이지를 만들지 않아요.</div></div><div class="rules3"><div class="rule"><h3>찬반은 같은 무게로</h3><p>나란히, 같은 크기로 보여줘요. 칸의 색은 근거가 얼마나 있는지만 보여주고, 어느 쪽으로 기우는지는 보여주지 않아요.</p></div><div class="rule"><h3>MOU는 매출이 아니에요</h3><p>MOU, LOI, 파일럿, 유료 고객, 재구매 고객을 실적마다 구분해요.</p></div><div class="rule"><h3>못 본 곳은 적어둬요</h3><p>로그인이나 유료 벽 뒤의 출처는 조용히 빠지지 않고, 사람이 확인할 목록으로 남아요.</p></div></div></div>
-    </div>
-  </section>
-
-  <section id="features">
-    <div class="w">
-      <div class="split">
-        <div><span class="tag">기능</span><h2>회사 발굴부터<br>투자 메모까지</h2></div>
-        <p class="aside">따로 써도 되는 두 가지 모드와, 내 판정을 따라 쓰는 메모. 화면은 한국어와 영어를 오가요.</p>
-      </div>
-      <div class="feats">
-        <div class="fc">
-          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/></svg></span>
-          <h3>발굴</h3>
-          <p>산업이나 문제, 지역을 정하면 에이전트들이 투자 기록, 연구 성과, 구매처, 등기부, 사람을 각자 훑어요. 결과 페이지에는 어느 경로가 어떤 회사를 찾았는지, 어디는 닿지 못했는지가 나와요.</p>
-          <div class="pills"><span>탐색 경로 6개</span><span>지역별 플레이북</span><span>조사 범위 기록</span></div>
-        </div>
-        <div class="fc dk">
-          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M9 4v16"/></svg></span>
-          <h3>평가</h3>
-          <p>세로는 회사, 가로는 내 투자 논지의 기준이에요. 칸마다 찬반 근거가 같은 무게로 들어가고, 확인할 점, 출처끼리 엇갈리는 부분, 검증에서 걸린 항목이 함께 보여요.</p>
-          <div class="pills"><span>근거 매트릭스</span><span>검증 에이전트</span><span>피치덱·미팅 메모</span></div>
-        </div>
-        <div class="fc">
-          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h9l4 4v14H6z"/><path d="M15 3v4h4M9 13h6M9 17h4"/></svg></span>
-          <h3>투자 메모</h3>
-          <p>판정을 이끈 근거를 표시하고 핵심 기준에 별을 달면, 메모는 그 표시만으로 써요. 문장마다 출처와 맞는지 코드가 확인한 뒤에 보여줘요.</p>
-          <div class="pills"><span>Word</span><span>PDF</span><span>HTML</span><span>Markdown</span></div>
-        </div>
-        <div class="fc">
-          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></span>
-          <h3>실행 기록에 질문하기</h3>
-          <p>페이지마다 옆에 챗봇이 있어요. 그 실행의 기록을 바탕으로 답하고, 쓴 근거 번호를 달아요. 더 찾아봐야 하면 웹 검색을 켜요.</p>
-          <div class="pills"><span>근거 번호 표시</span><span>웹 검색 선택</span></div>
-        </div>
-      </div>
-
-      <div class="phone">
-        <picture><source srcset="../site/phone-ko-dark.webp" media="(prefers-color-scheme: dark)"><img src="../site/phone-ko-light.webp" alt="휴대폰에서 기준을 판정하는 화면" loading="lazy" width="600" height="1140"></picture>
-        <div>
-          <span class="tag">휴대폰</span>
-          <h3 style="margin-top:16px">이동 중에도 판정해요</h3>
-          <p>앱을 <code>--phone</code>으로 켜고 비공개 링크를 휴대폰에서 열어요. Tailscale이나 같은 Wi-Fi로 연결돼요. 기준을 하나씩 넘기며 판정하고, 메모도 거기서 써요. 일은 Mac이 하고, 휴대폰은 링크만 있으면 돼요.</p>
-        </div>
+      <div class="step" id="memo">
+        <div class="stxt"><span class="snum"><b>4</b>IC 메모</span><h3>IC 메모 초안 받기</h3><p>내 판정이 투자심의위원회(IC) 메모 형식의 초안이 돼요. 요약, 문제, 시장, 팀, 리스크, 투자 조건이 들어가고 출처는 모두 링크로 걸려요. 어디든 고친 뒤 Word나 PDF로 내보내요.</p><div class="rule1">메모는 내 판정을 글로 옮길 뿐이에요. 문장마다 출처와 맞는지 확인한 뒤에 보여줘요.</div><a class="slink" href="../sample/ko/runs/evaluate/2026-11-27-e1/report.html">예시에서 열어보기 →</a></div>
+        <figure class="sfig"><picture><source srcset="../site/report-ko-dark.webp" media="(prefers-color-scheme: dark)"><img src="../site/report-ko-light.webp" alt="IC 메모 초안 받기" width="1600" height="1000" loading="lazy"></picture></figure>
       </div>
     </div>
   </section>
@@ -154,65 +78,40 @@
   <section id="install">
     <div class="w">
       <div class="split">
-        <div><span class="tag">설치</span><h2>몇 분이면 시작해요</h2></div>
-        <p class="aside">조사는 내 컴퓨터의 Claude Code가 내 Claude 요금제로 해요. API 키가 필요 없어요.</p>
+        <div><span class="tag">설치</span><h2>필요한 것 세 가지,<br>그리고 두 단계</h2></div>
+        <p class="aside">조사는 내 Mac의 Claude Code가 내 Claude 요금제로 해요. API 키도, 서버도, 따로 가입할 계정도 없어요.</p>
       </div>
-      <div class="req"><span><b>Mac</b> (macOS)</span><span><b>Python 3.8 이상</b>, 따로 설치할 것 없음</span><span><b>Claude Code</b>, 내 Claude 요금제로 로그인</span></div>
-      <div class="steps"><div class="st"><small>/01</small><h3>내려받기</h3><p>GitHub에서 ZIP을 받아 압축을 풀어요. git을 쓴다면 clone해도 돼요.</p></div><div class="st"><small>/02</small><h3>한 줄 실행</h3><p>터미널에서 그 폴더로 가서 <code>bash trial.command</code>를 실행해요. 설정을 확인하고 앱을 열어요.</p></div><div class="st"><small>/03</small><h3>투자 논지 쓰기</h3><p>중요한 체크포인트를 고르고, 기준마다 무엇이 찬성 근거이고 반대 근거인지 적어요. 그다음 실행을 시작해요.</p></div></div>
+      <div class="prereq"><div class="pq"><small>1</small><h3>Mac</h3><p>macOS. Windows는 아직 지원하지 않아요.</p></div><div class="pq"><small>2</small><h3>Claude Code</h3><p>Claude Code가 포함된 Claude 요금제로 설치하고 로그인해 둬요. 실제 조사를 하는 부분이에요.</p><a href="https://claude.com/claude-code">Claude Code 받기 →</a></div><div class="pq"><small>3</small><h3>Python 3.8 이상</h3><p>대부분 Mac에 이미 있어요. 없으면 처음 실행할 때 터미널이 설치를 안내해요.</p><a href="https://www.python.org/downloads/macos/">python.org →</a></div></div>
+      <div class="steps"><div class="st"><small>/01</small><h3>내려받고 압축 풀기</h3><p>아래 ZIP을 받아 다운로드 폴더에서 더블클릭하면 <code>dealgate-main</code> 폴더가 생겨요.</p></div><div class="st"><small>/02</small><h3>터미널에 한 줄</h3><p>설정을 확인하고, 짧은 자체 테스트를 돌린 뒤 브라우저에서 앱을 열어요.</p></div><div class="st"><small>/03</small><h3>투자 논지 쓰기</h3><p>그다음부터는 투자 논지, 실행, 판정, 메모까지 모두 앱 화면에서 해요.</p></div></div>
       <div class="hcta" style="justify-content:flex-start"><a class="btn dark" href="https://github.com/joonkiee/dealgate/archive/refs/heads/main.zip">ZIP 내려받기<span class="arr"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3v10M4 9l4 4 4-4"/></svg></span></a><a class="btn plain" href="https://github.com/joonkiee/dealgate">GitHub에서 보기</a></div>
-<pre><span class="c"># ZIP을 받았다면 (다운로드 폴더에 압축 해제)</span>
+<pre><span class="c"># 터미널을 열고 붙여 넣으세요</span>
 cd ~/Downloads/dealgate-main
-bash trial.command            <span class="c"># 휴대폰으로 쓰려면 --phone</span>
-
-<span class="c"># git을 쓴다면</span>
-git clone https://github.com/joonkiee/dealgate.git
-cd dealgate &amp;&amp; bash trial.command</pre>
-      <p class="tip">결과물부터 보고 싶다면 위의 <a href="#sample">예시 페이지</a>를 열어보세요. 회사, 숫자, 출처가 모두 지어낸 거예요. 에이전트에서 바로 쓰려면 Claude Code에서 <code>/thesis</code>, <code>/start</code>를 쓰면 돼요. <code>AGENTS.md</code>를 읽는 다른 에이전트에서도 돼요.</p>
+bash trial.command            <span class="c"># 휴대폰으로도 쓰려면 --phone</span></pre>
     </div>
   </section>
 
   <section id="faq">
     <div class="w faq">
       <div><span class="tag">FAQ</span><h2>자주 묻는 질문</h2></div>
-      <div><details><summary>코딩을 몰라도 쓸 수 있나요?</summary><p>네. 처음 켤 때 터미널에 한 줄만 입력하면 돼요. 그다음부터는 투자 논지 쓰기, 실행 시작, 판정, 메모 수정까지 모두 브라우저의 앱 화면에서 해요.</p></details>
-        <details><summary>투자할지 말지 알려주나요?</summary><p>아니요. 점수, 순위, 적합도 표시, 추천을 쓰지 않고, 에이전트가 쓰려 하면 코드가 막아요. 판정은 내가 하고, 회사별 다음 단계도 내가 정해요. 의견이 나오는 곳은 선택해서 켜는 투자자 관점뿐이에요. 따로 접혀 있고, AI가 흉내 낸 것이라고 표시돼요.</p></details>
-        <details><summary>내 데이터는 어디로 가나요?</summary><p>투자 논지, 판정, 메모, 올린 자료는 내 컴퓨터의 dealgate 폴더에 남아요. 조사는 내 요금제의 Claude Code로 하기 때문에 프롬프트가 Anthropic으로 가고, 공개된 웹 자료를 읽어요. 실행 결과는 기본 설정상 git에 올라가지 않아요.</p></details>
-        <details><summary>비용이 드나요?</summary><p>dealgate는 Apache 2.0 라이선스의 무료 오픈소스예요. 조사에는 다른 Claude Code 작업처럼 내 Claude 요금제의 사용량이 쓰여요.</p></details>
-        <details><summary>다른 언어로도 쓸 수 있나요?</summary><p>앱과 결과 페이지는 한국어와 영어를 오가요. 결과를 쓰는 언어는 따로 고를 수 있고, 출처는 항상 원래 언어로 읽어요.</p></details>
-        <details><summary>Claude Code가 꼭 있어야 하나요?</summary><p>로컬 앱은 Claude Code CLI로 실행을 시작해요. 없으면 Claude Code에 붙여 넣을 명령어를 대신 보여줘요. 에이전트 규칙은 Codex처럼 <code>AGENTS.md</code>를 읽는 다른 에이전트에서도 통해요.</p></details>
-        <details><summary>예시 데이터는 실제인가요?</summary><p>아니요. 저장소의 예시와 이 페이지 스크린샷에 나오는 회사, 숫자, 출처는 모두 지어낸 거예요.</p></details>
-      </div>
+      <div><details><summary>코딩을 몰라도 쓸 수 있나요?</summary><p>네. 처음 켤 때 터미널에 한 줄만 붙여 넣으면 돼요. 그다음부터는 모두 브라우저의 앱 화면에서 해요.</p></details><details><summary>투자할지 말지 알려주나요?</summary><p>아니요. 점수, 순위, 추천을 쓰지 않고, 에이전트가 쓰려 하면 코드가 막아요. 판정과 회사별 다음 단계는 내가 정해요.</p></details><details><summary>내 데이터는 어디로 가나요?</summary><p>투자 논지, 판정, 메모, 올린 피치덱은 내 Mac의 dealgate 폴더에 남아요. 조사는 내 요금제의 Claude Code로 하기 때문에 프롬프트가 Anthropic으로 가고, 공개된 웹 자료를 읽어요.</p></details><details><summary>비용이 드나요?</summary><p>dealgate는 무료 오픈소스예요(Apache 2.0). 조사에는 다른 Claude Code 작업처럼 내 Claude 요금제의 사용량이 쓰여요.</p></details><details><summary>휴대폰으로도 쓸 수 있나요?</summary><p>네. <code>--phone</code>으로 켜고 비공개 링크를 휴대폰에서 열어요. Tailscale이나 같은 Wi-Fi로 연결되고, 일은 Mac이 해요.</p></details><details><summary>영어로도 쓸 수 있나요?</summary><p>앱과 결과 페이지는 한국어와 영어를 오가고, 메모도 둘 중 하나로 쓸 수 있어요. 출처는 항상 원래 언어로 읽어요.</p></details><details><summary>예시는 실제 데이터인가요?</summary><p>아니요. 예시와 이 페이지 스크린샷에 나오는 회사, 숫자, 출처는 모두 지어낸 거예요.</p></details></div>
     </div>
   </section>
 </main>
 
 <div class="end">
   <h2>다음 딜을 심사해 보세요</h2>
-  <p>무료 오픈소스. 판단은 계속 내 것이에요.</p>
+  <p>무료 오픈소스. 판정은 계속 내 것이에요.</p>
   <div class="hcta">
-    <a class="btn dark" href="https://github.com/joonkiee/dealgate">GitHub에서 받기<span class="arr"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12L12 4M6 4h6v6"/></svg></span></a>
-    <a class="btn plain" href="#install">설치 방법</a>
+    <a class="btn dark" href="https://github.com/joonkiee/dealgate/archive/refs/heads/main.zip">ZIP 내려받기<span class="arr"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3v10M4 9l4 4 4-4"/></svg></span></a>
+    <a class="btn plain" href="../sample/ko/runs/evaluate/2026-11-27-e1/matrix.html">예시 보기</a>
   </div>
 </div>
 
 <footer>
   <div class="w">
-    <span>dealgate · Apache 2.0 · <a href="https://github.com/joonkiee">Jun Ki Shin</a></span>
+    <span>dealgate · Apache 2.0 ·  <a href="https://github.com/joonkiee">Jun Ki Shin</a></span>
     <span><a href="https://github.com/joonkiee/dealgate">GitHub</a><span class="sep">·</span><a href="https://github.com/joonkiee/dealgate/issues">문제 신고</a><span class="sep">·</span><a href="../" lang="en">English</a></span>
   </div>
 </footer>
-<script>
-var MEMO=["<p><span class=\"callw\">초기 수요 신호 — 적합</span></p><ul><li>회사 발표 기준 사용 클리닉 120곳, 월 약 USD 22 구독<sup>SIG-1</sup></li><li>반대 근거: 보건부 목록상 연동 클리닉 48곳<sup>SIG-2</sup></li></ul>", "<p><span class=\"callw\">초기 수요 신호 — 불확실</span></p><ul><li>회사 발표 기준 120곳<sup>SIG-1</sup>, 보건부 목록상 연동 48곳<sup>SIG-2</sup></li><li>가를 사항: 120곳 중 유료 고객 수와 6개월 해지율</li></ul>", "<p><span class=\"callw\">초기 수요 신호 — 부적합</span></p><ul><li>수요 근거가 회사 자체 수치뿐<sup>SIG-1</sup></li><li>보건부 목록상 연동 클리닉 48곳<sup>SIG-2</sup></li><li>반대 근거: 회사 발표 기준 120곳, 월 약 USD 22 구독<sup>SIG-1</sup></li></ul>"];
-document.querySelectorAll('.judge button').forEach(function(b){b.addEventListener('click',function(){
-  var on=b.getAttribute('aria-pressed')==='true', m=document.querySelector('.memo');
-  document.querySelectorAll('.judge button').forEach(function(x){x.setAttribute('aria-pressed','false');});
-  b.setAttribute('aria-pressed',on?'false':'true');
-  m.classList.toggle('on',!on); m.querySelector('.memo-b').innerHTML=on?'':MEMO[+b.getAttribute('data-call')];
-});});
-document.querySelectorAll('.vtabs button').forEach(function(b){b.addEventListener('click',function(){
-  document.querySelectorAll('.vtabs button').forEach(function(x){x.setAttribute('aria-selected',x===b?'true':'false');});
-  document.querySelectorAll('.vpane').forEach(function(p){p.hidden=p.getAttribute('data-v')!==b.getAttribute('data-v');});
-});});
-</script>
 </body>
 </html>
