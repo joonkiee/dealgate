@@ -29,7 +29,7 @@
   <div class="w">
     <nav>
       <a class="brand" href="#top" aria-label="dealgate home">deal<b>gate</b></a>
-      <div class="links"><a href="#features">Features</a><a href="#principles">Principles</a><a href="#install">Install</a><a href="#faq">FAQ</a></div>
+      <div class="links"><a href="#sample">Live sample</a><a href="#principles">Principles</a><a href="#features">Features</a><a href="#install">Install</a><a href="#faq">FAQ</a></div>
       <div class="navr">
         <details class="lang"><summary aria-label="Language" title="Language"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></summary><div class="langmenu"><a href="./" lang="en" aria-current="page">English</a><a href="ko/" lang="ko" hreflang="ko">한국어</a></div></details>
         <a class="btn plain" href="https://github.com/joonkiee/dealgate">GitHub</a>
@@ -41,9 +41,9 @@
       <p class="hsub">A startup screening app for early-stage investors. AI agents gather and grade the evidence for and against your thesis. You make every call, and the memo puts your calls into words.</p>
       <div class="hcta">
         <a class="btn dark" href="https://github.com/joonkiee/dealgate">Get it on GitHub<span class="arr"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12L12 4M6 4h6v6"/></svg></span></a>
-        <a class="btn plain" href="#install">How to install</a>
+        <a class="btn plain" href="sample/en/runs/evaluate/2026-11-27-e1/matrix.html">Open the live sample</a>
       </div>
-      <div class="fine"><span>Free and open source</span><span>Runs on your Mac</span><span>Works with Claude Code</span></div>
+      <div class="fine"><span>Free and open source</span><span>Mac</span><span>Needs Claude Code on your Claude plan</span></div>
     </div>
 
     <div class="cell" id="demo">
@@ -54,25 +54,14 @@
         <div class="side a"><h4>Risks<span>1</span></h4><div class="ev"><div class="meta"><span class="grade ind">independent</span><span>ministry register</span><span class="ref">SIG-2</span></div>The health ministry’s integration list shows 48 facilities connected through Rekam.</div></div>
       </div>
       <div class="gap"><b>To ask:</b> of the 120 clinics, how many pay today, and what was churn over the last six months?</div>
-      <div class="judge" role="group" aria-label="Your call:"><span class="q">Your call:</span><button type="button" aria-pressed="false" data-say="Fit. That call is yours: in dealgate the AI never picks one.">fit</button><button type="button" aria-pressed="false" data-say="Unsure. In the app you would now mark the one gap that would settle it.">unsure</button><button type="button" aria-pressed="false" data-say="No-fit. In the app you can also mark whether it is a deal breaker.">no-fit</button></div>
-      <p class="said" aria-live="polite"></p>
-      <p class="cell-note">This is how every cell looks in the app: both sides at the same weight, each claim graded and sourced, nothing pre-selected.</p>
+      <div class="judge" role="group" aria-label="Your call:"><span class="q">Your call:</span><button type="button" aria-pressed="false" data-call="0">fit</button><button type="button" aria-pressed="false" data-call="1">unsure</button><button type="button" aria-pressed="false" data-call="2">no-fit</button></div>
+      <div class="memo" aria-live="polite"><div class="memo-h"><span>In your memo</span><span class="ref">dealgate</span></div><div class="memo-b"></div><div class="memo-f">In the app, this line is written from your call and the evidence you marked, and code checks every number and ref before you see it. You can always write your own.</div></div>
+      <p class="cell-note">Every cell in the app looks like this: both sides at the same weight, each claim graded and sourced, nothing pre-selected. Press a call to see the memo line it produces.</p>
     </div>
   </div>
 </div>
 
 <main>
-  <section>
-    <div class="w why">
-      <div class="num"><small>/01</small><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M5.6 5.6l12.8 12.8"/></svg></span><h3>No scores, no verdicts</h3><p>The code refuses any score, rank or recommendation an agent tries to write. The calls are yours.</p></div>
-      <div class="num"><small>/02</small><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12l2 2 4-4"/><path d="M12 3l7 3v6c0 4-3 7.5-7 9-4-1.5-7-5-7-9V6z"/></svg></span><h3>Every claim sourced</h3><p>Graded independent, self-reported or unverified, then re-checked by a separate verifier.</p></div>
-      <div class="num"><small>/03</small><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></span><h3>On your computer</h3><p>Your theses, notes and calls stay in a folder on your Mac. No account, no server.</p></div>
-      <div class="whyc">
-        <span class="tag" style="align-self:flex-start">Why dealgate</span>
-        <h2 style="margin-top:16px">Most AI screening writes a confident verdict nobody reached. dealgate <mark>lines up the facts</mark> and leaves the judgement to you.</h2>
-      </div>
-    </div>
-  </section>
 
   <section id="disagree">
     <div class="w">
@@ -81,11 +70,39 @@
         <p class="aside">Most tools quietly pick one number. dealgate keeps both and tells you what each one is counting.</p>
       </div>
       <div class="conflict">
-        <div class="cf"><div class="n">210</div><div class="what">clinics use the product</div><div class="src"><span class="grade">self-reported</span>the company’s pitch deck, p.7</div></div>
+        <div class="cf"><div class="n">120</div><div class="what">clinics use the product</div><div class="src"><span class="grade">self-reported</span>the company’s blog</div></div>
         <div class="vs"><span class="ne">≠</span><span class="vsl">not the same thing counted</span></div>
         <div class="cf"><div class="n">48</div><div class="what">clinics are connected to the national health system</div><div class="src"><span class="grade ind">independent</span>the health ministry’s public register</div></div>
-        <div class="cf-foot"><b>Both can be true.</b> A clinic can sign up without connecting to the government system yet. dealgate doesn’t decide which number is right. It shows the gap at the top of the run and turns it into a question for your next meeting:<blockquote class="ask">“Of the 210 clinics, why are only 48 connected, and how many of them pay?”</blockquote><small>Invented example, from the sample that ships with dealgate.</small></div>
+        <div class="cf-foot"><b>Both can be true.</b> A clinic can sign up without connecting to the government system yet. dealgate doesn’t decide which number is right. It shows the gap at the top of the run and turns it into a question for your next meeting:<blockquote class="ask">“Of the 120 clinics, why are only 48 connected, and how many of them pay?”</blockquote><small>The same invented example as above.</small></div>
       </div>
+    </div>
+  </section>
+
+  <section id="sample">
+    <div class="w">
+      <div class="split">
+        <div><span class="tag">Live sample</span><h2>Open the pages yourself</h2></div>
+        <p class="aside">An invented run, exported from the app. Switch tabs, make calls, open the memo. Nothing you click is sent anywhere.</p>
+      </div>
+      <div class="viewer"><div class="vtabs" role="tablist"><button role="tab" type="button" data-v="matrix" aria-selected="true">Matrix</button><button role="tab" type="button" data-v="judge" aria-selected="false">Judge one by one</button><button role="tab" type="button" data-v="memo" aria-selected="false">Memo</button><button role="tab" type="button" data-v="land" aria-selected="false">Landscape</button></div><div class="vpane" data-v="matrix"><picture><source srcset="site/table-en-dark.webp" media="(prefers-color-scheme: dark)"><img src="site/table-en-light.webp" alt="" loading="lazy" width="1600" height="1000"></picture><div class="vfoot"><span><b>The whole company at a glance.</b> How much evidence each criterion has, never which way it points.</span><a class="open" href="sample/en/runs/evaluate/2026-11-27-e1/matrix.html">Open this page →</a></div></div><div class="vpane" data-v="judge" hidden><picture><source srcset="site/judge-en-dark.webp" media="(prefers-color-scheme: dark)"><img src="site/judge-en-light.webp" alt="" loading="lazy" width="1600" height="1000"></picture><div class="vfoot"><span><b>One criterion at a time.</b> Read both sides, mark what drove your call, press 1, 2 or 3.</span><a class="open" href="sample/en/runs/evaluate/2026-11-27-e1/matrix.html">Open this page →</a></div></div><div class="vpane" data-v="memo" hidden><picture><source srcset="site/report-en-dark.webp" media="(prefers-color-scheme: dark)"><img src="site/report-en-light.webp" alt="" loading="lazy" width="1600" height="1000"></picture><div class="vfoot"><span><b>A memo laid out like an IC memo.</b> Your decision and next step, set by you.</span><a class="open" href="sample/en/runs/evaluate/2026-11-27-e1/report.html">Open this page →</a></div></div><div class="vpane" data-v="land" hidden><picture><source srcset="site/landscape-en-dark.webp" media="(prefers-color-scheme: dark)"><img src="site/landscape-en-light.webp" alt="" loading="lazy" width="1600" height="1000"></picture><div class="vfoot"><span><b>Coverage first.</b> What was swept, and what was not, comes before the companies.</span><a class="open" href="sample/en/runs/discover/2026-11-27-d1/landscape.html">Open this page →</a></div></div></div>
+    </div>
+  </section>
+
+  <section id="principles">
+    <div class="w">
+      <div class="split">
+        <div><span class="tag">Principles</span><h2>Built against<br>the model’s instincts</h2></div>
+        <p class="aside">Language models like to conclude, smooth and fill gaps. dealgate doesn’t just ask them not to. The code refuses.</p>
+      </div>
+      <div class="pgrid"><div class="term"><div class="bar"><i></i><i></i><i></i></div><pre><span class="c"># an agent tries to slip a verdict into the evidence</span>
+{ "company": "rekam-health",
+  "criterion": "SIG",
+  <span class="bad">"score": 8.5,</span>
+  "for": [ … ], "against": [ … ] }
+
+<span class="p">$</span> evaluate.py check 2026-11-27-e1
+<span class="err">[ERROR] evidence.json: verdict-shaped key 'score' at /cells[0]/score — agents do not score, rank or recommend. Remove it.</span>
+[evaluate] 1 error(s) — fix them; nothing was rendered.</pre><div class="cap">Real output from the validator. The page is never drawn until the evidence is clean.</div></div><div class="rules3"><div class="rule"><h3>For and against at the same weight</h3><p>Side by side, same size. Shading shows how much evidence a cell has, never which way it points.</p></div><div class="rule"><h3>An MOU is not revenue</h3><p>MOU, LOI, pilot, paying customer and repeat customer are kept apart on every traction claim.</p></div><div class="rule"><h3>What it cannot reach is written down</h3><p>Sources behind logins and paywalls become a checklist for a person, not a silent gap.</p></div></div></div>
     </div>
   </section>
 
@@ -122,13 +139,6 @@
         </div>
       </div>
 
-      <div class="shots">
-        <figure><picture><source srcset="site/table-en-dark.webp" media="(prefers-color-scheme: dark)"><img src="site/table-en-light.webp" alt="The evidence matrix for one company, with merits, risks, gaps and your calls per criterion" loading="lazy" width="1600" height="1000"></picture><figcaption><b>The whole company at a glance.</b> How much evidence each criterion has, never which way it points.</figcaption></figure>
-        <figure><picture><source srcset="site/landscape-en-dark.webp" media="(prefers-color-scheme: dark)"><img src="site/landscape-en-light.webp" alt="A discover landscape: companies found, which lanes found them, and what to check by hand" loading="lazy" width="1600" height="1000"></picture><figcaption><b>Coverage first.</b> What was swept and what was not comes before the companies.</figcaption></figure>
-        <figure><picture><source srcset="site/report-en-dark.webp" media="(prefers-color-scheme: dark)"><img src="site/report-en-light.webp" alt="The investment memo cover: market, your decision, progress and fund conditions" loading="lazy" width="1600" height="1000"></picture><figcaption><b>A memo laid out like an IC memo.</b> Your decision and next step, set by you.</figcaption></figure>
-        <figure><picture><source srcset="site/judge-en-dark.webp" media="(prefers-color-scheme: dark)"><img src="site/judge-en-light.webp" alt="Judging one criterion in the app, with the call bar at the bottom" loading="lazy" width="1600" height="1000"></picture><figcaption><b>One criterion at a time.</b> Read both sides, mark what drove your call, then press 1, 2 or 3.</figcaption></figure>
-      </div>
-
       <div class="phone">
         <picture><source srcset="site/phone-en-dark.webp" media="(prefers-color-scheme: dark)"><img src="site/phone-en-light.webp" alt="Judging a criterion on a phone" loading="lazy" width="600" height="1140"></picture>
         <div>
@@ -140,47 +150,30 @@
     </div>
   </section>
 
-  <section id="principles">
-    <div class="w">
-      <div class="split">
-        <div><span class="tag">Principles</span><h2>Built against<br>the model's instincts</h2></div>
-        <p class="aside">Language models like to smooth, conclude and fill gaps. These rules are enforced in code, not only asked for in prompts.</p>
-      </div>
-      <div class="rules">
-        <div class="rule"><h3>For and against at the same weight</h3><p>Side by side, same size. There is no "best fit first" sort.</p></div>
-        <div class="rule"><h3>Disagreement stays visible</h3><p>When two sources give different numbers, both stay, with what each one measures.</p></div>
-        <div class="rule"><h3>An MOU is not revenue</h3><p>MOU, LOI, pilot, paying customer and repeat customer are kept apart on every traction claim.</p></div>
-        <div class="rule"><h3>Discover cuts only on your rules</h3><p>A company leaves the landscape only for a filter you switched on. "Weak edge" is your call.</p></div>
-        <div class="rule"><h3>The memo adds nothing</h3><p>No new fact, no recommendation. Numbers must be in the cited claims, and unconfirmed items are never stated as fact.</p></div>
-        <div class="rule"><h3>What it cannot reach is written down</h3><p>Sources behind logins and paywalls become a checklist for a person, not a silent gap.</p></div>
-      </div>
-    </div>
-  </section>
-
   <section id="install">
     <div class="w">
       <div class="split">
         <div><span class="tag">Install</span><h2>Running in a few minutes</h2></div>
         <p class="aside">The research runs through Claude Code on your own machine, signed in with your own Claude plan. No API key.</p>
       </div>
-      <div class="req"><span><b>Mac</b> (macOS)</span><span><b>Python 3.8+</b>, nothing else to install</span><span><b>Claude Code</b>, signed in</span></div>
-      <div class="steps">
-        <div class="st"><small>/01</small><h3>Get the code</h3><p>Clone the repository, or download it as a ZIP from GitHub and unzip it.</p></div>
-        <div class="st"><small>/02</small><h3>Run trial.command</h3><p>It checks Python and Claude Code, runs a self-test, sets up a trial thesis and opens the app.</p></div>
-        <div class="st"><small>/03</small><h3>Write your thesis</h3><p>Pick the checkpoints that matter to you and write what counts for and against each one. Then start a run.</p></div>
-      </div>
-<pre><span class="c"># in Terminal</span>
+      <div class="req"><span><b>Mac</b> (macOS)</span><span><b>Python 3.8+</b>, nothing else to install</span><span><b>Claude Code</b>, signed in with your Claude plan</span></div>
+      <div class="steps"><div class="st"><small>/01</small><h3>Download</h3><p>Get the ZIP from GitHub and unzip it. Or clone the repository if you use git.</p></div><div class="st"><small>/02</small><h3>Run one line</h3><p>Open Terminal in the folder and run <code>bash trial.command</code>. It checks your setup and opens the app.</p></div><div class="st"><small>/03</small><h3>Write your thesis</h3><p>Pick the checkpoints that matter to you and write what counts for and against each one. Then start a run.</p></div></div>
+      <div class="hcta" style="justify-content:flex-start"><a class="btn dark" href="https://github.com/joonkiee/dealgate/archive/refs/heads/main.zip">Download ZIP<span class="arr"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3v10M4 9l4 4 4-4"/></svg></span></a><a class="btn plain" href="https://github.com/joonkiee/dealgate">View on GitHub</a></div>
+<pre><span class="c"># downloaded the ZIP? (unzipped into Downloads)</span>
+cd ~/Downloads/dealgate-main
+bash trial.command            <span class="c"># add --phone to use it on your phone</span>
+
+<span class="c"># or with git</span>
 git clone https://github.com/joonkiee/dealgate.git
-cd dealgate
-bash trial.command            <span class="c"># or: bash trial.command --phone</span></pre>
-      <p class="tip">Want to see the output first? The repository ships a <a href="https://github.com/joonkiee/dealgate/tree/main/system/examples/sample">synthetic example</a>, invented throughout. Prefer to work in your agent? Use <code>/thesis</code> and <code>/start</code> inside Claude Code, or any agent that reads <code>AGENTS.md</code>.</p>
+cd dealgate &amp;&amp; bash trial.command</pre>
+      <p class="tip">Want to see the output first? Open the <a href="#sample">live sample</a>, invented throughout. Prefer to work in your agent? Use <code>/thesis</code> and <code>/start</code> inside Claude Code, or any agent that reads <code>AGENTS.md</code>.</p>
     </div>
   </section>
 
   <section id="faq">
     <div class="w faq">
       <div><span class="tag">FAQ</span><h2>Questions</h2></div>
-      <div>
+      <div><details><summary>Do I need to know how to code?</summary><p>No. You type one line into Terminal to start it. After that everything happens in the app, in your browser: writing the thesis, starting runs, making calls and editing the memo.</p></details>
         <details><summary>Will it tell me whether to invest?</summary><p>No. It never writes a score, a rank, a fit label or a recommendation, and the code refuses one if an agent tries. You make each call, and you set the next step for each company. The only opinions are optional investor lenses, which are kept apart, folded away and labelled as AI-simulated.</p></details>
         <details><summary>Where does my data go?</summary><p>Your theses, calls, notes and the material you upload stay in the dealgate folder on your computer. Research runs through Claude Code with your own plan, which sends prompts to Anthropic and reads public web sources. Your runs are not committed to git by default.</p></details>
         <details><summary>What does it cost?</summary><p>dealgate is free and open source under the Apache 2.0 licence. Research uses your Claude plan's usage, like any other Claude Code session.</p></details>
@@ -208,11 +201,16 @@ bash trial.command            <span class="c"># or: bash trial.command --phone</
   </div>
 </footer>
 <script>
+var MEMO=["<p><span class=\"callw\">Early demand signals — fit.</span> The company reports 120 clinics on a plan of about USD 22 a month<sup>SIG-1</sup>. Against this call, the ministry’s register shows only 48 clinics connected<sup>SIG-2</sup>.</p>", "<p><span class=\"callw\">Early demand signals — unsure.</span> The company reports 120 clinics<sup>SIG-1</sup>, while the ministry’s register shows 48 connected<sup>SIG-2</sup>. What would settle it: how many of the 120 pay, and churn over six months.</p>", "<p><span class=\"callw\">Early demand signals — no-fit.</span> Demand rests on the company’s own figure<sup>SIG-1</sup>; the ministry’s register shows 48 clinics connected<sup>SIG-2</sup>. Against this call, the company reports 120 clinics at about USD 22 a month<sup>SIG-1</sup>.</p>"];
 document.querySelectorAll('.judge button').forEach(function(b){b.addEventListener('click',function(){
-  var on=b.getAttribute('aria-pressed')==='true';
+  var on=b.getAttribute('aria-pressed')==='true', m=document.querySelector('.memo');
   document.querySelectorAll('.judge button').forEach(function(x){x.setAttribute('aria-pressed','false');});
   b.setAttribute('aria-pressed',on?'false':'true');
-  document.querySelector('.said').textContent=on?'':b.getAttribute('data-say');
+  m.classList.toggle('on',!on); m.querySelector('.memo-b').innerHTML=on?'':MEMO[+b.getAttribute('data-call')];
+});});
+document.querySelectorAll('.vtabs button').forEach(function(b){b.addEventListener('click',function(){
+  document.querySelectorAll('.vtabs button').forEach(function(x){x.setAttribute('aria-selected',x===b?'true':'false');});
+  document.querySelectorAll('.vpane').forEach(function(p){p.hidden=p.getAttribute('data-v')!==b.getAttribute('data-v');});
 });});
 </script>
 </body>

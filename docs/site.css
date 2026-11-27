@@ -268,3 +268,45 @@ footer .sep{margin:0 6px}
 .cf-foot .ask{margin:12px 0 0;padding:12px 16px;border-left:3px solid var(--link);background:var(--page);border-radius:0 10px 10px 0;font-size:16px;color:var(--ink);font-weight:500;letter-spacing:-.01em}
 .cf-foot small{display:block;margin-top:10px;font-size:11.5px;color:var(--faint)}
 .cf .what{max-width:300px}
+
+/* hero demo: the memo line your call produces */
+.memo{margin-top:14px;border:1px solid var(--line);border-radius:14px;overflow:hidden;display:none}
+.memo.on{display:block}
+.memo-h{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:9px 14px;background:var(--card);font-size:11.5px;color:var(--faint);letter-spacing:.06em;text-transform:uppercase}
+.memo-b{padding:14px 16px 6px;font:16px/1.6 "Iowan Old Style","Palatino Linotype",Palatino,Georgia,"Nanum Myeongjo","AppleMyungjo",serif;color:var(--ink)}
+.memo-b p{margin:0 0 8px}
+.memo-b ul{margin:0 0 8px;padding-left:18px}
+.memo-b sup{font:600 10.5px Geist,sans-serif;color:var(--link);margin-left:2px}
+.memo-b .callw{font-weight:700}
+.memo-f{padding:0 16px 12px;font-size:12px;color:var(--faint)}
+
+/* principles: the refusal, then three rules */
+.pgrid{margin-top:40px;display:grid;grid-template-columns:1.25fr 1fr;gap:12px;align-items:stretch}
+.term{background:#0f1311;color:#d7e0db;border-radius:20px;padding:20px 22px;font:12.5px/1.7 ui-monospace,SFMono-Regular,Menlo,monospace;overflow-x:auto;display:flex;flex-direction:column}
+.term .bar{display:flex;gap:6px;margin-bottom:14px}
+.term .bar i{width:10px;height:10px;border-radius:50%;background:#3a403c}
+.term pre{margin:0;padding:0;background:none;color:inherit;font:inherit;white-space:pre-wrap;word-break:break-word}
+.term .c{color:#7c8a83}
+.term .bad{background:rgba(232,144,164,.18);color:#f3b3c1;border-radius:4px;padding:0 4px}
+.term .err{color:#f3b3c1}
+.term .p{color:#7fd8b0}
+.term .cap{margin-top:auto;padding-top:16px;font:12.5px/1.5 Geist,sans-serif;color:#97a39d}
+.rules3{display:grid;gap:12px}
+.rules3 .rule{background:var(--card);border:0}
+
+/* live sample: one big screen with tabs */
+.viewer{margin-top:40px;background:var(--card);border-radius:24px;padding:18px}
+.vtabs{display:flex;gap:4px;flex-wrap:wrap;background:var(--page);border-radius:999px;padding:4px;width:max-content;max-width:100%}
+.vtabs button{font:500 13.5px Geist,inherit;font-family:inherit;border:0;background:transparent;color:var(--soft);border-radius:999px;padding:8px 15px;cursor:pointer}
+.vtabs button[aria-selected="true"]{background:var(--dark);color:var(--on-dark)}
+.vpane{margin-top:16px}
+.vpane[hidden]{display:none}
+.vpane img{border-radius:14px;box-shadow:0 20px 50px -30px rgba(0,0,0,.4)}
+.vfoot{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-top:14px;font-size:13.5px;color:var(--soft)}
+.vfoot b{color:var(--ink);font-weight:500}
+.vfoot a.open{font-weight:500;color:var(--link);white-space:nowrap}
+.vfoot a.open:hover{text-decoration:underline;text-underline-offset:3px}
+
+@media (max-width:860px){ .pgrid{grid-template-columns:1fr} }
+@media (max-width:560px){ .viewer{padding:10px} .vtabs{width:auto} .vtabs button{padding:7px 11px;font-size:12.5px} }
+.st code,.tip code{word-break:keep-all;white-space:nowrap}

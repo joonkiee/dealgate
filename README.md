@@ -1,6 +1,6 @@
 # dealgate
 
-**Website:** [joonkiee.github.io/dealgate](https://joonkiee.github.io/dealgate/) · [한국어](https://joonkiee.github.io/dealgate/ko/)
+**Website:** [joonkiee.github.io/dealgate](https://joonkiee.github.io/dealgate/) · [한국어](https://joonkiee.github.io/dealgate/ko/) · [Live sample](https://joonkiee.github.io/dealgate/sample/en/runs/evaluate/2026-11-27-e1/matrix.html)
 
 A screening app for early-stage investing, run by coding agents (Claude Code, Codex, or any agent
 that reads `AGENTS.md`). It has two modes, and either one stands on its own:
